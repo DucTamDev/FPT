@@ -1,0 +1,139 @@
+{
+  "meta": {
+    "title": "Xem Ngoại Hạng Anh 2026-27 trên FPT Play: Trực tiếp 4K",
+    "description": "Xem Ngoại Hạng Anh 2026-27 trọn vẹn trên FPT Play với chất lượng lên đến 4K cùng gói V.VIP 1/V.VIP 2 hoặc chọn Combo Internet truyền hình V.VIP."
+  },
+  "backgrounds": {
+    "main": "/assets/premier-league/images/1768274723_main-bg-vip.jpg",
+    "section2": "/assets/premier-league/images/bg-section-epl-2.png",
+    "section3": "/assets/premier-league/images/bg-section-epl-3.png",
+    "eplIcon": "/assets/premier-league/images/1768477053_premier-league-icon1.png",
+    "promoLighten": "/assets/premier-league/images/img-promotion-flower-lighten.png"
+  },
+  "hero": {
+    "badge": "Ngoại hạng Anh 2026-27",
+    "title": "Xem Ngoại Hạng Anh 2026-27 trên FPT Play: Trực tiếp 4K",
+    "description": "Xem Ngoại Hạng Anh 2026-27 trọn vẹn trên FPT Play với chất lượng lên đến 4K cùng gói V.VIP 1/V.VIP 2 trên FPT Play hoặc chọn Combo Internet truyền hình V.VIP.",
+    "desktopImage": "/assets/premier-league/images/6b1780811b5b7_ftel30-khao-lon-camera-ai-cloud-12-thang-1920x560.jpg",
+    "mobileImage": "/assets/premier-league/images/6b17808728cbb_ftel30-khao-lon-camera-ai-cloud-12-thang-750x486.jpg",
+    "modal": {
+      "notInternetImgDesktop": "/assets/premier-league/images/btn-bg-modal-sky.png",
+      "notInternetImgMobile": "/assets/premier-league/images/btn-bg-modal-sky-mb.png",
+      "hasInternetImgDesktop": "/assets/premier-league/images/btn-bg-modal-vvip2.png",
+      "hasInternetImgMobile": "/assets/premier-league/images/btn-bg-modal-vvip2-mb.png"
+    }
+  },
+  "highlightComparison": {
+    "title": "Xem Ngoại Hạng Anh 2026-27 trên FPT Play: Trực tiếp 4K",
+    "subtitle": "So sánh nhanh 3 gói Combo Internet + Ngoại Hạng Anh phổ biến theo khu vực",
+    "featuredIds": [
+      "combo-internet-giga-vvip-lite",
+      "combo-internet-sky-vvip-lite",
+      "combo-internet-meta-vvip-lite"
+    ],
+    "personas": {
+      "combo-internet-giga-vvip-lite": "Phù hợp cá nhân",
+      "combo-internet-sky-vvip-lite": "Phù hợp hộ gia đình",
+      "combo-internet-meta-vvip-lite": "Phù hợp game thủ, quán cafe, nhà hàng"
+    }
+  },
+  "comboSection": {
+    "title": "Bảng giá gói xem Ngoại Hạng Anh 2026-27 với Combo internet truyền hình V.VIP Lite",
+    "description": "Internet tốc độ cao, trải nghiệm xem Ngoại Hạng Anh sắc nét đến 4K trên FPT Play, kết hợp gần 120 kênh truyền hình và nhiều nội dung giải trí cho cả gia đình."
+  },
+  "vvipSection": {
+    "title": "Bảng giá Xem Ngoại Hạng Anh 2026-27 với gói V.VIP FPT Play",
+    "description": "Dành cho khách hàng đã có Internet ổn định, muốn sở hữu bản quyền xem Ngoại Hạng Anh & FA Cup ngay trên mọi thiết bị."
+  },
+  "promotionSection": {
+    "title": "Đăng ký xem Ngoại Hạng Anh 2026-27 trên FPT Play tháng này có khuyến mãi gì?",
+    "subtitle": "Trải nghiệm trọn vẹn 380 trận đấu đỉnh cao với hạ tầng Wi-Fi 6 và hệ sinh thái FPT Play",
+    "bannerImage": "/assets/premier-league/images/6a7e7f3c70f8d_Artboard-3.webp",
+    "cards": [
+      {
+        "title": "Ưu đãi nhận camera kèm Cloud, giảm 50k khi trả sau",
+        "description": "Chỉ từ 220K/tháng sở hữu Combo Internet - Truyền hình - Xem trọn Ngoại Hạng Anh trọn bộ kết nối, giải trí. Nhận thêm Camera AI kèm Cloud, giảm 50k khi thanh toán trả sau.",
+        "icon": "/assets/premier-league/images/6a7bdd9583bd4_1786502549.png"
+      },
+      {
+        "title": "Hệ sinh thái giải trí đa dạng",
+        "description": "Xem Ngoại hạng Anh trọn vẹn, AFF ASEAN Hyundai Cup 2026, The Emirates FA Cup, LPBank V.League 1 và gần 120 kênh thể thao, giải trí hấp dẫn khác.",
+        "icon": "/assets/premier-league/images/6a7bddb013dfb_1786502576.png"
+      },
+      {
+        "title": "Hỗ trợ xem Ngoại Hạng Anh 4K đa thiết bị",
+        "description": "Hỗ trợ TV, Box, Mobile, Web, Desktop App với chất lượng 4K, Full HD 1080p sắc nét.",
+        "icon": "/assets/premier-league/images/6a7bddc1dd7a9_1786502593.png"
+      },
+      {
+        "title": "Xem Ngoại Hạng Anh đồng thời trên 2 thiết bị",
+        "description": "Xem đồng thời Ngoại hạng Anh và FA Cup trên 2 thiết bị, thưởng thức các nội dung giải trí khác trên tối đa 5 thiết bị.",
+        "icon": "/assets/premier-league/images/6a7bddd39763b_1786502611.png"
+      }
+    ]
+  },
+  "pressNews": {
+    "title": "Báo chí nói gì về Internet FPT",
+    "items": [
+      {
+        "title": "Đại diện FPT nhận giải thưởng cho Giải pháp Internet toàn diện",
+        "source": "VnExpress",
+        "image": "/assets/premier-league/images/img-news-1.png",
+        "logo": "/assets/premier-league/images/logo-vnexpress.png"
+      },
+      {
+        "title": "Speed Test Internet FPT: Một phép đo lại trở thành ‘chuẩn mực’ chất lượng Internet",
+        "source": "Tuổi Trẻ",
+        "image": "/assets/premier-league/images/img-news-2.png",
+        "logo": "/assets/premier-league/images/logo-tuoitre.png"
+      },
+      {
+        "title": "FPT tiên phong đưa internet 10Gbps đến tay người dùng Việt",
+        "source": "Dân Trí",
+        "image": "/assets/premier-league/images/img-news-3.png",
+        "logo": "/assets/premier-league/images/logo-dantri.png"
+      },
+      {
+        "title": "FPT được vinh danh 'Nhà mạng được yêu thích nhất'",
+        "source": "Tuổi Trẻ",
+        "image": "/assets/premier-league/images/img-news-4.png",
+        "logo": "/assets/premier-league/images/logo-tuoitre.png"
+      }
+    ]
+  },
+  "faqsTitle": "Xem Ngoại Hạng Anh 2026-27 trực tiếp ở đâu, kênh nào, có khuyến mãi gì?",
+  "faqs": [
+    {
+      "question": "Xem Ngoại Hạng Anh 2026-27 ở đâu, kênh nào?",
+      "answer": "FPT là đơn vị có bản quyền phát sóng trực tiếp Ngoại Hạng Anh mùa giải 2026-2027. Bạn có thể xem trực tiếp Ngoại Hạng Anh 2026/2027 trên FPT Play thông qua các gói Combo Internet truyền hình V.VIP như GIGA V.VIP Lite, SKY V.VIP Lite và META V.VIP Lite,..."
+    },
+    {
+      "question": "Đăng ký xem Ngoại Hạng Anh tháng 11 có khuyến mãi gì?",
+      "answer": "Đăng ký Combo Internet V.VIP trong tháng này, bạnh có thể được nhận khuyến mãi nhận thêm Camera kèm Cloud miễn phí đến 12 tháng khi đăng ký trả trước từ 3 tháng, giảm 50.000 đồng khi chọn thanh toán trả sau."
+    },
+    {
+      "question": "Ngoài xem Ngoại Hạng Anh, đăng ký Combo internet truyền hình V.VIP còn nhận thêm những quyền lợi gì?",
+      "answer": "Ngoài quyền xem trọn Ngoại Hạng Anh trên FPT Play, Combo Internet Truyền hình V.VIP còn tích hợp đường truyền Internet tốc độ cao, modem Wi-Fi 6 băng tần kép và khả năng kết nối nhiều thiết bị cùng lúc, phù hợp cho học tập, làm việc, chơi game, họp video, livestream và xem nội dung 4K ổn định hơn. Về giải trí, khách hàng còn có thể theo dõi AFF ASEAN Hyundai Cup 2026, Emirates FA Cup, LPBank V.League, gần 120 kênh truyền hình, cùng kho phim, game show và nhiều nội dung giải trí khác trên FPT Play."
+    },
+    {
+      "question": "Combo internet truyền hình V.VIP hỗ trợ bao nhiêu thiết bị kết nối Internet và xem các chương trình giải trí?",
+      "answer": "Tùy từng gói, khả năng kết nối Internet sẽ khác nhau: Combo GIGA VVIP hỗ trợ khoảng 10–15 thiết bị , Combo SKY VVIP khoảng 15–25 thiết bị , còn Combo META VVIP phù hợp nhu cầu từ khoảng 25 thiết bị . Các thiết bị có thể gồm điện thoại, laptop, Smart TV, camera và thiết bị nhà thông minh. Với nội dung Ngoại Hạng Anh , khách hàng có thể xem đồng thời trên 2 thiết bị theo quyền lợi gói, qua các nền tảng như Smart TV, FPT Play Box, điện thoại, web hoặc ứng dụng. Đối với các nội dung giải trí khác trên FPT Play , số thiết bị sử dụng đồng thời có thể khác với quyền xem Ngoại Hạng Anh và phụ thuộc vào chính sách của từng gói. Nên kiểm tra chi tiết quyền lợi tại thời điểm đăng ký."
+    },
+    {
+      "question": "Cách đăng ký xem Ngoại Hạng Anh với FPT ở đâu, thế nào?",
+      "answer": "Bạn có thể đăng ký xem trọn Ngoại Hạng Anh trên FPT Play theo 2 hình thức: mua gói V.VIP  hoặc đăng ký Combo Internet + Truyền hình V.VIP . Trong đó, nếu gia đình vừa cần Internet tốc độ cao vừa muốn xem bóng đá ổn định trên nhiều thiết bị, Combo V.VIP là lựa chọn nên ưu tiên. Combo Internet + Truyền hình V.VIP GIGA V.VIP: từ 220.000đ/tháng. SKY V.VIP: từ 239.000đ/tháng. META V.VIP: từ 339.000đ/tháng. Combo V.VIP tích hợp Internet tốc độ cao, Wi-Fi 6 và FPT Play trong cùng một gói , hỗ trợ xem Ngoại Hạng Anh Full HD/4K, gần 120 kênh truyền hình và nhiều nội dung giải trí khác. Tùy gói, tốc độ Internet từ 300Mbps/300Mbps đến 1Gbps/1Gbps , phù hợp từ cá nhân đến gia đình có nhiều thiết bị kết nối. Gói FPT Play V.VIP độc lập V.VIP 1: 130.000đ/tháng, xem Ngoại Hạng Anh & FA Cup trên 1 thiết bị. V.VIP 2: 160.000đ/tháng, xem Ngoại Hạng Anh & FA Cup trên 2 thiết bị. Phù hợp nếu bạn đã có sẵn Internet và chỉ cần mua thêm quyền xem FPT Play. Nếu đăng ký mới, nên ưu tiên đăng ký online trên FPT.vn để chọn Combo phù hợp và nhận các ưu đãi đang áp dụng tại thời điểm đăng ký. Đăng ký Combo V.VIP xem Ngoại Hạng Anh: https://fpt.vn/ngoai-hang-anh/"
+    },
+    {
+      "question": "Dàn bình luận viên Ngoại Hạng Anh của FPT có những ai?",
+      "answer": "Theo công bố, dàn bình luận viên Ngoại Hạng Anh chính thức bao gồm  Xuân Tín, Hải Thanh, Hoàng Hải, Huy Phước, Hoàng Long, Nguyễn Thông, Ngọc Khánh, Tuấn Khoa, Xuân Mai,... Đây đều là những cái tên quen thuộc với người hâm mộ bóng đá nói riêng và Ngoại Hạng Anh nói riêng."
+    },
+    {
+      "question": "Xem Ngoại hạng Anh trên Combo Internet thể thao được mấy thiết bị cùng lúc?",
+      "answer": "Với Combo Internet thể thao  của FPT, cả nhà có thể xem trên nhiều thiết bị cùng lúc (Smart TV, TV Box, điện thoại…). Tùy gói, số lượng thiết bị xem Ngoại hạng Anh đồng thời sẽ khác nhau – chi tiết được ghi rõ trong mô tả gói cước."
+    },
+    {
+      "question": "Đăng ký gói cước Internet FPT nào xem được Ngoại Hạng Anh?",
+      "answer": "Bạn có thể xem Ngoại Hạng Anh trên FPT Play theo 2 nhóm gói: Combo Internet + Truyền hình V.VIP: phù hợp hơn nếu bạn vừa cần lắp Internet tại nhà vừa muốn xem Ngoại Hạng Anh. GIGA V.VIP: từ 220.000đ/tháng, Internet 300Mbps/300Mbps, phù hợp khoảng 10–15 thiết bị. SKY V.VIP: từ 239.000đ/tháng, Internet 1Gbps/300Mbps, phù hợp khoảng 15–25 thiết bị. META V.VIP: từ 339.000đ/tháng, Internet 1Gbps/1Gbps, phù hợp nhu cầu tải cao và nhiều thiết bị. Gói V.VIP độc lập: phù hợp nếu bạn đã có sẵn Internet và chỉ cần mua quyền xem trên FPT Play. V.VIP 1: 130.000đ/tháng, xem Ngoại Hạng Anh và FA Cup trên 1 thiết bị. V.VIP 2: 160.000đ/tháng, xem Ngoại Hạng Anh và FA Cup trên 2 thiết bị. Các Combo V.VIP đều tích hợp Wi-Fi 6 + Internet tốc độ cao + FPT Play , hỗ trợ xem Ngoại Hạng Anh Full HD/4K theo quyền lợi gói, gần 120 kênh truyền hình và nhiều nội dung thể thao, phim, giải trí khác. Nếu đăng ký mới cả Internet và FPT Play, Combo V.VIP thường là lựa chọn tối ưu hơn vì gộp nhiều dịch vụ trong một gói thay vì mua riêng từng dịch vụ."
+    }
+  ]
+}

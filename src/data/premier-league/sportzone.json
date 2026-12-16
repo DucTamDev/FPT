@@ -1,0 +1,1041 @@
+{
+  "upcoming": {
+    "activeRound": "Vòng 16",
+    "rounds": [
+      {
+        "index": 16,
+        "name": "Vòng 16",
+        "matches": [
+          {
+            "id": "Match:3jtf2ipbxud9pj8qt60p",
+            "scheduledAt": "2026-12-19T19:30:00",
+            "status": "scheduled",
+            "timeLabel": "Chưa diễn ra",
+            "scoreFinal": null,
+            "homeTeam": {
+              "name": "Brentford",
+              "shortCode": "BRE",
+              "logo": "/assets/premier-league/clubs/236_1785987484438.png"
+            },
+            "awayTeam": {
+              "name": "Newcastle United",
+              "shortCode": "NEW",
+              "logo": "/assets/premier-league/clubs/newcastle_1793346513567.png"
+            }
+          },
+          {
+            "id": "Match:08sms93kop070v6e8h2s",
+            "scheduledAt": "2026-12-19T22:00:00",
+            "status": "scheduled",
+            "timeLabel": "Chưa diễn ra",
+            "scoreFinal": null,
+            "homeTeam": {
+              "name": "AFC Bournemouth",
+              "shortCode": "BOU",
+              "logo": "/assets/premier-league/clubs/52_1785987914757.png"
+            },
+            "awayTeam": {
+              "name": "Coventry City",
+              "shortCode": "COV",
+              "logo": "/assets/premier-league/clubs/117_1785987928983.png"
+            }
+          },
+          {
+            "id": "Match:f85n521o1ce3p43yltuf",
+            "scheduledAt": "2026-12-19T22:00:00",
+            "status": "scheduled",
+            "timeLabel": "Chưa diễn ra",
+            "scoreFinal": null,
+            "homeTeam": {
+              "name": "Manchester City",
+              "shortCode": "MCI",
+              "logo": "/assets/premier-league/clubs/9_1785988716523.png"
+            },
+            "awayTeam": {
+              "name": "Hull City",
+              "shortCode": "HUL",
+              "logo": "/assets/premier-league/clubs/22_1785987988708.png"
+            }
+          },
+          {
+            "id": "Match:o3qeiqmxejqy143km366",
+            "scheduledAt": "2026-12-19T22:00:00",
+            "status": "scheduled",
+            "timeLabel": "Chưa diễn ra",
+            "scoreFinal": null,
+            "homeTeam": {
+              "name": "Leeds United",
+              "shortCode": "LEE",
+              "logo": "/assets/premier-league/clubs/71_1785988623606.png"
+            },
+            "awayTeam": {
+              "name": "Fulham",
+              "shortCode": "FUL",
+              "logo": "/assets/premier-league/clubs/11_1785987436210.png"
+            }
+          },
+          {
+            "id": "Match:qtqs47kiro5nq7v8mfrr",
+            "scheduledAt": "2026-12-20T00:30:00",
+            "status": "scheduled",
+            "timeLabel": "Chưa diễn ra",
+            "scoreFinal": null,
+            "homeTeam": {
+              "name": "Liverpool",
+              "shortCode": "LIV",
+              "logo": "/assets/premier-league/clubs/8_1785988671821.png"
+            },
+            "awayTeam": {
+              "name": "Tottenham Hotspur",
+              "shortCode": "TOT",
+              "logo": "/assets/premier-league/clubs/6_1785988573848.png"
+            }
+          },
+          {
+            "id": "Match:2bg1z5ssa51e56jtvqe6",
+            "scheduledAt": "2026-12-20T21:00:00",
+            "status": "scheduled",
+            "timeLabel": "Chưa diễn ra",
+            "scoreFinal": null,
+            "homeTeam": {
+              "name": "Nottingham Forest",
+              "shortCode": "NFO",
+              "logo": "/assets/premier-league/clubs/63_1785988442539.png"
+            },
+            "awayTeam": {
+              "name": "Everton",
+              "shortCode": "EVE",
+              "logo": "/assets/premier-league/clubs/13_1785987511414.png"
+            }
+          },
+          {
+            "id": "Match:mp90ys3bfidzlruun3fa",
+            "scheduledAt": "2026-12-20T21:00:00",
+            "status": "scheduled",
+            "timeLabel": "Chưa diễn ra",
+            "scoreFinal": null,
+            "homeTeam": {
+              "name": "Brighton & Hove Albion",
+              "shortCode": "BHA",
+              "logo": "/assets/premier-league/clubs/78_1785987602836.png"
+            },
+            "awayTeam": {
+              "name": "Ipswich Town",
+              "shortCode": "IPS",
+              "logo": "/assets/premier-league/clubs/116_1785987885514.png"
+            }
+          },
+          {
+            "id": "Match:njgm24irfxwxlvsgy1r1",
+            "scheduledAt": "2026-12-20T21:00:00",
+            "status": "scheduled",
+            "timeLabel": "Chưa diễn ra",
+            "scoreFinal": null,
+            "homeTeam": {
+              "name": "Sunderland",
+              "shortCode": "SUN",
+              "logo": "/assets/premier-league/clubs/3_1785988345024.png"
+            },
+            "awayTeam": {
+              "name": "Crystal Palace",
+              "shortCode": "CRY",
+              "logo": "/assets/premier-league/clubs/51_1785987815333.png"
+            }
+          },
+          {
+            "id": "Match:unoi6v6qqdw67sn8irr4",
+            "scheduledAt": "2026-12-20T23:30:00",
+            "status": "scheduled",
+            "timeLabel": "Chưa diễn ra",
+            "scoreFinal": null,
+            "homeTeam": {
+              "name": "Arsenal",
+              "shortCode": "ARS",
+              "logo": "/assets/premier-league/clubs/19_1785987784791.png"
+            },
+            "awayTeam": {
+              "name": "Manchester United",
+              "shortCode": "MUN",
+              "logo": "/assets/premier-league/clubs/14_1785987564888.png"
+            }
+          },
+          {
+            "id": "Match:1qeb8elq82llztoajwq4",
+            "scheduledAt": "2026-12-22T03:00:00",
+            "status": "cancelled",
+            "timeLabel": "Đã hủy",
+            "scoreFinal": null,
+            "homeTeam": {
+              "name": "Chelsea",
+              "shortCode": "CHE",
+              "logo": "/assets/premier-league/clubs/18_1785987740265.png"
+            },
+            "awayTeam": {
+              "name": "Aston Villa",
+              "shortCode": "AVL",
+              "logo": "/assets/premier-league/clubs/15_1785987613207.png"
+            }
+          }
+        ]
+      },
+      {
+        "index": 17,
+        "name": "Vòng 17",
+        "matches": [
+          {
+            "id": "Match:ww41vwk20uljfb7hrfzr",
+            "scheduledAt": "2026-12-26T19:30:00",
+            "status": "scheduled",
+            "timeLabel": "Chưa diễn ra",
+            "scoreFinal": null,
+            "homeTeam": {
+              "name": "Aston Villa",
+              "shortCode": "AVL",
+              "logo": "/assets/premier-league/clubs/15_1785987613207.png"
+            },
+            "awayTeam": {
+              "name": "Leeds United",
+              "shortCode": "LEE",
+              "logo": "/assets/premier-league/clubs/71_1785988623606.png"
+            }
+          },
+          {
+            "id": "Match:5a72srdy4wy2de1xhukq",
+            "scheduledAt": "2026-12-26T22:00:00",
+            "status": "scheduled",
+            "timeLabel": "Chưa diễn ra",
+            "scoreFinal": null,
+            "homeTeam": {
+              "name": "Everton",
+              "shortCode": "EVE",
+              "logo": "/assets/premier-league/clubs/13_1785987511414.png"
+            },
+            "awayTeam": {
+              "name": "Sunderland",
+              "shortCode": "SUN",
+              "logo": "/assets/premier-league/clubs/3_1785988345024.png"
+            }
+          },
+          {
+            "id": "Match:77touwh03lygwoisplve",
+            "scheduledAt": "2026-12-26T22:00:00",
+            "status": "scheduled",
+            "timeLabel": "Chưa diễn ra",
+            "scoreFinal": null,
+            "homeTeam": {
+              "name": "Ipswich Town",
+              "shortCode": "IPS",
+              "logo": "/assets/premier-league/clubs/116_1785987885514.png"
+            },
+            "awayTeam": {
+              "name": "Brentford",
+              "shortCode": "BRE",
+              "logo": "/assets/premier-league/clubs/236_1785987484438.png"
+            }
+          },
+          {
+            "id": "Match:fy9fdyau5az4966x4qz4",
+            "scheduledAt": "2026-12-26T22:00:00",
+            "status": "scheduled",
+            "timeLabel": "Chưa diễn ra",
+            "scoreFinal": null,
+            "homeTeam": {
+              "name": "Tottenham Hotspur",
+              "shortCode": "TOT",
+              "logo": "/assets/premier-league/clubs/6_1785988573848.png"
+            },
+            "awayTeam": {
+              "name": "AFC Bournemouth",
+              "shortCode": "BOU",
+              "logo": "/assets/premier-league/clubs/52_1785987914757.png"
+            }
+          },
+          {
+            "id": "Match:jzy6qu650vgfz125wokp",
+            "scheduledAt": "2026-12-26T22:00:00",
+            "status": "scheduled",
+            "timeLabel": "Chưa diễn ra",
+            "scoreFinal": null,
+            "homeTeam": {
+              "name": "Fulham",
+              "shortCode": "FUL",
+              "logo": "/assets/premier-league/clubs/11_1785987436210.png"
+            },
+            "awayTeam": {
+              "name": "Brighton & Hove Albion",
+              "shortCode": "BHA",
+              "logo": "/assets/premier-league/clubs/78_1785987602836.png"
+            }
+          },
+          {
+            "id": "Match:sqyu9n3dpuy05qagilqh",
+            "scheduledAt": "2026-12-27T00:30:00",
+            "status": "scheduled",
+            "timeLabel": "Chưa diễn ra",
+            "scoreFinal": null,
+            "homeTeam": {
+              "name": "Hull City",
+              "shortCode": "HUL",
+              "logo": "/assets/premier-league/clubs/22_1785987988708.png"
+            },
+            "awayTeam": {
+              "name": "Liverpool",
+              "shortCode": "LIV",
+              "logo": "/assets/premier-league/clubs/8_1785988671821.png"
+            }
+          },
+          {
+            "id": "Match:4u57jbjognfcpsl5uv5e",
+            "scheduledAt": "2026-12-27T03:00:00",
+            "status": "scheduled",
+            "timeLabel": "Chưa diễn ra",
+            "scoreFinal": null,
+            "homeTeam": {
+              "name": "Newcastle United",
+              "shortCode": "NEW",
+              "logo": "/assets/premier-league/clubs/newcastle_1793346513567.png"
+            },
+            "awayTeam": {
+              "name": "Manchester City",
+              "shortCode": "MCI",
+              "logo": "/assets/premier-league/clubs/9_1785988716523.png"
+            }
+          },
+          {
+            "id": "Match:dhbdtwu7lmxmahyla5gp",
+            "scheduledAt": "2026-12-27T21:00:00",
+            "status": "scheduled",
+            "timeLabel": "Chưa diễn ra",
+            "scoreFinal": null,
+            "homeTeam": {
+              "name": "Coventry City",
+              "shortCode": "COV",
+              "logo": "/assets/premier-league/clubs/117_1785987928983.png"
+            },
+            "awayTeam": {
+              "name": "Chelsea",
+              "shortCode": "CHE",
+              "logo": "/assets/premier-league/clubs/18_1785987740265.png"
+            }
+          },
+          {
+            "id": "Match:av0i5oaa8y0qno21kfkt",
+            "scheduledAt": "2026-12-27T23:30:00",
+            "status": "scheduled",
+            "timeLabel": "Chưa diễn ra",
+            "scoreFinal": null,
+            "homeTeam": {
+              "name": "Manchester United",
+              "shortCode": "MUN",
+              "logo": "/assets/premier-league/clubs/14_1785987564888.png"
+            },
+            "awayTeam": {
+              "name": "Nottingham Forest",
+              "shortCode": "NFO",
+              "logo": "/assets/premier-league/clubs/63_1785988442539.png"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "past": {
+    "activeRound": "Vòng 15",
+    "rounds": [
+      {
+        "index": 14,
+        "name": "Vòng 14",
+        "matches": [
+          {
+            "id": "Match:gkiet0nwshoq6tmaiuv6",
+            "scheduledAt": "2026-12-05T19:30:00",
+            "status": "final",
+            "timeLabel": "Đã kết thúc",
+            "scoreFinal": [
+              3,
+              0
+            ],
+            "homeTeam": {
+              "name": "Chelsea",
+              "shortCode": "CHE",
+              "logo": "/assets/premier-league/clubs/18_1785987740265.png"
+            },
+            "awayTeam": {
+              "name": "Liverpool",
+              "shortCode": "LIV",
+              "logo": "/assets/premier-league/clubs/8_1785988671821.png"
+            }
+          },
+          {
+            "id": "Match:s5ip12zjq4poltyo94tu",
+            "scheduledAt": "2026-12-05T22:00:00",
+            "status": "final",
+            "timeLabel": "Đã kết thúc",
+            "scoreFinal": [
+              2,
+              1
+            ],
+            "homeTeam": {
+              "name": "Leeds United",
+              "shortCode": "LEE",
+              "logo": "/assets/premier-league/clubs/71_1785988623606.png"
+            },
+            "awayTeam": {
+              "name": "Ipswich Town",
+              "shortCode": "IPS",
+              "logo": "/assets/premier-league/clubs/116_1785987885514.png"
+            }
+          },
+          {
+            "id": "Match:wz1vpeylvmmq3cet9jv7",
+            "scheduledAt": "2026-12-05T22:00:00",
+            "status": "final",
+            "timeLabel": "Đã kết thúc",
+            "scoreFinal": [
+              3,
+              3
+            ],
+            "homeTeam": {
+              "name": "Aston Villa",
+              "shortCode": "AVL",
+              "logo": "/assets/premier-league/clubs/15_1785987613207.png"
+            },
+            "awayTeam": {
+              "name": "Crystal Palace",
+              "shortCode": "CRY",
+              "logo": "/assets/premier-league/clubs/51_1785987815333.png"
+            }
+          },
+          {
+            "id": "Match:zr19sei4yy2mj9fn4xpr",
+            "scheduledAt": "2026-12-05T22:00:00",
+            "status": "final",
+            "timeLabel": "Đã kết thúc",
+            "scoreFinal": [
+              0,
+              2
+            ],
+            "homeTeam": {
+              "name": "AFC Bournemouth",
+              "shortCode": "BOU",
+              "logo": "/assets/premier-league/clubs/52_1785987914757.png"
+            },
+            "awayTeam": {
+              "name": "Hull City",
+              "shortCode": "HUL",
+              "logo": "/assets/premier-league/clubs/22_1785987988708.png"
+            }
+          },
+          {
+            "id": "Match:0cuhhbz1cspwfj13qqd6",
+            "scheduledAt": "2026-12-05T23:35:00",
+            "status": "final",
+            "timeLabel": "Đã kết thúc",
+            "scoreFinal": [
+              3,
+              1
+            ],
+            "homeTeam": {
+              "name": "Manchester United",
+              "shortCode": "MUN",
+              "logo": "/assets/premier-league/clubs/14_1785987564888.png"
+            },
+            "awayTeam": {
+              "name": "Coventry City",
+              "shortCode": "COV",
+              "logo": "/assets/premier-league/clubs/117_1785987928983.png"
+            }
+          },
+          {
+            "id": "Match:1p36mayz25q43lyx83ew",
+            "scheduledAt": "2026-12-06T00:30:00",
+            "status": "final",
+            "timeLabel": "Đã kết thúc",
+            "scoreFinal": [
+              0,
+              0
+            ],
+            "homeTeam": {
+              "name": "Nottingham Forest",
+              "shortCode": "NFO",
+              "logo": "/assets/premier-league/clubs/63_1785988442539.png"
+            },
+            "awayTeam": {
+              "name": "Brighton & Hove Albion",
+              "shortCode": "BHA",
+              "logo": "/assets/premier-league/clubs/78_1785987602836.png"
+            }
+          },
+          {
+            "id": "Match:hp5opebc2xi3it05ytok",
+            "scheduledAt": "2026-12-06T03:00:00",
+            "status": "final",
+            "timeLabel": "Đã kết thúc",
+            "scoreFinal": [
+              1,
+              1
+            ],
+            "homeTeam": {
+              "name": "Brentford",
+              "shortCode": "BRE",
+              "logo": "/assets/premier-league/clubs/236_1785987484438.png"
+            },
+            "awayTeam": {
+              "name": "Manchester City",
+              "shortCode": "MCI",
+              "logo": "/assets/premier-league/clubs/9_1785988716523.png"
+            }
+          },
+          {
+            "id": "Match:drcjsj84ysqcum2iwfh8",
+            "scheduledAt": "2026-12-06T21:00:00",
+            "status": "final",
+            "timeLabel": "Đã kết thúc",
+            "scoreFinal": [
+              0,
+              1
+            ],
+            "homeTeam": {
+              "name": "Newcastle United",
+              "shortCode": "NEW",
+              "logo": "/assets/premier-league/clubs/newcastle_1793346513567.png"
+            },
+            "awayTeam": {
+              "name": "Sunderland",
+              "shortCode": "SUN",
+              "logo": "/assets/premier-league/clubs/3_1785988345024.png"
+            }
+          },
+          {
+            "id": "Match:v78m6wwan5bsjq4edcqz",
+            "scheduledAt": "2026-12-06T21:00:00",
+            "status": "final",
+            "timeLabel": "Đã kết thúc",
+            "scoreFinal": [
+              2,
+              2
+            ],
+            "homeTeam": {
+              "name": "Everton",
+              "shortCode": "EVE",
+              "logo": "/assets/premier-league/clubs/13_1785987511414.png"
+            },
+            "awayTeam": {
+              "name": "Fulham",
+              "shortCode": "FUL",
+              "logo": "/assets/premier-league/clubs/11_1785987436210.png"
+            }
+          },
+          {
+            "id": "Match:dwyxqrjtiv33m6r5y08o",
+            "scheduledAt": "2026-12-06T23:30:00",
+            "status": "final",
+            "timeLabel": "Đã kết thúc",
+            "scoreFinal": [
+              1,
+              1
+            ],
+            "homeTeam": {
+              "name": "Tottenham Hotspur",
+              "shortCode": "TOT",
+              "logo": "/assets/premier-league/clubs/6_1785988573848.png"
+            },
+            "awayTeam": {
+              "name": "Arsenal",
+              "shortCode": "ARS",
+              "logo": "/assets/premier-league/clubs/19_1785987784791.png"
+            }
+          }
+        ]
+      },
+      {
+        "index": 15,
+        "name": "Vòng 15",
+        "matches": [
+          {
+            "id": "Match:89v2pthqvrgxslvmw11r",
+            "scheduledAt": "2026-12-12T22:00:00",
+            "status": "final",
+            "timeLabel": "Đã kết thúc",
+            "scoreFinal": [
+              0,
+              0
+            ],
+            "homeTeam": {
+              "name": "Liverpool",
+              "shortCode": "LIV",
+              "logo": "/assets/premier-league/clubs/8_1785988671821.png"
+            },
+            "awayTeam": {
+              "name": "Leeds United",
+              "shortCode": "LEE",
+              "logo": "/assets/premier-league/clubs/71_1785988623606.png"
+            }
+          },
+          {
+            "id": "Match:al0dw4quhjp7mbn704vb",
+            "scheduledAt": "2026-12-12T22:00:00",
+            "status": "final",
+            "timeLabel": "Đã kết thúc",
+            "scoreFinal": [
+              0,
+              2
+            ],
+            "homeTeam": {
+              "name": "Fulham",
+              "shortCode": "FUL",
+              "logo": "/assets/premier-league/clubs/11_1785987436210.png"
+            },
+            "awayTeam": {
+              "name": "Brentford",
+              "shortCode": "BRE",
+              "logo": "/assets/premier-league/clubs/236_1785987484438.png"
+            }
+          },
+          {
+            "id": "Match:p6owu9wqu3904s5i5ei2",
+            "scheduledAt": "2026-12-12T22:00:00",
+            "status": "final",
+            "timeLabel": "Đã kết thúc",
+            "scoreFinal": [
+              0,
+              3
+            ],
+            "homeTeam": {
+              "name": "Ipswich Town",
+              "shortCode": "IPS",
+              "logo": "/assets/premier-league/clubs/116_1785987885514.png"
+            },
+            "awayTeam": {
+              "name": "Newcastle United",
+              "shortCode": "NEW",
+              "logo": "/assets/premier-league/clubs/newcastle_1793346513567.png"
+            }
+          },
+          {
+            "id": "Match:0rtizwibyh29a89vlw47",
+            "scheduledAt": "2026-12-13T00:30:00",
+            "status": "final",
+            "timeLabel": "Đã kết thúc",
+            "scoreFinal": [
+              3,
+              3
+            ],
+            "homeTeam": {
+              "name": "Manchester City",
+              "shortCode": "MCI",
+              "logo": "/assets/premier-league/clubs/9_1785988716523.png"
+            },
+            "awayTeam": {
+              "name": "Chelsea",
+              "shortCode": "CHE",
+              "logo": "/assets/premier-league/clubs/18_1785987740265.png"
+            }
+          },
+          {
+            "id": "Match:8g0v1z6b7qvy7zaa0isl",
+            "scheduledAt": "2026-12-13T21:00:00",
+            "status": "final",
+            "timeLabel": "Đã kết thúc",
+            "scoreFinal": [
+              4,
+              1
+            ],
+            "homeTeam": {
+              "name": "Arsenal",
+              "shortCode": "ARS",
+              "logo": "/assets/premier-league/clubs/19_1785987784791.png"
+            },
+            "awayTeam": {
+              "name": "AFC Bournemouth",
+              "shortCode": "BOU",
+              "logo": "/assets/premier-league/clubs/52_1785987914757.png"
+            }
+          },
+          {
+            "id": "Match:pdo0jfve86n1o41qj8wr",
+            "scheduledAt": "2026-12-13T21:00:00",
+            "status": "final",
+            "timeLabel": "Đã kết thúc",
+            "scoreFinal": [
+              2,
+              1
+            ],
+            "homeTeam": {
+              "name": "Brighton & Hove Albion",
+              "shortCode": "BHA",
+              "logo": "/assets/premier-league/clubs/78_1785987602836.png"
+            },
+            "awayTeam": {
+              "name": "Everton",
+              "shortCode": "EVE",
+              "logo": "/assets/premier-league/clubs/13_1785987511414.png"
+            }
+          },
+          {
+            "id": "Match:ustrnjfox39sk4d2dtbf",
+            "scheduledAt": "2026-12-13T21:00:00",
+            "status": "final",
+            "timeLabel": "Đã kết thúc",
+            "scoreFinal": [
+              2,
+              2
+            ],
+            "homeTeam": {
+              "name": "Sunderland",
+              "shortCode": "SUN",
+              "logo": "/assets/premier-league/clubs/3_1785988345024.png"
+            },
+            "awayTeam": {
+              "name": "Nottingham Forest",
+              "shortCode": "NFO",
+              "logo": "/assets/premier-league/clubs/63_1785988442539.png"
+            }
+          },
+          {
+            "id": "Match:z69zsotf0eglckb2pktc",
+            "scheduledAt": "2026-12-13T23:30:00",
+            "status": "final",
+            "timeLabel": "Đã kết thúc",
+            "scoreFinal": [
+              0,
+              6
+            ],
+            "homeTeam": {
+              "name": "Coventry City",
+              "shortCode": "COV",
+              "logo": "/assets/premier-league/clubs/117_1785987928983.png"
+            },
+            "awayTeam": {
+              "name": "Aston Villa",
+              "shortCode": "AVL",
+              "logo": "/assets/premier-league/clubs/15_1785987613207.png"
+            }
+          },
+          {
+            "id": "Match:ioky5rg2oub7cls84jxo",
+            "scheduledAt": "2026-12-14T02:00:00",
+            "status": "final",
+            "timeLabel": "Đã kết thúc",
+            "scoreFinal": [
+              2,
+              1
+            ],
+            "homeTeam": {
+              "name": "Crystal Palace",
+              "shortCode": "CRY",
+              "logo": "/assets/premier-league/clubs/51_1785987815333.png"
+            },
+            "awayTeam": {
+              "name": "Manchester United",
+              "shortCode": "MUN",
+              "logo": "/assets/premier-league/clubs/14_1785987564888.png"
+            }
+          },
+          {
+            "id": "Match:t1tfk6zd8b1noycdxe9r",
+            "scheduledAt": "2026-12-15T03:00:00",
+            "status": "final",
+            "timeLabel": "Đã kết thúc",
+            "scoreFinal": [
+              2,
+              0
+            ],
+            "homeTeam": {
+              "name": "Hull City",
+              "shortCode": "HUL",
+              "logo": "/assets/premier-league/clubs/22_1785987988708.png"
+            },
+            "awayTeam": {
+              "name": "Tottenham Hotspur",
+              "shortCode": "TOT",
+              "logo": "/assets/premier-league/clubs/6_1785988573848.png"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "standings": [
+    {
+      "rank": 1,
+      "teamName": "Arsenal",
+      "teamLogo": "/assets/premier-league/clubs/19_1785987784791.png",
+      "played": 15,
+      "wins": 10,
+      "draws": 4,
+      "losses": 1,
+      "goalsFor": 25,
+      "goalsAgainst": 12,
+      "goalDifference": 13,
+      "points": 34,
+      "recentResults": []
+    },
+    {
+      "rank": 2,
+      "teamName": "Manchester City",
+      "teamLogo": "/assets/premier-league/clubs/9_1785988716523.png",
+      "played": 15,
+      "wins": 8,
+      "draws": 4,
+      "losses": 3,
+      "goalsFor": 30,
+      "goalsAgainst": 20,
+      "goalDifference": 10,
+      "points": 28,
+      "recentResults": []
+    },
+    {
+      "rank": 3,
+      "teamName": "Brighton & Hove Albion",
+      "teamLogo": "/assets/premier-league/clubs/78_1785987602836.png",
+      "played": 15,
+      "wins": 8,
+      "draws": 3,
+      "losses": 4,
+      "goalsFor": 28,
+      "goalsAgainst": 11,
+      "goalDifference": 17,
+      "points": 27,
+      "recentResults": []
+    },
+    {
+      "rank": 4,
+      "teamName": "Liverpool",
+      "teamLogo": "/assets/premier-league/clubs/8_1785988671821.png",
+      "played": 15,
+      "wins": 7,
+      "draws": 5,
+      "losses": 3,
+      "goalsFor": 21,
+      "goalsAgainst": 15,
+      "goalDifference": 6,
+      "points": 26,
+      "recentResults": []
+    },
+    {
+      "rank": 5,
+      "teamName": "Brentford",
+      "teamLogo": "/assets/premier-league/clubs/236_1785987484438.png",
+      "played": 15,
+      "wins": 6,
+      "draws": 7,
+      "losses": 2,
+      "goalsFor": 28,
+      "goalsAgainst": 13,
+      "goalDifference": 15,
+      "points": 25,
+      "recentResults": []
+    },
+    {
+      "rank": 6,
+      "teamName": "Hull City",
+      "teamLogo": "/assets/premier-league/clubs/22_1785987988708.png",
+      "played": 15,
+      "wins": 6,
+      "draws": 6,
+      "losses": 3,
+      "goalsFor": 21,
+      "goalsAgainst": 14,
+      "goalDifference": 7,
+      "points": 24,
+      "recentResults": []
+    },
+    {
+      "rank": 7,
+      "teamName": "Leeds United",
+      "teamLogo": "/assets/premier-league/clubs/71_1785988623606.png",
+      "played": 15,
+      "wins": 6,
+      "draws": 6,
+      "losses": 3,
+      "goalsFor": 19,
+      "goalsAgainst": 12,
+      "goalDifference": 7,
+      "points": 24,
+      "recentResults": []
+    },
+    {
+      "rank": 8,
+      "teamName": "Chelsea",
+      "teamLogo": "/assets/premier-league/clubs/18_1785987740265.png",
+      "played": 15,
+      "wins": 7,
+      "draws": 2,
+      "losses": 6,
+      "goalsFor": 30,
+      "goalsAgainst": 27,
+      "goalDifference": 3,
+      "points": 23,
+      "recentResults": []
+    },
+    {
+      "rank": 9,
+      "teamName": "Aston Villa",
+      "teamLogo": "/assets/premier-league/clubs/15_1785987613207.png",
+      "played": 15,
+      "wins": 5,
+      "draws": 7,
+      "losses": 3,
+      "goalsFor": 27,
+      "goalsAgainst": 23,
+      "goalDifference": 4,
+      "points": 22,
+      "recentResults": []
+    },
+    {
+      "rank": 10,
+      "teamName": "Newcastle United",
+      "teamLogo": "/assets/premier-league/clubs/newcastle_1793346513567.png",
+      "played": 15,
+      "wins": 6,
+      "draws": 4,
+      "losses": 5,
+      "goalsFor": 21,
+      "goalsAgainst": 20,
+      "goalDifference": 1,
+      "points": 22,
+      "recentResults": []
+    },
+    {
+      "rank": 11,
+      "teamName": "AFC Bournemouth",
+      "teamLogo": "/assets/premier-league/clubs/52_1785987914757.png",
+      "played": 15,
+      "wins": 6,
+      "draws": 4,
+      "losses": 5,
+      "goalsFor": 21,
+      "goalsAgainst": 21,
+      "goalDifference": 0,
+      "points": 22,
+      "recentResults": []
+    },
+    {
+      "rank": 12,
+      "teamName": "Tottenham Hotspur",
+      "teamLogo": "/assets/premier-league/clubs/6_1785988573848.png",
+      "played": 15,
+      "wins": 5,
+      "draws": 5,
+      "losses": 5,
+      "goalsFor": 16,
+      "goalsAgainst": 15,
+      "goalDifference": 1,
+      "points": 20,
+      "recentResults": []
+    },
+    {
+      "rank": 13,
+      "teamName": "Everton",
+      "teamLogo": "/assets/premier-league/clubs/13_1785987511414.png",
+      "played": 15,
+      "wins": 4,
+      "draws": 6,
+      "losses": 5,
+      "goalsFor": 17,
+      "goalsAgainst": 21,
+      "goalDifference": -4,
+      "points": 18,
+      "recentResults": []
+    },
+    {
+      "rank": 14,
+      "teamName": "Nottingham Forest",
+      "teamLogo": "/assets/premier-league/clubs/63_1785988442539.png",
+      "played": 15,
+      "wins": 3,
+      "draws": 6,
+      "losses": 6,
+      "goalsFor": 15,
+      "goalsAgainst": 20,
+      "goalDifference": -5,
+      "points": 15,
+      "recentResults": []
+    },
+    {
+      "rank": 15,
+      "teamName": "Coventry City",
+      "teamLogo": "/assets/premier-league/clubs/117_1785987928983.png",
+      "played": 15,
+      "wins": 5,
+      "draws": 0,
+      "losses": 10,
+      "goalsFor": 16,
+      "goalsAgainst": 33,
+      "goalDifference": -17,
+      "points": 15,
+      "recentResults": []
+    },
+    {
+      "rank": 16,
+      "teamName": "Fulham",
+      "teamLogo": "/assets/premier-league/clubs/11_1785987436210.png",
+      "played": 15,
+      "wins": 2,
+      "draws": 7,
+      "losses": 6,
+      "goalsFor": 15,
+      "goalsAgainst": 20,
+      "goalDifference": -5,
+      "points": 13,
+      "recentResults": []
+    },
+    {
+      "rank": 17,
+      "teamName": "Sunderland",
+      "teamLogo": "/assets/premier-league/clubs/3_1785988345024.png",
+      "played": 15,
+      "wins": 3,
+      "draws": 4,
+      "losses": 8,
+      "goalsFor": 12,
+      "goalsAgainst": 23,
+      "goalDifference": -11,
+      "points": 13,
+      "recentResults": []
+    },
+    {
+      "rank": 18,
+      "teamName": "Ipswich Town",
+      "teamLogo": "/assets/premier-league/clubs/116_1785987885514.png",
+      "played": 15,
+      "wins": 3,
+      "draws": 3,
+      "losses": 9,
+      "goalsFor": 18,
+      "goalsAgainst": 31,
+      "goalDifference": -13,
+      "points": 12,
+      "recentResults": []
+    },
+    {
+      "rank": 19,
+      "teamName": "Manchester United",
+      "teamLogo": "/assets/premier-league/clubs/14_1785987564888.png",
+      "played": 15,
+      "wins": 2,
+      "draws": 5,
+      "losses": 8,
+      "goalsFor": 19,
+      "goalsAgainst": 32,
+      "goalDifference": -13,
+      "points": 11,
+      "recentResults": []
+    },
+    {
+      "rank": 20,
+      "teamName": "Crystal Palace",
+      "teamLogo": "/assets/premier-league/clubs/51_1785987815333.png",
+      "played": 15,
+      "wins": 3,
+      "draws": 2,
+      "losses": 10,
+      "goalsFor": 20,
+      "goalsAgainst": 36,
+      "goalDifference": -16,
+      "points": 11,
+      "recentResults": []
+    }
+  ]
+}

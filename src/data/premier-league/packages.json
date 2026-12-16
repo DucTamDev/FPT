@@ -1,0 +1,239 @@
+{
+  "combos": [
+    {
+      "id": "combo-internet-giga-vvip-lite",
+      "name": "Combo Giga - V.VIP",
+      "priceProvince": 220000,
+      "priceInner": null,
+      "download": "300 Mbps",
+      "upload": "300 Mbps",
+      "devices": "15 thiết bị",
+      "concurrentMatches": "2 thiết bị",
+      "badge": "Nhận Camera AI + Cloud 12 tháng miễn phí",
+      "image": "/assets/premier-league/images/6aa12d2302d3a_Combo-giga-vvip.jpg",
+      "detailRoute": "/internet/combo-internet-giga-vvip-lite",
+      "features": [
+        "Modem Wi-Fi 6, tốc độ 300 Mbps",
+        "Xem Ngoại hạng Anh 2026/27",
+        "Nhận Camera - Cloud miễn phí 12 tháng",
+        "Giảm 50.000VND khi thanh toán trả sau",
+        "Ưu đãi mua Smart TV giảm đến 43% so với giá niêm yết",
+        "Internet kết nối cùng lúc đến 15 thiết bị",
+        "Gần 120 kênh giải trí, thể thao",
+        "Theo dõi AFF ASEAN Hyundai Cup 2026, The Emirates FA Cup 2026/27, LPBank V.League 1 2026/27"
+      ]
+    },
+    {
+      "id": "combo-internet-sky-vvip-lite",
+      "name": "Combo Sky - V.VIP",
+      "priceProvince": 239000,
+      "priceInner": 269000,
+      "download": "1 Gbps",
+      "upload": "300 Mbps",
+      "devices": "15–25 thiết bị",
+      "concurrentMatches": "2 thiết bị",
+      "badge": "Combo Tiết Kiệm Nhất",
+      "image": "/assets/premier-league/images/6aa1308c5eda6_Combo-sky-vvip.jpg",
+      "detailRoute": "/internet/combo-internet-sky-vvip-lite",
+      "features": [
+        "Modem Wi-Fi 6, tốc độ đến 1Gbps",
+        "Xem Ngoại hạng Anh 2026/27",
+        "Nhận Camera - Cloud miễn phí 12 tháng",
+        "Giảm 50.000VND khi thanh toán trả sau",
+        "Internet kết nối cùng lúc đến 15 thiết bị",
+        "Gần 120 kênh giải trí, thể thao",
+        "Theo dõi AFF ASEAN Hyundai Cup 2026, The Emirates FA Cup 2026/27, LPBank V.League 1 2026/27",
+        "Ưu đãi mua Smart TV giảm đến 43% so với giá niêm yết"
+      ]
+    },
+    {
+      "id": "combo-internet-meta-vvip-lite",
+      "name": "Combo Meta - V.VIP",
+      "priceProvince": 339000,
+      "priceInner": 369000,
+      "download": "1 Gbps",
+      "upload": "1 Gbps",
+      "devices": "25 thiết bị",
+      "concurrentMatches": "2 thiết bị",
+      "badge": "Nhận Camera AI + Cloud 12 tháng miễn phí",
+      "image": "/assets/premier-league/images/6aa130aa6f0ed_Combo-meta-vvip.jpg",
+      "detailRoute": "/internet/combo-internet-meta-vvip-lite",
+      "features": [
+        "Modem Wi-Fi 6, tốc độ đến 1Gbps",
+        "Xem Ngoại hạng Anh 2026/27",
+        "Nhận Camera - Cloud miễn phí 12 tháng",
+        "Giảm 50.000VND khi thanh toán trả sau",
+        "Xem AFF ASEAN Hyundai Cup 2026 qua FPT Play",
+        "Internet kết nối cùng lúc đến 25 thiết bị",
+        "Gần 120 kênh giải trí, thể thao"
+      ]
+    },
+    {
+      "id": "combo-internet-speedx1-vvip-lite",
+      "name": "Combo SpeedX1 - V.VIP",
+      "priceProvince": 369000,
+      "priceInner": 369000,
+      "download": "1 Gbps",
+      "upload": "1 Gbps",
+      "devices": "100 thiết bị",
+      "concurrentMatches": "2 thiết bị",
+      "badge": "Wi-Fi 7 XGS-PON",
+      "image": "/assets/premier-league/images/6abe17cf3b6ee_COMBO-SPEEDX1---V.VIP--4-.jpg",
+      "detailRoute": "/internet/combo-internet-speedx1-vvip-lite",
+      "features": [
+        "Modem Wi-Fi 7 tăng khả năng tải gấp 4 lần",
+        "Công nghệ XGS-PON tốc độ 1 Gbps",
+        "Xem Ngoại Hạng Anh & FA Cup trên 2 thiết bị (Nội dung khác 5 thiết bị)",
+        "FPT Play với gần 120 kênh truyền hình giải trí đa dạng",
+        "Kết nối đến 100 thiết bị",
+        "Phủ sóng xuyên mọi vật cản"
+      ]
+    },
+    {
+      "id": "combo-internet-lux500-vvip-lite",
+      "name": "Combo Lux 500 - V.VIP",
+      "priceProvince": 830000,
+      "priceInner": 830000,
+      "download": "500 Mbps",
+      "upload": "500 Mbps",
+      "devices": "125 thiết bị",
+      "concurrentMatches": "2 thiết bị",
+      "badge": "Nhận Camera AI + Cloud 12 tháng miễn phí",
+      "image": "/assets/premier-league/images/6aa1314448764_COMBO-LUX500---VVIP.jpg",
+      "detailRoute": "",
+      "features": [
+        "Modem Wi-Fi 6, tốc độ đến 500 Mbps",
+        "Xem trọn vẹn Ngoại hạng Anh 4K sắc nét",
+        "Nhận Camera - Cloud miễn phí 12 tháng",
+        "Ưu đãi mua Smart TV giảm đến 43% so với giá niêm yết",
+        "Tích hợp Ultra Fast tối ưu tốc độ",
+        "Internet kết nối cùng lúc đến 125 thiết bị",
+        "Gần 120 kênh giải trí, thể thao & The Emirates FA Cup, LPBank V.League"
+      ]
+    },
+    {
+      "id": "combo-internet-lux800-vvip-lite",
+      "name": "Combo Lux 800 - V.VIP",
+      "priceProvince": 1030000,
+      "priceInner": 1030000,
+      "download": "800 Mbps",
+      "upload": "800 Mbps",
+      "devices": "160 thiết bị",
+      "concurrentMatches": "2 thiết bị",
+      "badge": "Nhận Camera AI + Cloud 12 tháng miễn phí",
+      "image": "/assets/premier-league/images/6aa13162a6155_COMBO-LUX800---VVIP.jpg",
+      "detailRoute": "",
+      "features": [
+        "Modem Wi-Fi 6, tốc độ đến 800 Mbps",
+        "Xem trọn vẹn Ngoại hạng Anh 4K sắc nét",
+        "Nhận Camera - Cloud miễn phí 12 tháng",
+        "Giảm 50.000VND khi thanh toán trả sau",
+        "Kết nối lên đến 160 thiết bị",
+        "120 kênh truyền hình, giải trí trên FPT Play",
+        "Tích hợp Ultra Fast tối ưu tốc độ"
+      ]
+    }
+  ],
+  "vvipPackages": [
+    {
+      "id": "goi-vvip1",
+      "slug": "goi-vvip1",
+      "name": "Gói V.VIP 1",
+      "category": "fpt-play",
+      "basePrice": 130000,
+      "shortDescription": "Kho giải trí đa dạng, đặc biệt bóng đá Anh và bóng đá Việt. Xem Ngoại Hạng Anh & FA Cup trên 1 thiết bị (Nội dung khác 5 thiết bị).",
+      "cardImageDesktop": "/assets/premier-league/images/6affc7c3e0f31_vvip-1-card-desktop.webp",
+      "cardImageMobile": "/assets/premier-league/packages/fb02511d-c226-4041-81e6-f1f39ad0e225_vvip-1-card-mobile.webp",
+      "gallery": [
+        "/assets/premier-league/images/6affc7c3e0f31_vvip-1-card-desktop.webp",
+        "/assets/premier-league/packages/ac3d51b8-c3e6-4aaf-966a-333f6cd21092_goi-vvip1-dac-quyen-vuong.webp"
+      ],
+      "cycles": [
+        {
+          "months": 1,
+          "label": "1 tháng",
+          "totalPrice": 130000
+        },
+        {
+          "months": 3,
+          "label": "3 tháng",
+          "totalPrice": 390000
+        },
+        {
+          "months": 6,
+          "label": "6 tháng",
+          "totalPrice": 780000
+        },
+        {
+          "months": 12,
+          "label": "12 tháng",
+          "totalPrice": 1560000
+        }
+      ],
+      "features": [
+        "Kho giải trí đa dạng, đặc biệt bóng đá Anh & bóng đá Việt",
+        "Xem Ngoại Hạng Anh & FA Cup trên 1 thiết bị (Nội dung khác 5 thiết bị)",
+        "Gần 100 kênh truyền hình, phim bộ, phim bom tấn Âu Mỹ",
+        "Hỗ trợ xem trên TV, Box, Mobile, Web, Desktop App",
+        "Chất lượng Full HD 1080p; hỗ trợ 4K"
+      ],
+      "highlights": [
+        {
+          "heading": "Trải nghiệm giải trí toàn diện trên FPT Play",
+          "body": "Trọn vẹn Bóng đá Anh (Ngoại hạng Anh & FA Cup) và bóng đá Việt Nam, kho phim bộ châu Á, anime đình đám cùng gần 100 kênh truyền hình. Xem đồng thời 5 thiết bị (riêng Ngoại hạng Anh 1 thiết bị). Lưu ý: Nội dung này chỉ phát hành trên lãnh thổ Việt Nam."
+        }
+      ],
+      "detailRoute": "/truyen-hinh-fpt-play/goi-vvip1"
+    },
+    {
+      "id": "goi-vvip2",
+      "slug": "goi-vvip2",
+      "name": "Gói V.VIP 2",
+      "category": "fpt-play",
+      "basePrice": 160000,
+      "shortDescription": "Kho giải trí đa dạng, đặc biệt bóng đá Anh & bóng đá Việt. Xem Ngoại Hạng Anh & FA Cup trên 2 thiết bị cùng lúc (Nội dung khác 5 thiết bị).",
+      "cardImageDesktop": "/assets/premier-league/images/6affc802b713f_vvip-2-card-desktop.webp",
+      "cardImageMobile": "/assets/premier-league/packages/27aa607f-ad4c-4d92-af0d-59d89e297329_vvip-2-card-mobile.webp",
+      "gallery": [
+        "/assets/premier-league/images/6affc802b713f_vvip-2-card-desktop.webp",
+        "/assets/premier-league/packages/b9fdac38-d496-4f87-b704-2342f05c7103_goi-vvip2-dac-quyen-vuong.webp"
+      ],
+      "cycles": [
+        {
+          "months": 1,
+          "label": "1 tháng",
+          "totalPrice": 160000
+        },
+        {
+          "months": 3,
+          "label": "3 tháng",
+          "totalPrice": 480000
+        },
+        {
+          "months": 6,
+          "label": "6 tháng",
+          "totalPrice": 960000
+        },
+        {
+          "months": 12,
+          "label": "12 tháng",
+          "totalPrice": 1920000
+        }
+      ],
+      "features": [
+        "Kho giải trí đa dạng, đặc biệt bóng đá Anh & bóng đá Việt",
+        "Xem Ngoại Hạng Anh & FA Cup trên 2 thiết bị cùng lúc (Nội dung khác 5 thiết bị)",
+        "Gần 100 kênh truyền hình, phim bộ, phim bom tấn Âu Mỹ",
+        "Hỗ trợ xem trên TV, Box, Mobile, Web, Desktop App",
+        "Chất lượng Full HD 1080p; hỗ trợ 4K"
+      ],
+      "highlights": [
+        {
+          "heading": "Xem Ngoại Hạng Anh đồng thời 2 màn hình cùng lúc",
+          "body": "Trọn vẹn Ngoại hạng Anh & FA Cup trên 2 thiết bị cùng lúc và các chương trình khác trên tối đa 5 thiết bị. Kho phim bản quyền đặc sắc và gần 100 kênh truyền hình. Lưu ý: Nội dung này chỉ phát hành trên lãnh thổ Việt Nam."
+        }
+      ],
+      "detailRoute": "/truyen-hinh-fpt-play/goi-vvip2"
+    }
+  ]
+}

@@ -1,0 +1,394 @@
+{
+  "products": [
+    {
+      "id": "camera-play-4-cloud",
+      "slug": "camera-play-4-cloud",
+      "name": "Camera Play 4",
+      "category": "camera",
+      "basePrice": 500000,
+      "installFeeNote": "Chưa bao gồm phí lắp đặt tham khảo 300.000đ/lần",
+      "shortDescription": "FPT Camera Play 4 là camera an ninh trong nhà với độ phân giải 3MP sắc nét, góc xoay linh hoạt và đàm thoại hai chiều, giúp bạn dễ dàng theo dõi và bảo vệ ngôi nhà mọi lúc.",
+      "cardImageDesktop": "/assets/camera/images/e777a1636_camera-play-4-cloud_media_card_desktop-fa907e.webp",
+      "cardImageMobile": "/assets/camera/images/603ca1c9ca_camera-play-4-cloud_media_card_mobile-ec757e.webp",
+      "gallery": [
+        "/assets/camera/images/da-4fde4d43e118_camera-play-4-cloud-dac-quyen-01-c3f69e.webp",
+        "/assets/camera/images/cc-a7a9ed710f13_camera-play-4-cloud-dac-quyen-02-339d3b.webp",
+        "/assets/camera/images/80-c2a5cb589e1a_camera-play-4-cloud-dac-quyen-03-8ff6f9.webp",
+        "/assets/camera/images/af-b08e371f2bdf_camera-play-4-cloud-dac-quyen-04-ef6b45.webp",
+        "/assets/camera/images/9b-97fa1b321f70_camera-play-4-cloud-dac-quyen-05-a6d3bf.webp",
+        "/assets/camera/images/07-9b933d37974a_camera-play-4-cloud-dac-quyen-06-72c54d.webp",
+        "/assets/camera/images/b6-bf2ff0dabfb4_camera-play-4-cloud-dac-quyen-07-32ea18.webp"
+      ],
+      "storagePlans": [
+        {
+          "id": "an-tam-7",
+          "name": "An Tâm 7",
+          "description": "Lưu trữ video sự kiện 7 ngày gần nhất",
+          "cycles": [
+            {
+              "months": 1,
+              "label": "1 tháng",
+              "cloudPrice": 35000
+            },
+            {
+              "months": 6,
+              "label": "6 tháng",
+              "cloudPrice": 210000
+            },
+            {
+              "months": 12,
+              "label": "12 tháng",
+              "cloudPrice": 420000
+            }
+          ]
+        },
+        {
+          "id": "an-tam-15",
+          "name": "An Tâm 15",
+          "description": "Lưu trữ video sự kiện 15 ngày gần nhất",
+          "cycles": [
+            {
+              "months": 1,
+              "label": "1 tháng",
+              "cloudPrice": 50000
+            },
+            {
+              "months": 6,
+              "label": "6 tháng",
+              "cloudPrice": 300000
+            },
+            {
+              "months": 12,
+              "label": "12 tháng",
+              "cloudPrice": 600000
+            }
+          ]
+        }
+      ],
+      "specs": [
+        {
+          "label": "Độ phân giải",
+          "value": "3MP sắc nét"
+        },
+        {
+          "label": "Lưu trữ đám mây",
+          "value": "Hỗ trợ lưu trữ video sự kiện chuyển động"
+        },
+        {
+          "label": "AI phát hiện người",
+          "value": "Tính nắng AI phát hiện người và trẻ em khóc"
+        },
+        {
+          "label": "Xem trực tiếp & Ứng dụng",
+          "value": "Mobile/ Desktop/ Tablet; Android, iOS"
+        },
+        {
+          "label": "Đàm thoại",
+          "value": "Hỗ trợ đàm thoại 2 chiều micro và loa tích hợp"
+        },
+        {
+          "label": "Kết nối không dây",
+          "value": "Kết nối Wi-Fi 2.4GHz và Bluetooth"
+        },
+        {
+          "label": "Cloud bảo mật",
+          "value": "Đạt chuẩn an toàn thông tin"
+        },
+        {
+          "label": "Chế độ ban đêm",
+          "value": "LED không màu, không chói mắt"
+        },
+        {
+          "label": "Nhận diện có người",
+          "value": "Phân biệt chính xác người và vật, giảm thiểu báo động giả như vật nuôi, lá cây,.."
+        },
+        {
+          "label": "Cảnh báo người lạ",
+          "value": "Gửi thông báo ngay lập tức khi phát hiện đối tượng không xác định."
+        },
+        {
+          "label": "Khoanh vùng chuyển động",
+          "value": "Cảnh báo khi có người xâm nhập vào khu vực đã được tùy chọn (như ban công, cửa ra vào)."
+        },
+        {
+          "label": "Đàm thoại 2 chiều",
+          "value": "Trò chuyện trực tiếp với người thân qua camera với âm thanh chất lượng cao."
+        },
+        {
+          "label": "Phát hiện tiếng trẻ khóc",
+          "value": "Nhận diện tiếng khóc của trẻ và gửi cảnh báo ngay lập tức đến điện thoại bố mẹ"
+        }
+      ],
+      "highlights": [
+        {
+          "heading": "Quan sát toàn diện với hình ảnh 2K sắc nét và khả năng xoay linh hoạt",
+          "body": "FPT Camera Play 4 được trang bị độ phân giải 2K (3MP) giúp hiển thị hình ảnh rõ ràng, khả năng xoay ngang 355° và xoay dọc 100°, quan sát ban đêm bằng LED hồng ngoại không màu, không chói mắt."
+        },
+        {
+          "heading": "AI thông minh hỗ trợ cảnh báo chính xác và giảm báo động giả",
+          "body": "Chip xử lý AI phân biệt chính xác người và vật, phát hiện tiếng trẻ khóc, khoanh vùng chuyển động và hỗ trợ đàm thoại 2 chiều chất lượng cao."
+        },
+        {
+          "heading": "Lưu trữ Cloud bảo mật, bảo hành 1 đổi 1 trọn đời",
+          "body": "Dữ liệu lưu trữ trên Cloud Server chuẩn Data Center Tier III tại Việt Nam; khi duy trì gói Cloud An Tâm được hưởng chính sách bảo hành 1 đổi 1 trọn đời."
+        }
+      ],
+      "priceTooltip": "(Đã bao gồm VAT)",
+      "detailRoute": "/camera/camera-play-4-cloud"
+    },
+    {
+      "id": "camera-iq4s-cloud",
+      "slug": "camera-iq4s-cloud",
+      "name": "Camera IQ4S",
+      "category": "camera",
+      "basePrice": 500000,
+      "installFeeNote": "Chưa bao gồm phí lắp đặt tham khảo 300.000đ/lần",
+      "shortDescription": "FPT Camera IQ4S là camera ngoài trời với độ phân giải 3MP sắc nét cùng công nghệ AI thông minh, chuẩn kháng nước IP67 và hệ thống cảnh báo chủ động bằng đèn rọi, loa hú.",
+      "cardImageDesktop": "/assets/camera/images/3fad45fc82d_camera-iq4s-cloud_media_card_desktop-c8e840.webp",
+      "cardImageMobile": "/assets/camera/images/18c80e43782b_camera-iq4s-cloud_media_card_mobile-409acc.webp",
+      "gallery": [
+        "/assets/camera/images/d9237eac-5b4d-484d-966a-4ce56212cb82_camera-iq4s-cloud-dac-quyen-01.webp",
+        "/assets/camera/images/d81333fe-3e7e-44fe-a834-7634a8333063_camera-iq4s-cloud-dac-quyen-02.webp",
+        "/assets/camera/images/f2ad011e-78bd-4064-b958-c44397fb5751_camera-iq4s-cloud-dac-quyen-03.webp",
+        "/assets/camera/images/bf3727a2-bcbc-4a3e-9395-5abf6837b11e_camera-iq4s-cloud-dac-quyen-04.webp",
+        "/assets/camera/images/60e76022-f7a6-4c15-8847-b6d28e5be6d7_camera-iq4s-cloud-dac-quyen-05.webp",
+        "/assets/camera/images/66e8577c-8b22-4e39-abb5-0945722e8695_camera-iq4s-cloud-dac-quyen-06.webp",
+        "/assets/camera/images/9ef78186-3266-432b-9bd3-e7f979aeb676_camera-iq4s-cloud-dac-quyen-07.webp",
+        "/assets/camera/images/19c918ed-b08a-40d3-9eec-46fc34cb887a_camera-iq4s-cloud-dac-quyen-08.webp",
+        "/assets/camera/images/67a93627-24c8-4830-a459-80ed4da2168a_camera-iq4s-cloud-dac-quyen-09.webp"
+      ],
+      "storagePlans": [
+        {
+          "id": "an-tam-7",
+          "name": "An Tâm 7",
+          "description": "Lưu trữ video sự kiện 7 ngày gần nhất",
+          "cycles": [
+            {
+              "months": 1,
+              "label": "1 tháng",
+              "cloudPrice": 35000
+            },
+            {
+              "months": 6,
+              "label": "6 tháng",
+              "cloudPrice": 210000
+            },
+            {
+              "months": 12,
+              "label": "12 tháng",
+              "cloudPrice": 420000
+            }
+          ]
+        },
+        {
+          "id": "an-tam-15",
+          "name": "An Tâm 15",
+          "description": "Lưu trữ video sự kiện 15 ngày gần nhất",
+          "cycles": [
+            {
+              "months": 1,
+              "label": "1 tháng",
+              "cloudPrice": 50000
+            },
+            {
+              "months": 6,
+              "label": "6 tháng",
+              "cloudPrice": 300000
+            },
+            {
+              "months": 12,
+              "label": "12 tháng",
+              "cloudPrice": 600000
+            }
+          ]
+        }
+      ],
+      "specs": [
+        {
+          "label": "Ống kính",
+          "value": "3MP sắc nét"
+        },
+        {
+          "label": "Kết nối",
+          "value": "Wi-Fi 2.4GHz, Bluetooth, LAN"
+        },
+        {
+          "label": "Phạm vi hồng ngoại",
+          "value": "30m"
+        },
+        {
+          "label": "Điện áp đầu vào",
+          "value": "12V - 1A"
+        },
+        {
+          "label": "Đàm thoại",
+          "value": "2 chiều"
+        },
+        {
+          "label": "Lưu trữ đám mây",
+          "value": "Video sự kiện có người"
+        },
+        {
+          "label": "AI phát hiện người",
+          "value": "Có"
+        },
+        {
+          "label": "Cảnh báo xâm nhập",
+          "value": "Loa hú, đèn rọi"
+        },
+        {
+          "label": "Chế độ nhìn đêm",
+          "value": "Đèn rọi Floodlight LED nhìn đêm có màu"
+        },
+        {
+          "label": "Xem trực tiếp",
+          "value": "Ứng dụng FPT Life"
+        },
+        {
+          "label": "Ứng dụng",
+          "value": "Android, iOS"
+        },
+        {
+          "label": "Ethernet",
+          "value": "Kết nối chuẩn RJ45"
+        },
+        {
+          "label": "Kháng nước",
+          "value": "IP67"
+        },
+        {
+          "label": "Ống kính",
+          "value": "4mm"
+        }
+      ],
+      "highlights": [
+        {
+          "heading": "Hình ảnh 2K sắc nét, nhìn đêm có màu với Floodlight LED",
+          "body": "Độ phân giải 2K (3MP) kết hợp đèn rọi Floodlight LED nhìn đêm có màu và tầm hồng ngoại lên đến 30m giúp quan sát rõ ràng khu vực cổng nhà, sân vườn, bãi xe."
+        },
+        {
+          "heading": "Thiết kế ngoài trời bền bỉ chuẩn kháng bụi nước IP67",
+          "body": "Vận hành ổn định dưới mưa lớn, nắng gắt hay môi trường bụi bặm, đi kèm trục xoay đa hướng linh hoạt lắp đặt trên tường, cột hoặc dưới mái hiên."
+        },
+        {
+          "heading": "AI cảnh báo chủ động, bảo vệ 24/7",
+          "body": "Phát hiện người lạ xâm nhập và kích hoạt loa hú, đèn rọi cảnh báo ngay lập tức, đồng thời gửi thông báo tức thì về ứng dụng FPT Life."
+        }
+      ],
+      "priceTooltip": "(Đã bao gồm VAT)",
+      "detailRoute": "/camera/camera-iq4s-cloud"
+    },
+    {
+      "id": "combo-3-camera-cloud",
+      "slug": "combo-3-camera-cloud",
+      "name": "Combo 3 Camera(1 Play4; 2 IQ4S)",
+      "category": "camera",
+      "basePrice": 1500000,
+      "installFeeNote": "Chưa bao gồm phí lắp đặt tham khảo 300.000đ/lần",
+      "shortDescription": "Phù hợp với nhà phố, biệt thự mini, căn hộ nhiều mặt thoáng. Bộ gồm 1 Camera trong nhà Play 4 và 2 Camera ngoài trời IQ4S kèm gói Cloud An Tâm 7 - Max dùng chung cho cả hệ thống.",
+      "cardImageDesktop": "/assets/camera/images/645b4a4b_combo-3-camera-cloud_media_card_desktop-13ab03.webp",
+      "cardImageMobile": "/assets/camera/images/2e8388602_combo-3-camera-cloud_media_card_mobile-2c3d31.webp",
+      "gallery": [
+        "/assets/camera/images/6-4ce40844e0dd_combo-3-camera-cloud-dac-quyen-01-cdd9ea.webp",
+        "/assets/camera/images/f-d410090ec64a_combo-3-camera-cloud-dac-quyen-02-479940.webp",
+        "/assets/camera/images/a-1778bf0100ff_combo-3-camera-cloud-dac-quyen-03-486a79.webp",
+        "/assets/camera/images/4-a01a28ac68c2_combo-3-camera-cloud-dac-quyen-04-7bc5b1.webp",
+        "/assets/camera/images/5-eb84ffc81b73_combo-3-camera-cloud-dac-quyen-05-e17b58.webp",
+        "/assets/camera/images/0-4947f635ba0f_combo-3-camera-cloud-dac-quyen-06-3edf21.webp",
+        "/assets/camera/images/4-50424a21b83d_combo-3-camera-cloud-dac-quyen-07-11e7b2.webp",
+        "/assets/camera/images/4-36594c830b42_combo-3-camera-cloud-dac-quyen-08-ba88f1.webp",
+        "/assets/camera/images/1-f0ed26bd1ec8_combo-3-camera-cloud-dac-quyen-09-672ea1.webp",
+        "/assets/camera/images/4-292208890baa_combo-3-camera-cloud-dac-quyen-10-9dcc96.webp"
+      ],
+      "storagePlans": [
+        {
+          "id": "an-tam-7-max",
+          "name": "An Tâm 7 - Max",
+          "description": "01 gói Cloud sử dụng cho toàn bộ hệ thống camera tại cùng địa chỉ",
+          "cycles": [
+            {
+              "months": 6,
+              "label": "6 tháng",
+              "cloudPrice": 300000
+            },
+            {
+              "months": 12,
+              "label": "12 tháng",
+              "cloudPrice": 600000
+            }
+          ]
+        }
+      ],
+      "specs": [
+        {
+          "label": "Độ phân giải",
+          "value": "3MP sắc nét"
+        },
+        {
+          "label": "Lưu trữ đám mây",
+          "value": "Hỗ trợ lưu trữ video sự kiện có chuyển động"
+        },
+        {
+          "label": "AI phát hiện người",
+          "value": "Tính năng AI để phát hiện người"
+        },
+        {
+          "label": "Xem trực tiếp & Ứng dụng",
+          "value": "Mobile/ Desktop/ Tablet; Android, iOS"
+        },
+        {
+          "label": "Đàm thoại",
+          "value": "Hỗ trợ đàm thoại 2 chiều micro và loa tích hợp"
+        },
+        {
+          "label": "Kết nối không dây",
+          "value": "Kết nối Wi-Fi 2.4GHz và Bluetooth"
+        },
+        {
+          "label": "Cloud bảo mật",
+          "value": "Đạt chuẩn an toàn thông tin"
+        },
+        {
+          "label": "LED hồng ngoại",
+          "value": "Ghi hình màu ban đêm, không chói mắt"
+        },
+        {
+          "label": "Nhận diện có người",
+          "value": "Phân biệt chính xác người và vật, giảm thiểu báo động giả như vật nuôi, lá cây,.."
+        },
+        {
+          "label": "Cảnh báo người lạ",
+          "value": "Gửi thông báo ngay lập tức khi phát hiện đối tượng không xác định."
+        },
+        {
+          "label": "Khoanh vùng chuyển động",
+          "value": "Cảnh báo khi có người xâm nhập vào khu vực đã được tùy chọn (như ban công, cửa ra vào)."
+        },
+        {
+          "label": "Đàm thoại 2 chiều",
+          "value": "Trò chuyện trực tiếp với người thân qua camera với âm thanh chất lượng cao."
+        },
+        {
+          "label": "Phát hiện tiếng trẻ khóc",
+          "value": "Nhận diện tiếng khóc của trẻ và gửi cảnh báo ngay lập tức đến điện thoại bố mẹ"
+        },
+        {
+          "label": "Nhận diện có người",
+          "value": "Phân biệt chính xác người và vật, giảm thiểu báo động giả như vật nuôi, lá cây,.."
+        }
+      ],
+      "highlights": [
+        {
+          "heading": "Combo 3 Camera FPT – Giải pháp giám sát toàn diện trong nhà và ngoài trời",
+          "body": "Kết hợp 1 FPT Camera Play 4 (trong nhà) và 2 FPT Camera IQ4S (ngoài trời IP67) mang đến giải pháp giám sát đồng bộ trên một ứng dụng duy nhất."
+        },
+        {
+          "heading": "Tối ưu chi phí với Cloud An Tâm 7 - Max",
+          "body": "Chỉ cần 01 gói Cloud An Tâm Max cho toàn bộ camera tại cùng địa chỉ, kèm đặc quyền bảo hành 1 đổi 1 trọn đời trong suốt thời gian duy trì gói."
+        }
+      ],
+      "priceTooltip": "(Đã bao gồm VAT)",
+      "detailRoute": "/camera/combo-3-camera-cloud"
+    }
+  ]
+}

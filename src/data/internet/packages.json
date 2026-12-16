@@ -1,0 +1,1341 @@
+{
+  "packages": [
+    {
+      "id": "goi-giga-f1",
+      "slug": "goi-giga-f1",
+      "name": "Internet Giga F1",
+      "category": "internet",
+      "price": 205000,
+      "priceUnit": "tháng",
+      "priceNote": "Mức giá trên đã bao gồm VAT và có thể được thay đổi theo khu vực và thời điểm.",
+      "downloadSpeed": "300 Mbps",
+      "uploadSpeed": "300 Mbps",
+      "connectedDevices": "10",
+      "badges": [
+        {
+          "code": "nhan-camera-ai-cloud-12-thang-mien-phi",
+          "name": "FTEL30 - Nhận 30K FGold + Camera AI",
+          "backgroundColor": "#FFFFFF",
+          "textColor": "#F97216"
+        }
+      ],
+      "features": [
+        "Nhận Camera - Cloud miễn phí 12 tháng",
+        "Hoặc giảm 50K khi thanh toán trả sau",
+        "Modem Wi-Fi 6 và WiFi Mesh mở rộng phủ sóng",
+        "Tốc độ Download/Upload 300 Mbps/300 Mbps",
+        "Kết nối đồng thời đến 10 thiết bị",
+        "Phủ sóng ổn định cho nhà ít tầng hoặc diện tích vừa",
+        "Ưu đãi mua Smart TV giảm đến 43% so với giá niêm yết"
+      ],
+      "detailBullets": [
+        "Nhận Camera FPT kèm Cloud miễn phí 12 tháng Hoặc giảm 50.000đ khi thanh toán trả sau",
+        "Ưu đãi mua Smart TV giảm đến 43% so với giá niêm yết.",
+        "Tốc độ Download/Upload 300 Mbps/300 Mbps, đáp ứng học trực tuyến, làm việc từ xa, xem phim 4K, chơi game và gọi video.",
+        "Trang bị Modem Wi-Fi 6 băng tần kép cùng 01 thiết bị WiFi Mesh Wi-Fi 6 mở rộng vùng phủ, duy trì kết nối ổn định khi nhiều thiết bị cùng truy cập và mở rộng vùng phủ Wi-Fi giữa các phòng, tầng.",
+        "Phù hợp nhu cầu: cá nhân, cặp đôi hoặc gia đình nhỏ cần học tập, làm việc, gọi video, xem phim và chơi game hằng ngày; phù hợp nhà nhiều phòng hoặc nhiều tầng cần 1 thiết bị WiFi Mesh mở rộng vùng phủ.",
+        "Kết nối thiết bị: Hỗ trợ đồng thời đến 10 thiết bị; số lượng và chất lượng kết nối thực tế phụ thuộc thiết bị đầu cuối, vị trí lắp đặt và môi trường sử dụng.",
+        "Hỗ trợ kỹ thuật: 24/7. Thiết bị, giá cước và ưu đãi thực tế có thể thay đổi theo khu vực."
+      ],
+      "includedItems": [
+        {
+          "title": "Modem Wi-Fi 6",
+          "image": "/assets/internet/details/68a3caf28f589ax3000cv2.png"
+        },
+        {
+          "title": "Thiết bị Access Point",
+          "image": "/assets/internet/details/2d40497506_thiet-bi-access-point-di-kem-65497a13-0fc959.png"
+        }
+      ],
+      "privileges": [
+        {
+          "title": "Trang bị thiết bị hiện đại",
+          "description": "Trang bị miễn phí modem Wi-Fi công nghệ mới nhất, phủ sóng rộng và kết nối ổn định.",
+          "icon": "/assets/internet/details/f338d82c-509f-4a38-849b-5be9a6f6a978_goi-giga-f1_media_priv_icon_0.png"
+        },
+        {
+          "title": "Trải nghiệm tốc độ vượt trội",
+          "description": "Đáp ứng mọi nhu cầu học tập, làm việc, giải trí và livestream chất lượng cao.",
+          "icon": "/assets/internet/details/71b6f4e4-8768-4995-85c8-aa8e7add1afd_goi-giga-f1_media_priv_icon_1.png"
+        },
+        {
+          "title": "Quản lý mọi tiện ích với Hi FPT",
+          "description": "Tích điểm đổi quà, quản lý hợp đồng, gia hạn dịch vụ hoặc yêu cầu hỗ trợ tức thì.",
+          "icon": "/assets/internet/details/quan-ly-moi-tien-ich-voi-hi-fpt.png"
+        },
+        {
+          "title": "Ưu đãi & chăm sóc tận tâm",
+          "description": "Đội ngũ kỹ thuật hỗ trợ nhanh chóng trong suốt quá trình sử dụng dịch vụ của khách hàng.",
+          "icon": "/assets/internet/details/uu-ai-cham-soc-tan-tam.png"
+        }
+      ],
+      "promotionNote": "Nhận Camera AI + Cloud 12 tháng miễn phí (trả trước 3 tháng, 6 tháng, 12 tháng, 4 tháng, 5 tháng, 7 tháng, 8 tháng)",
+      "faqs": [
+        {
+          "question": "Khi đăng ký mạng FPT, bạn sẽ nhận được những thiết bị gì?",
+          "answer": "Quý khách có thể nhấn 'Đăng ký ngay' hoặc để lại số điện thoại tại mục tư vấn để được kỹ thuật viên FPT Telecom kiểm tra hạ tầng và áp dụng đầy đủ khuyến mãi tại khu vực."
+        },
+        {
+          "question": "Lắp mạng Wifi FPT mất bao lâu thì tôi có thể sử dụng?",
+          "answer": "Quý khách có thể nhấn 'Đăng ký ngay' hoặc để lại số điện thoại tại mục tư vấn để được kỹ thuật viên FPT Telecom kiểm tra hạ tầng và áp dụng đầy đủ khuyến mãi tại khu vực."
+        },
+        {
+          "question": "Mạng Wifi FPT có nhanh và ổn định không?",
+          "answer": "Quý khách có thể nhấn 'Đăng ký ngay' hoặc để lại số điện thoại tại mục tư vấn để được kỹ thuật viên FPT Telecom kiểm tra hạ tầng và áp dụng đầy đủ khuyến mãi tại khu vực."
+        },
+        {
+          "question": "Có những hình thức thanh toán cước Internet FPT nào?",
+          "answer": "Quý khách có thể nhấn 'Đăng ký ngay' hoặc để lại số điện thoại tại mục tư vấn để được kỹ thuật viên FPT Telecom kiểm tra hạ tầng và áp dụng đầy đủ khuyến mãi tại khu vực."
+        },
+        {
+          "question": "Tổng đài lắp mạng FPT số bao nhiêu, mạng FPT có lắp tận nhà hay phải ra quầy đăng ký?",
+          "answer": "Quý khách có thể nhấn 'Đăng ký ngay' hoặc để lại số điện thoại tại mục tư vấn để được kỹ thuật viên FPT Telecom kiểm tra hạ tầng và áp dụng đầy đủ khuyến mãi tại khu vực."
+        },
+        {
+          "question": "Vì sao bạn nên lắp mạng Internet FPT?",
+          "answer": "Quý khách có thể nhấn 'Đăng ký ngay' hoặc để lại số điện thoại tại mục tư vấn để được kỹ thuật viên FPT Telecom kiểm tra hạ tầng và áp dụng đầy đủ khuyến mãi tại khu vực."
+        },
+        {
+          "question": "Các gói cước Internet cá nhân FPT phù hợp với ai?",
+          "answer": "Quý khách có thể nhấn 'Đăng ký ngay' hoặc để lại số điện thoại tại mục tư vấn để được kỹ thuật viên FPT Telecom kiểm tra hạ tầng và áp dụng đầy đủ khuyến mãi tại khu vực."
+        },
+        {
+          "question": "Đăng ký Internet cá nhân có được tặng Camera không?",
+          "answer": "Quý khách có thể nhấn 'Đăng ký ngay' hoặc để lại số điện thoại tại mục tư vấn để được kỹ thuật viên FPT Telecom kiểm tra hạ tầng và áp dụng đầy đủ khuyến mãi tại khu vực."
+        },
+        {
+          "question": "Có các khuyến mãi nào cho gói cước cá nhân Internet FPT?",
+          "answer": "Quý khách có thể nhấn 'Đăng ký ngay' hoặc để lại số điện thoại tại mục tư vấn để được kỹ thuật viên FPT Telecom kiểm tra hạ tầng và áp dụng đầy đủ khuyến mãi tại khu vực."
+        }
+      ],
+      "images": {
+        "cardDesktop": "/assets/internet/images/5c21c035-1da0-4ffc-9db8-904c449cfafb_goi-giga-f1_media_card_desktop.jpg",
+        "cardMobile": "/assets/internet/images/1308fd2e-5b99-49ba-8979-e19999db53a9_goi-giga-f1_media_card_mobile.jpg",
+        "heroDesktop": "/assets/internet/images/05691d84-0939-4b12-be16-ae61c72aefa4_goi-giga-f1_media_hero_desktop.webp",
+        "heroMobile": "/assets/internet/images/73c0424f-58ee-4eb1-babc-dd5360b68b37_goi-giga-f1_media_hero_mobile.webp"
+      },
+      "detailRoute": "/internet/goi-giga-f1"
+    },
+    {
+      "id": "goi-sky-f1",
+      "slug": "goi-sky-f1",
+      "name": "Internet Sky F1",
+      "category": "internet",
+      "price": 210000,
+      "priceUnit": "tháng",
+      "priceNote": "Mức giá trên đã bao gồm VAT và có thể được thay đổi theo khu vực và thời điểm.",
+      "downloadSpeed": "1 Gbps",
+      "uploadSpeed": "300 Mbps",
+      "connectedDevices": "10",
+      "badges": [
+        {
+          "code": "nhan-camera-ai-cloud-12-thang-mien-phi",
+          "name": "FTEL30 - Nhận 30K FGold + Camera AI",
+          "backgroundColor": "#FFFFFF",
+          "textColor": "#F97216"
+        }
+      ],
+      "features": [
+        "Nhận Camera - Cloud miễn phí 12 tháng",
+        "Hoặc giảm 50K khi thanh toán trả sau",
+        "Modem Wi-Fi 6 và WiFi Mesh mở rộng phủ sóng",
+        "Tốc độ Download/Upload 1 Gbps/300 Mbps",
+        "Kết nối đồng thời đến 15 thiết bị",
+        "Phủ sóng ổn định cho nhà ít tầng hoặc diện tích vừa",
+        "Ưu đãi mua Smart TV giảm đến 43% so với giá niêm yết"
+      ],
+      "detailBullets": [
+        "Nhận Camera FPT kèm Cloud miễn phí 12 tháng Hoặc giảm 50.000đ khi thanh toán trả sau; không áp dụng đồng thời với ưu đãi nhận Camera và Cloud",
+        "Ưu đãi mua Smart TV giảm đến 43% so với giá niêm yết.",
+        "Tốc độ Download/Upload 1 Gbps/300 Mbps, đáp ứng stream 4K, chơi game online, livestream, họp video và tải tệp dung lượng lớn.",
+        "Trang bị Modem Wi-Fi 6 băng tần kép cùng 01 thiết bị WiFi Mesh Wi-Fi 6 mở rộng vùng phủ, duy trì kết nối ổn định khi nhiều thiết bị cùng truy cập và mở rộng vùng phủ Wi-Fi giữa các phòng, tầng.",
+        "Phù hợp nhu cầu: gia đình có nhiều người truy cập đồng thời, thường xuyên stream 4K, chơi game, livestream, họp video hoặc tải tệp lớn; phù hợp nhà nhiều phòng hoặc nhiều tầng cần 1 thiết bị WiFi Mesh mở rộng vùng phủ.",
+        "Kết nối thiết bị: Hỗ trợ đồng thời đến 15 thiết bị; số lượng và chất lượng kết nối thực tế phụ thuộc thiết bị đầu cuối, vị trí lắp đặt và môi trường sử dụng.",
+        "Hỗ trợ kỹ thuật: 24/7. Thiết bị, giá cước và ưu đãi thực tế có thể thay đổi theo khu vực."
+      ],
+      "includedItems": [
+        {
+          "title": "Thiết bị Access Point",
+          "image": "/assets/internet/details/6d65e8d349_thiet-bi-access-point-di-kem-65497a13-bccab0.png"
+        },
+        {
+          "title": "Modem Wi-Fi 6",
+          "image": "/assets/internet/details/1734947657ax3000cv2.png"
+        }
+      ],
+      "privileges": [
+        {
+          "title": "Trang bị thiết bị hiện đại",
+          "description": "Trang bị miễn phí modem Wi-Fi công nghệ mới nhất, phủ sóng rộng và kết nối ổn định.",
+          "icon": "/assets/internet/details/2f040d4b-1eca-4843-98a0-f1cf8d5a1ed8_goi-sky-f1_media_priv_icon_0.png"
+        },
+        {
+          "title": "Trải nghiệm tốc độ vượt trội",
+          "description": "Đáp ứng mọi nhu cầu học tập, làm việc, giải trí và livestream chất lượng cao.",
+          "icon": "/assets/internet/details/292078d6-d0c5-4ae0-b8b3-6314997f6bbd_goi-sky-f1_media_priv_icon_1.png"
+        },
+        {
+          "title": "Quản lý mọi tiện ích với Hi FPT",
+          "description": "Tích điểm đổi quà, quản lý hợp đồng, gia hạn dịch vụ hoặc yêu cầu hỗ trợ tức thì.",
+          "icon": "/assets/internet/details/29c64f50-00d6-49e1-af24-9de58ce624dd_goi-sky-f1_media_priv_icon_2.png"
+        },
+        {
+          "title": "Ưu đãi & chăm sóc tận tâm",
+          "description": "Đội ngũ kỹ thuật hỗ trợ nhanh chóng trong suốt quá trình sử dụng dịch vụ của khách hàng.",
+          "icon": "/assets/internet/details/c982fef8-bedd-46aa-8634-4e07927fdb55_goi-sky-f1_media_priv_icon_3.png"
+        }
+      ],
+      "promotionNote": "Nhận Camera AI + Cloud 12 tháng miễn phí (trả trước 3 tháng, 6 tháng, 12 tháng, 4 tháng, 5 tháng, 7 tháng, 8 tháng)",
+      "faqs": [
+        {
+          "question": "Khi đăng ký mạng FPT, bạn sẽ nhận được những thiết bị gì?",
+          "answer": "Quý khách có thể nhấn 'Đăng ký ngay' hoặc để lại số điện thoại tại mục tư vấn để được kỹ thuật viên FPT Telecom kiểm tra hạ tầng và áp dụng đầy đủ khuyến mãi tại khu vực."
+        },
+        {
+          "question": "Lắp mạng Wifi FPT mất bao lâu thì tôi có thể sử dụng?",
+          "answer": "Quý khách có thể nhấn 'Đăng ký ngay' hoặc để lại số điện thoại tại mục tư vấn để được kỹ thuật viên FPT Telecom kiểm tra hạ tầng và áp dụng đầy đủ khuyến mãi tại khu vực."
+        },
+        {
+          "question": "Mạng Wifi FPT có nhanh và ổn định không?",
+          "answer": "Quý khách có thể nhấn 'Đăng ký ngay' hoặc để lại số điện thoại tại mục tư vấn để được kỹ thuật viên FPT Telecom kiểm tra hạ tầng và áp dụng đầy đủ khuyến mãi tại khu vực."
+        },
+        {
+          "question": "Có những hình thức thanh toán cước Internet FPT nào?",
+          "answer": "Quý khách có thể nhấn 'Đăng ký ngay' hoặc để lại số điện thoại tại mục tư vấn để được kỹ thuật viên FPT Telecom kiểm tra hạ tầng và áp dụng đầy đủ khuyến mãi tại khu vực."
+        },
+        {
+          "question": "Tổng đài lắp mạng FPT số bao nhiêu, mạng FPT có lắp tận nhà hay phải ra quầy đăng ký?",
+          "answer": "Quý khách có thể nhấn 'Đăng ký ngay' hoặc để lại số điện thoại tại mục tư vấn để được kỹ thuật viên FPT Telecom kiểm tra hạ tầng và áp dụng đầy đủ khuyến mãi tại khu vực."
+        },
+        {
+          "question": "Vì sao bạn nên lắp mạng Internet FPT?",
+          "answer": "Quý khách có thể nhấn 'Đăng ký ngay' hoặc để lại số điện thoại tại mục tư vấn để được kỹ thuật viên FPT Telecom kiểm tra hạ tầng và áp dụng đầy đủ khuyến mãi tại khu vực."
+        },
+        {
+          "question": "Các gói cước Internet cá nhân FPT phù hợp với ai?",
+          "answer": "Quý khách có thể nhấn 'Đăng ký ngay' hoặc để lại số điện thoại tại mục tư vấn để được kỹ thuật viên FPT Telecom kiểm tra hạ tầng và áp dụng đầy đủ khuyến mãi tại khu vực."
+        },
+        {
+          "question": "Đăng ký Internet cá nhân có được tặng Camera không?",
+          "answer": "Quý khách có thể nhấn 'Đăng ký ngay' hoặc để lại số điện thoại tại mục tư vấn để được kỹ thuật viên FPT Telecom kiểm tra hạ tầng và áp dụng đầy đủ khuyến mãi tại khu vực."
+        },
+        {
+          "question": "Có các khuyến mãi nào cho gói cước cá nhân Internet FPT?",
+          "answer": "Quý khách có thể nhấn 'Đăng ký ngay' hoặc để lại số điện thoại tại mục tư vấn để được kỹ thuật viên FPT Telecom kiểm tra hạ tầng và áp dụng đầy đủ khuyến mãi tại khu vực."
+        }
+      ],
+      "images": {
+        "cardDesktop": "/assets/internet/images/41e0f915-1053-4d17-bda2-959370a79cf3_goi-sky-f1_media_card_desktop.jpg",
+        "cardMobile": "/assets/internet/images/bf931bea-55c5-4477-9ba2-c9ac2bbda5b9_goi-sky-f1_media_card_mobile.jpg",
+        "heroDesktop": "/assets/internet/images/32ccc190-c658-486b-88b5-2c2d5761010e_goi-sky-f1_media_hero_desktop.webp",
+        "heroMobile": "/assets/internet/images/0559eee4-d6f0-4802-ae7d-77651d2f9a1b_goi-sky-f1_media_hero_mobile.webp"
+      },
+      "detailRoute": "/internet/goi-sky-f1"
+    },
+    {
+      "id": "goi-sky-f2",
+      "slug": "goi-sky-f2",
+      "name": "Internet Sky F2",
+      "category": "internet",
+      "price": 230000,
+      "priceUnit": "tháng",
+      "priceNote": "Mức giá trên đã bao gồm VAT và có thể được thay đổi theo khu vực và thời điểm.",
+      "downloadSpeed": "1 Gbps",
+      "uploadSpeed": "300 Mbps",
+      "connectedDevices": "15",
+      "badges": [
+        {
+          "code": "nhan-camera-ai-cloud-12-thang-mien-phi",
+          "name": "FTEL30 - Nhận 30K FGold + Camera AI",
+          "backgroundColor": "#FFFFFF",
+          "textColor": "#F97216"
+        }
+      ],
+      "features": [
+        "Nhận Camera - Cloud miễn phí 12 tháng",
+        "Hoặc giảm 50K khi thanh toán trả sau",
+        "Modem Wi-Fi 6 và 2 WiFi Mesh mở rộng phủ sóng",
+        "Tốc độ Download/Upload 1 Gbps/300 Mbps",
+        "Modem Wi-Fi 6 và 2 WiFi Mesh mở rộng vùng phủ sóng",
+        "Kết nối lên đến 25 thiết bị",
+        "Phủ sóng mạnh cho nhà nhiều tầng, không gian rộng",
+        "Ưu đãi mua Smart TV giảm đến 43% so với giá niêm yết"
+      ],
+      "detailBullets": [
+        "Nhận Camera FPT kèm Cloud miễn phí 12 tháng Hoặc giảm 50.000đ khi thanh toán trả sau; không áp dụng đồng thời với ưu đãi nhận Camera và Cloud; Ưu đãi mua Smart TV giảm đến 43% so với giá niêm yết.",
+        "Tốc độ Download/Upload 1 Gbps/300 Mbps, đáp ứng stream 4K, chơi game online, livestream, họp video và tải tệp dung lượng lớn.",
+        "Trang bị Modem Wi-Fi 6 băng tần kép cùng 02 WiFi Mesh Wi-Fi 6 mở rộng vùng phủ, duy trì kết nối ổn định khi nhiều thiết bị cùng truy cập và mở rộng vùng phủ Wi-Fi giữa các phòng, tầng.",
+        "Phù hợp nhu cầu: gia đình có nhiều người truy cập đồng thời, thường xuyên stream 4K, chơi game, livestream, họp video hoặc tải tệp lớn; phù hợp nhà nhiều phòng hoặc nhiều tầng cần 2 thiết bị WiFi Mesh mở rộng vùng phủ.",
+        "Kết nối thiết bị: Hỗ trợ đồng thời đến 25 thiết bị; số lượng và chất lượng kết nối thực tế phụ thuộc thiết bị đầu cuối, vị trí lắp đặt và môi trường sử dụng.",
+        "Hỗ trợ kỹ thuật: 24/7. Thiết bị, giá cước và ưu đãi thực tế có thể thay đổi theo khu vực."
+      ],
+      "includedItems": [
+        {
+          "title": "02 Thiết bị Access Point",
+          "image": "/assets/internet/details/9c4a1eb8b0_thiet-bi-access-point-di-kem-65497a13-859c2f.png"
+        },
+        {
+          "title": "Modem Wi-Fi 6",
+          "image": "/assets/internet/details/68a3cce7d04aaax3000cv2.png"
+        }
+      ],
+      "privileges": [
+        {
+          "title": "Trang bị thiết bị hiện đại",
+          "description": "Trang bị miễn phí modem Wi-Fi công nghệ mới nhất, phủ sóng rộng và kết nối ổn định.",
+          "icon": "/assets/internet/details/a68ed619-d61c-4c6f-8ac0-216931ff3591_goi-sky-f2_media_priv_icon_0.png"
+        },
+        {
+          "title": "Trải nghiệm tốc độ vượt trội",
+          "description": "Đáp ứng mọi nhu cầu học tập, làm việc, giải trí và livestream chất lượng cao.",
+          "icon": "/assets/internet/details/ad1ea68e-c500-4b5b-bc85-ae473eed6b45_goi-sky-f2_media_priv_icon_1.png"
+        },
+        {
+          "title": "Quản lý mọi tiện ích với Hi FPT",
+          "description": "Tích điểm đổi quà, quản lý hợp đồng, gia hạn dịch vụ hoặc yêu cầu hỗ trợ tức thì.",
+          "icon": "/assets/internet/details/quan-ly-moi-tien-ich-voi-hi-fpt.png"
+        },
+        {
+          "title": "Ưu đãi & chăm sóc tận tâm",
+          "description": "Đội ngũ kỹ thuật hỗ trợ nhanh chóng trong suốt quá trình sử dụng dịch vụ của khách hàng.",
+          "icon": "/assets/internet/details/uu-ai-cham-soc-tan-tam.png"
+        }
+      ],
+      "promotionNote": "Nhận Camera AI + Cloud 12 tháng miễn phí (trả trước 3 tháng, 6 tháng, 12 tháng, 4 tháng, 5 tháng, 7 tháng, 8 tháng)",
+      "faqs": [],
+      "images": {
+        "cardDesktop": "/assets/internet/images/1edac4fd-ecf8-49c0-8c8b-c8cfa166aa93_goi-sky-f2_media_card_desktop.jpg",
+        "cardMobile": "/assets/internet/images/ad9b32b4-a4e3-42dc-bf6a-e8e5d5ee738b_goi-sky-f2_media_card_mobile.jpg",
+        "heroDesktop": "/assets/internet/images/94076023-4834-43e3-85e6-1d1776189a2c_goi-sky-f2_media_hero_desktop.webp",
+        "heroMobile": "/assets/internet/images/75210ddc-9b89-4809-b640-c0d9128bb2c3_goi-sky-f2_media_hero_mobile.webp"
+      },
+      "detailRoute": "/internet/goi-sky-f2"
+    },
+    {
+      "id": "goi-meta",
+      "slug": "goi-meta",
+      "name": "Internet Meta",
+      "category": "internet",
+      "price": 295000,
+      "priceUnit": "tháng",
+      "priceNote": "Mức giá trên đã bao gồm VAT và có thể được thay đổi theo khu vực và thời điểm.",
+      "downloadSpeed": "1 Gbps",
+      "uploadSpeed": "1 Gbps",
+      "connectedDevices": "",
+      "badges": [
+        {
+          "code": "nhan-camera-ai-cloud-12-thang-mien-phi",
+          "name": "FTEL30 - Nhận 30K FGold + Camera AI",
+          "backgroundColor": "#FFFFFF",
+          "textColor": "#F97216"
+        }
+      ],
+      "features": [
+        "Nhận Camera - Cloud miễn phí 12 tháng",
+        "Hoặc giảm 50K khi thanh toán trả sau",
+        "Modem Wi-Fi 6 băng tần kép",
+        "Tốc độ Download/Upload 1 Gbps/1 Gbps",
+        "Kết nối đồng thời đến 25 thiết bị",
+        "Ưu đãi mua Smart TV giảm đến 43% so với giá niêm yết"
+      ],
+      "detailBullets": [
+        "Nhận thêm Camera FPT kèm Cloud miễn phí 12 tháng",
+        "Giảm voucher giảm 50.000 VND khi thanh toán trả sau (không áp dùng đồng thời ưu đãi nhận camera)",
+        "Đăng ký gói cước nhận ưu đãi mua Smart TV giảm đến 43% so với giá niêm yết.",
+        "Trang bị Modem Wi-Fi 6 băng tần kép: Công nghệ Wi-Fi 6 mang lại khả năng truyền dữ liệu ổn định, giảm độ trễ và cải thiện hiệu suất mạng khi có nhiều thiết bị cùng truy cập, đặc biệt tối ưu cho nhu cầu sử dụng cường độ cao.",
+        "Phù hợp cho hộ gia đình lớn: Đảm bảo tốc độ và độ ổn định khi kết nối lên đến 25 thiết bị cùng lúc, bao gồm TV 4K, PC chơi game, thiết bị IoT và điện thoại di động,...",
+        "Tốc độ Download/Upload 1 Gbps: Đáp ứng các tác vụ nặng như chơi game online, stream nội dung 4K, tải dữ liệu lớn hoặc làm việc từ xa với độ trễ cực thấp và băng thông rộng."
+      ],
+      "includedItems": [
+        {
+          "title": "Modem Wi-Fi 6",
+          "image": "/assets/internet/details/1734947657ax3000cv2.png"
+        }
+      ],
+      "privileges": [
+        {
+          "title": "Trang bị thiết bị hiện đại",
+          "description": "Trang bị miễn phí modem Wi-Fi công nghệ mới nhất, phủ sóng rộng và kết nối ổn định.",
+          "icon": "/assets/internet/details/35370301-0674-40e9-8664-e7ac8b2503e9_goi-meta_media_priv_icon_0.png"
+        },
+        {
+          "title": "Trải nghiệm tốc độ vượt trội",
+          "description": "Đáp ứng mọi nhu cầu học tập, làm việc, giải trí và livestream chất lượng cao.",
+          "icon": "/assets/internet/details/64797297-63dc-4048-8d8d-6dd77a810707_goi-meta_media_priv_icon_1.png"
+        },
+        {
+          "title": "Quản lý mọi tiện ích với Hi FPT",
+          "description": "Tích điểm đổi quà, quản lý hợp đồng, gia hạn dịch vụ hoặc yêu cầu hỗ trợ tức thì.",
+          "icon": "/assets/internet/details/c24aab9d-40de-4844-afaa-dc95937ab572_goi-meta_media_priv_icon_2.png"
+        },
+        {
+          "title": "Ưu đãi & chăm sóc tận tâm",
+          "description": "Đội ngũ kỹ thuật hỗ trợ nhanh chóng trong suốt quá trình sử dụng dịch vụ của khách hàng.",
+          "icon": "/assets/internet/details/053204d9-86d9-4071-92bb-7d103e772082_goi-meta_media_priv_icon_3.png"
+        }
+      ],
+      "promotionNote": "Nhận Camera AI + Cloud 12 tháng miễn phí (trả trước 3 tháng, 6 tháng, 12 tháng, 4 tháng, 5 tháng, 7 tháng, 8 tháng)",
+      "faqs": [
+        {
+          "question": "Khi đăng ký mạng FPT, bạn sẽ nhận được những thiết bị gì?",
+          "answer": "Quý khách có thể nhấn 'Đăng ký ngay' hoặc để lại số điện thoại tại mục tư vấn để được kỹ thuật viên FPT Telecom kiểm tra hạ tầng và áp dụng đầy đủ khuyến mãi tại khu vực."
+        },
+        {
+          "question": "Lắp mạng Wifi FPT mất bao lâu thì tôi có thể sử dụng?",
+          "answer": "Quý khách có thể nhấn 'Đăng ký ngay' hoặc để lại số điện thoại tại mục tư vấn để được kỹ thuật viên FPT Telecom kiểm tra hạ tầng và áp dụng đầy đủ khuyến mãi tại khu vực."
+        },
+        {
+          "question": "Mạng Wifi FPT có nhanh và ổn định không?",
+          "answer": "Quý khách có thể nhấn 'Đăng ký ngay' hoặc để lại số điện thoại tại mục tư vấn để được kỹ thuật viên FPT Telecom kiểm tra hạ tầng và áp dụng đầy đủ khuyến mãi tại khu vực."
+        },
+        {
+          "question": "Có những hình thức thanh toán cước Internet FPT nào?",
+          "answer": "Quý khách có thể nhấn 'Đăng ký ngay' hoặc để lại số điện thoại tại mục tư vấn để được kỹ thuật viên FPT Telecom kiểm tra hạ tầng và áp dụng đầy đủ khuyến mãi tại khu vực."
+        },
+        {
+          "question": "Tổng đài lắp mạng FPT số bao nhiêu, mạng FPT có lắp tận nhà hay phải ra quầy đăng ký?",
+          "answer": "Quý khách có thể nhấn 'Đăng ký ngay' hoặc để lại số điện thoại tại mục tư vấn để được kỹ thuật viên FPT Telecom kiểm tra hạ tầng và áp dụng đầy đủ khuyến mãi tại khu vực."
+        },
+        {
+          "question": "Vì sao bạn nên lắp mạng Internet FPT?",
+          "answer": "Quý khách có thể nhấn 'Đăng ký ngay' hoặc để lại số điện thoại tại mục tư vấn để được kỹ thuật viên FPT Telecom kiểm tra hạ tầng và áp dụng đầy đủ khuyến mãi tại khu vực."
+        },
+        {
+          "question": "Các gói cước Internet cá nhân FPT phù hợp với ai?",
+          "answer": "Quý khách có thể nhấn 'Đăng ký ngay' hoặc để lại số điện thoại tại mục tư vấn để được kỹ thuật viên FPT Telecom kiểm tra hạ tầng và áp dụng đầy đủ khuyến mãi tại khu vực."
+        },
+        {
+          "question": "Đăng ký Internet cá nhân có được tặng Camera không?",
+          "answer": "Quý khách có thể nhấn 'Đăng ký ngay' hoặc để lại số điện thoại tại mục tư vấn để được kỹ thuật viên FPT Telecom kiểm tra hạ tầng và áp dụng đầy đủ khuyến mãi tại khu vực."
+        },
+        {
+          "question": "Có các khuyến mãi nào cho gói cước cá nhân Internet FPT?",
+          "answer": "Quý khách có thể nhấn 'Đăng ký ngay' hoặc để lại số điện thoại tại mục tư vấn để được kỹ thuật viên FPT Telecom kiểm tra hạ tầng và áp dụng đầy đủ khuyến mãi tại khu vực."
+        }
+      ],
+      "images": {
+        "cardDesktop": "/assets/internet/images/d0372711-d1e5-4024-8f3e-7e4738ade93e_goi-meta_media_card_desktop.jpg",
+        "cardMobile": "/assets/internet/images/2a480873-6e84-40bc-9fff-4a807e640282_goi-meta_media_card_mobile.jpg",
+        "heroDesktop": "/assets/internet/images/d8fc74cc-2093-4e3b-a18b-0cb6e9029f58_goi-meta_media_hero_desktop.webp",
+        "heroMobile": "/assets/internet/images/10423b1c-820e-42ea-b450-37f692477194_goi-meta_media_hero_mobile.webp"
+      },
+      "detailRoute": "/internet/goi-meta"
+    },
+    {
+      "id": "goi-meta-f1",
+      "slug": "goi-meta-f1",
+      "name": "Internet Meta F1",
+      "category": "internet",
+      "price": 315000,
+      "priceUnit": "tháng",
+      "priceNote": "Mức giá trên đã bao gồm VAT và có thể được thay đổi theo khu vực và thời điểm.",
+      "downloadSpeed": "1 Gbps",
+      "uploadSpeed": "1 Gbps",
+      "connectedDevices": "25",
+      "badges": [
+        {
+          "code": "nhan-camera-ai-cloud-12-thang-mien-phi",
+          "name": "FTEL30 - Nhận 30K FGold + Camera AI",
+          "backgroundColor": "#FFFFFF",
+          "textColor": "#F97216"
+        }
+      ],
+      "features": [
+        "Nhận Camera - Cloud miễn phí 12 tháng",
+        "Hoặc giảm 50K khi thanh toán trả sau",
+        "Modem Wi-Fi 6 và WiFi Mesh mở rộng phủ sóng",
+        "Tốc độ Download/Upload 1 Gbps/1 Gbps",
+        "Kết nối đồng thời đến 25 thiết bị",
+        "Phủ sóng ổn định cho nhà ít tầng hoặc diện tích vừ",
+        "Ưu đãi mua Smart TV giảm đến 43% so với giá niêm yết"
+      ],
+      "detailBullets": [
+        "Nhận thêm Camera FPT kèm Cloud miễn phí 12 tháng",
+        "Giảm voucher giảm 50.000 VND khi thanh toán trả sau (không áp dùng đồng thời ưu đãi nhận camera)",
+        "Tốc độ Download/Upload 1 Gbps/1 Gbps, đáp ứng livestream, gửi tệp lớn, sao lưu dữ liệu, chơi game, họp trực tuyến và vận hành thiết bị smart home.",
+        "Trang bị Modem Wi-Fi 6 băng tần kép cùng 01 thiết bị WiFi Mesh Wi-Fi 6 mở rộng vùng phủ, duy trì kết nối ổn định khi nhiều thiết bị cùng truy cập và mở rộng vùng phủ Wi-Fi giữa các phòng, tầng.",
+        "Phù hợp nhu cầu: gia đình lớn, người làm nội dung hoặc hộ kinh doanh tại nhà cần băng thông tải lên và tải xuống mạnh, ổn định; phù hợp nhà nhiều phòng hoặc nhiều tầng cần mở rộng vùng phủ.",
+        "Kết nối thiết bị: Hỗ trợ đồng thời đến 25 thiết bị; số lượng và chất lượng kết nối thực tế phụ thuộc thiết bị đầu cuối, vị trí lắp đặt và môi trường sử dụng.",
+        "Hỗ trợ kỹ thuật: 24/7. Thiết bị, giá cước và ưu đãi thực tế có thể thay đổi theo khu vực."
+      ],
+      "includedItems": [
+        {
+          "title": "Thiết bị Access Point",
+          "image": "/assets/internet/details/78714698c9_thiet-bi-access-point-di-kem-65497a13-66fc4c.png"
+        },
+        {
+          "title": "Modem Wi-Fi 6",
+          "image": "/assets/internet/details/1734947657ax3000cv2.png"
+        }
+      ],
+      "privileges": [
+        {
+          "title": "Trang bị thiết bị hiện đại",
+          "description": "Trang bị miễn phí modem Wi-Fi công nghệ mới nhất, phủ sóng rộng và kết nối ổn định.",
+          "icon": "/assets/internet/details/682d3721-b8e2-4b24-bb0d-9d444da5657a_goi-meta-f1_media_priv_icon_0.png"
+        },
+        {
+          "title": "Trải nghiệm tốc độ vượt trội",
+          "description": "Đáp ứng mọi nhu cầu học tập, làm việc, giải trí và livestream chất lượng cao.",
+          "icon": "/assets/internet/details/ae387073-8148-4948-9239-6a81694dff3e_goi-meta-f1_media_priv_icon_1.png"
+        },
+        {
+          "title": "Quản lý mọi tiện ích với Hi FPT",
+          "description": "Tích điểm đổi quà, quản lý hợp đồng, gia hạn dịch vụ hoặc yêu cầu hỗ trợ tức thì.",
+          "icon": "/assets/internet/details/quan-ly-moi-tien-ich-voi-hi-fpt.png"
+        },
+        {
+          "title": "Ưu đãi & chăm sóc tận tâm",
+          "description": "Đội ngũ kỹ thuật hỗ trợ nhanh chóng trong suốt quá trình sử dụng dịch vụ của khách hàng.",
+          "icon": "/assets/internet/details/uu-ai-cham-soc-tan-tam.png"
+        }
+      ],
+      "promotionNote": "Nhận Camera AI + Cloud 12 tháng miễn phí (trả trước 3 tháng, 6 tháng, 12 tháng, 4 tháng, 5 tháng, 7 tháng, 8 tháng)",
+      "faqs": [
+        {
+          "question": "Khi đăng ký mạng FPT, bạn sẽ nhận được những thiết bị gì?",
+          "answer": "Quý khách có thể nhấn 'Đăng ký ngay' hoặc để lại số điện thoại tại mục tư vấn để được kỹ thuật viên FPT Telecom kiểm tra hạ tầng và áp dụng đầy đủ khuyến mãi tại khu vực."
+        },
+        {
+          "question": "Lắp mạng Wifi FPT mất bao lâu thì tôi có thể sử dụng?",
+          "answer": "Quý khách có thể nhấn 'Đăng ký ngay' hoặc để lại số điện thoại tại mục tư vấn để được kỹ thuật viên FPT Telecom kiểm tra hạ tầng và áp dụng đầy đủ khuyến mãi tại khu vực."
+        },
+        {
+          "question": "Mạng Wifi FPT có nhanh và ổn định không?",
+          "answer": "Quý khách có thể nhấn 'Đăng ký ngay' hoặc để lại số điện thoại tại mục tư vấn để được kỹ thuật viên FPT Telecom kiểm tra hạ tầng và áp dụng đầy đủ khuyến mãi tại khu vực."
+        },
+        {
+          "question": "Có những hình thức thanh toán cước Internet FPT nào?",
+          "answer": "Quý khách có thể nhấn 'Đăng ký ngay' hoặc để lại số điện thoại tại mục tư vấn để được kỹ thuật viên FPT Telecom kiểm tra hạ tầng và áp dụng đầy đủ khuyến mãi tại khu vực."
+        },
+        {
+          "question": "Tổng đài lắp mạng FPT số bao nhiêu, mạng FPT có lắp tận nhà hay phải ra quầy đăng ký?",
+          "answer": "Quý khách có thể nhấn 'Đăng ký ngay' hoặc để lại số điện thoại tại mục tư vấn để được kỹ thuật viên FPT Telecom kiểm tra hạ tầng và áp dụng đầy đủ khuyến mãi tại khu vực."
+        },
+        {
+          "question": "Vì sao bạn nên lắp mạng Internet FPT?",
+          "answer": "Quý khách có thể nhấn 'Đăng ký ngay' hoặc để lại số điện thoại tại mục tư vấn để được kỹ thuật viên FPT Telecom kiểm tra hạ tầng và áp dụng đầy đủ khuyến mãi tại khu vực."
+        },
+        {
+          "question": "Các gói cước Internet cá nhân FPT phù hợp với ai?",
+          "answer": "Quý khách có thể nhấn 'Đăng ký ngay' hoặc để lại số điện thoại tại mục tư vấn để được kỹ thuật viên FPT Telecom kiểm tra hạ tầng và áp dụng đầy đủ khuyến mãi tại khu vực."
+        },
+        {
+          "question": "Đăng ký Internet cá nhân có được tặng Camera không?",
+          "answer": "Quý khách có thể nhấn 'Đăng ký ngay' hoặc để lại số điện thoại tại mục tư vấn để được kỹ thuật viên FPT Telecom kiểm tra hạ tầng và áp dụng đầy đủ khuyến mãi tại khu vực."
+        },
+        {
+          "question": "Có các khuyến mãi nào cho gói cước cá nhân Internet FPT?",
+          "answer": "Quý khách có thể nhấn 'Đăng ký ngay' hoặc để lại số điện thoại tại mục tư vấn để được kỹ thuật viên FPT Telecom kiểm tra hạ tầng và áp dụng đầy đủ khuyến mãi tại khu vực."
+        }
+      ],
+      "images": {
+        "cardDesktop": "/assets/internet/images/e9002d83-024b-4cf2-90ef-584c5b3090b1_goi-meta-f1_media_card_desktop.webp",
+        "cardMobile": "/assets/internet/images/da478996-0672-4aa6-b470-970bdd06ab83_goi-meta-f1_media_card_mobile.webp",
+        "heroDesktop": "/assets/internet/images/f410a109-6de1-4330-9191-12978dc050d5_goi-meta-f1_media_hero_desktop.webp",
+        "heroMobile": "/assets/internet/images/e5669b84-c986-406f-91ae-6cce49eb9f0d_goi-meta-f1_media_hero_mobile.webp"
+      },
+      "detailRoute": "/internet/goi-meta-f1"
+    },
+    {
+      "id": "combo-internet-giga-vvip-lite",
+      "slug": "combo-internet-giga-vvip-lite",
+      "name": "Combo Giga - V.VIP",
+      "category": "combo-vvip",
+      "price": 220000,
+      "priceUnit": "tháng",
+      "priceNote": "Mức giá trên đã bao gồm VAT và có thể được thay đổi theo khu vực và thời điểm.",
+      "downloadSpeed": "300 Mbps",
+      "uploadSpeed": "300 Mbps",
+      "connectedDevices": "10",
+      "badges": [
+        {
+          "code": "nhan-camera-ai-cloud-12-thang-mien-phi",
+          "name": "FTEL30 - Nhận 30K FGold + Camera AI",
+          "backgroundColor": "#FFFFFF",
+          "textColor": "#F97216"
+        }
+      ],
+      "features": [
+        "Modem Wi-Fi 6, tốc độ 300 Mbps",
+        "Xem Ngoại hạng Anh 2026/27",
+        "Nhận Camera - Cloud miễn phí 12 tháng",
+        "Giảm 50.000VND khi thanh toán trả sau",
+        "Ưu đãi mua Smart TV giảm đến 43% so với giá niêm yết",
+        "Internet kết nối cùng lúc đến 15 thiết bị",
+        "Gần 120 kênh giải trí, thể thao",
+        "Theo dõi AFF ASEAN Hyundai Cup 2026, The Emirates FA Cup 2026/27, LPBank V.League 1 2026/27 và nhiều nội dung thể thao khác"
+      ],
+      "detailBullets": [
+        "Mừng sinh nhật 30 năm, FPT khao lớn Ưu đãi 30% gói cước trong 3 tháng đầu HOẶC nhận 30K FGOLD",
+        "Nhận thêm Camera FPT kèm Cloud miễn phí 12 tháng",
+        "Giảm voucher giảm 50.000 VND khi thanh toán trả sau (không áp dùng đồng thời ưu đãi nhận camera)",
+        "Trang bị Modem Wi-Fi 6 băng tần kép tốc độ Download/Upload 300 Mbps/300 Mbps, phù hợp xem phim 4K, chơi game, livestream, họp video và truyền tệp dung lượng lớn.",
+        "Thưởng thức gần 120 kênh truyền hình, giải trí và thể thao; theo dõi AFF ASEAN Hyundai Cup 2026, The Emirates FA Cup 2026/27, LPBank V.League 1 2026/27 và các nội dung nổi bật khác.",
+        "Dịch vụ truyền hình sử dụng qua FPT Play App: xem trọn vẹn Ngoại Hạng Anh 2026–27 chất lượng 4K trên 2 thiết bị qua FPT Play App, phù hợp theo dõi các trận đấu tại nhà hoặc khi di chuyển.",
+        "Trực tiếp FIFA ASEAN Cup 2026 trên FPT Play: Theo dõi các trận đấu của đội tuyển Việt Nam cùng nhiều màn so tài đáng chú ý trên Smart TV, điện thoại, laptop/PC và máy tính bảng.",
+        "Phù hợp nhu cầu: gia đình vừa cần Internet ổn định cho học tập, làm việc, chơi game và stream 4K, vừa muốn xem Ngoại Hạng Anh, FIFA ASEAN Cup 2026 cùng nội dung giải trí trên FPT Play.",
+        "Kết nối thiết bị: Hỗ trợ đồng thời đến 10 thiết bị; số lượng và chất lượng kết nối thực tế phụ thuộc thiết bị đầu cuối, vị trí lắp đặt và môi trường sử dụng.",
+        "Hỗ trợ kỹ thuật: 24/7; thiết bị, nội dung, giá cước và ưu đãi có thể thay đổi theo khu vực."
+      ],
+      "includedItems": [
+        {
+          "title": "Dịch vụ FPT Play V.VIP",
+          "image": "/assets/internet/details/793bda1a-d992-49e2-a351-0771d7108971_artboard-8-1-fpt-play-vvip.jpg"
+        },
+        {
+          "title": "Xem trọn 380 trận Ngoại hạng Anh",
+          "image": "/assets/internet/details/9e8cf9c6b78_goi-the-thao-ngoai-hang-anh-c745fc3f-8a680b.png"
+        },
+        {
+          "title": "Modem Wi-Fi 6",
+          "image": "/assets/internet/details/1734947657ax3000cv2.png"
+        }
+      ],
+      "privileges": [],
+      "promotionNote": "Nhận Camera AI + Cloud 12 tháng miễn phí (trả trước 3 tháng, 6 tháng, 12 tháng)",
+      "faqs": [
+        {
+          "question": "Combo Giga – V.VIP gồm những dịch vụ gì?",
+          "answer": "Quý khách có thể nhấn 'Đăng ký ngay' hoặc để lại số điện thoại tại mục tư vấn để được kỹ thuật viên FPT Telecom kiểm tra hạ tầng và áp dụng đầy đủ khuyến mãi tại khu vực."
+        },
+        {
+          "question": "Combo Giga – V.VIP có xem được Ngoại Hạng Anh không?",
+          "answer": "Quý khách có thể nhấn 'Đăng ký ngay' hoặc để lại số điện thoại tại mục tư vấn để được kỹ thuật viên FPT Telecom kiểm tra hạ tầng và áp dụng đầy đủ khuyến mãi tại khu vực."
+        },
+        {
+          "question": "Combo Giga – V.VIP có tốc độ băng thông bao nhiêu?",
+          "answer": "Quý khách có thể nhấn 'Đăng ký ngay' hoặc để lại số điện thoại tại mục tư vấn để được kỹ thuật viên FPT Telecom kiểm tra hạ tầng và áp dụng đầy đủ khuyến mãi tại khu vực."
+        },
+        {
+          "question": "Combo Giga – V.VIP hỗ trợ bao nhiêu thiết bị kết nối?",
+          "answer": "Quý khách có thể nhấn 'Đăng ký ngay' hoặc để lại số điện thoại tại mục tư vấn để được kỹ thuật viên FPT Telecom kiểm tra hạ tầng và áp dụng đầy đủ khuyến mãi tại khu vực."
+        },
+        {
+          "question": "Combo Giga – V.VIP phù hợp với nhu cầu sử dụng nào?",
+          "answer": "Quý khách có thể nhấn 'Đăng ký ngay' hoặc để lại số điện thoại tại mục tư vấn để được kỹ thuật viên FPT Telecom kiểm tra hạ tầng và áp dụng đầy đủ khuyến mãi tại khu vực."
+        }
+      ],
+      "images": {
+        "cardDesktop": "/assets/internet/images/combo-internet-giga-vvip-lite_media_card_desktop-f7eb30.webp",
+        "cardMobile": "/assets/internet/images/_combo-internet-giga-vvip-lite_media_card_mobile-7fef96.webp",
+        "heroDesktop": "/assets/internet/images/bd25372b_tron-mua-ngoai-hang-combo-vvip-1920x560-291fd9.webp",
+        "heroMobile": "/assets/internet/images/bbcb00ec9_tron-mua-ngoai-hang-combo-vvip-375x236-c10b30.webp"
+      },
+      "detailRoute": "/internet/combo-internet-giga-vvip-lite"
+    },
+    {
+      "id": "combo-internet-sky-vvip-lite",
+      "slug": "combo-internet-sky-vvip-lite",
+      "name": "Combo Sky - V.VIP",
+      "category": "combo-vvip",
+      "price": 239000,
+      "priceUnit": "tháng",
+      "priceNote": "Mức giá trên đã bao gồm VAT và có thể được thay đổi theo khu vực và thời điểm.",
+      "downloadSpeed": "1 Gbps",
+      "uploadSpeed": "300 Mbps",
+      "connectedDevices": "15",
+      "badges": [
+        {
+          "code": "nhan-camera-ai-cloud-12-thang-mien-phi",
+          "name": "FTEL30 - Nhận 30K FGold + Camera AI",
+          "backgroundColor": "#FFFFFF",
+          "textColor": "#F97216"
+        }
+      ],
+      "features": [
+        "Modem Wi-Fi 6, tốc độ đến 1Gbps",
+        "Xem Ngoại hạng Anh 2026/27",
+        "Nhận Camera - Cloud miễn phí 12 tháng",
+        "Giảm 50.000VND khi thanh toán trả sau",
+        "Internet kết nối cùng lúc đến 15 thiết bị",
+        "Gần 120 kênh giải trí, thể thao",
+        "Theo dõi AFF ASEAN Hyundai Cup 2026, The Emirates FA Cup 2026/27, LPBank V.League 1 2026/27 và nhiều nội dung thể thao khác",
+        "Ưu đãi mua Smart TV giảm đến 43% so với giá niêm yết"
+      ],
+      "detailBullets": [
+        "Mừng sinh nhật 30 năm, FPT khao lớn Ưu đãi 30% gói cước trong 3 tháng đầu HOẶC nhận 30K FGOLD",
+        "Nhận thêm Camera FPT kèm Cloud miễn phí 12 tháng",
+        "Giảm voucher giảm 50.000 VND khi thanh toán trả sau (không áp dùng đồng thời ưu đãi nhận camera)",
+        "Trang bị Modem Wi-Fi 6 băng tần kép: Tốc độ Download/Upload 1 Gbps/300 Mbps, phù hợp xem phim 4K, chơi game, livestream, họp video và truyền tệp dung lượng lớn.",
+        "Thưởng thức gần 120 kênh truyền hình, giải trí và thể thao; theo dõi AFF ASEAN Hyundai Cup 2026, The Emirates FA Cup 2026/27, LPBank V.League 1 2026/27 và các nội dung nổi bật khác.",
+        "Dịch vụ truyền hình sử dụng qua FPT Play App.",
+        "Xem trọn vẹn Ngoại Hạng Anh 2026–27 chất lượng 4K trên 2 thiết bị qua FPT Play App",
+        "Trực tiếp FIFA ASEAN Cup 2026 trên FPT Play: Theo dõi các trận đấu của đội tuyển Việt Nam cùng nhiều màn so tài đáng chú ý trên Smart TV, điện thoại, laptop/PC và máy tính bảng.",
+        "Phù hợp nhu cầu: gia đình vừa cần Internet ổn định cho học tập, làm việc, chơi game và stream 4K, vừa muốn xem Ngoại Hạng Anh, FIFA ASEAN Cup 2026 cùng nội dung giải trí trên FPT Play.",
+        "Kết nối thiết bị: Hỗ trợ đồng thời đến 15 thiết bị; số lượng và chất lượng kết nối thực tế phụ thuộc thiết bị đầu cuối, vị trí lắp đặt và môi trường sử dụng.",
+        "Hỗ trợ kỹ thuật: 24/7; thiết bị, nội dung, giá cước và ưu đãi có thể thay đổi theo khu vực."
+      ],
+      "includedItems": [
+        {
+          "title": "Dịch vụ FPT Play V.VIP",
+          "image": "/assets/internet/details/0d03189c-3ce9-4270-9fc6-79b3262b1d8f_artboard-8-1-fpt-play-vvip.jpg"
+        },
+        {
+          "title": "Xem trọn 380 trận Ngoại hạng Anh",
+          "image": "/assets/internet/details/063a5c93216_goi-the-thao-ngoai-hang-anh-c745fc3f-87b61b.png"
+        },
+        {
+          "title": "Modem Wi-Fi 6",
+          "image": "/assets/internet/details/6965b489247621734947657ax3000cv2.png"
+        }
+      ],
+      "privileges": [],
+      "promotionNote": "Nhận Camera AI + Cloud 12 tháng miễn phí (trả trước 3 tháng, 6 tháng, 12 tháng) Ưu đãi 30% gói cước trong 3 tháng đầu HOẶC nhận 30K FGOLD",
+      "faqs": [
+        {
+          "question": "Combo Sky – V.VIP gồm những dịch vụ gì?",
+          "answer": "Quý khách có thể nhấn 'Đăng ký ngay' hoặc để lại số điện thoại tại mục tư vấn để được kỹ thuật viên FPT Telecom kiểm tra hạ tầng và áp dụng đầy đủ khuyến mãi tại khu vực."
+        },
+        {
+          "question": "Combo Internet truyền hình SKY V.VIP có tốc độ bao nhiêu?",
+          "answer": "Quý khách có thể nhấn 'Đăng ký ngay' hoặc để lại số điện thoại tại mục tư vấn để được kỹ thuật viên FPT Telecom kiểm tra hạ tầng và áp dụng đầy đủ khuyến mãi tại khu vực."
+        },
+        {
+          "question": "Combo truyền hình Internet SKY V.VIP có xem được Ngoại Hạng Anh không?",
+          "answer": "Quý khách có thể nhấn 'Đăng ký ngay' hoặc để lại số điện thoại tại mục tư vấn để được kỹ thuật viên FPT Telecom kiểm tra hạ tầng và áp dụng đầy đủ khuyến mãi tại khu vực."
+        },
+        {
+          "question": "Combo Sky – V.VIP hỗ trợ kết nối bao nhiêu thiết bị?",
+          "answer": "Quý khách có thể nhấn 'Đăng ký ngay' hoặc để lại số điện thoại tại mục tư vấn để được kỹ thuật viên FPT Telecom kiểm tra hạ tầng và áp dụng đầy đủ khuyến mãi tại khu vực."
+        },
+        {
+          "question": "Combo Internet truyền hình SKY V.VIP phù hợp với gia đình nào?",
+          "answer": "Quý khách có thể nhấn 'Đăng ký ngay' hoặc để lại số điện thoại tại mục tư vấn để được kỹ thuật viên FPT Telecom kiểm tra hạ tầng và áp dụng đầy đủ khuyến mãi tại khu vực."
+        }
+      ],
+      "images": {
+        "cardDesktop": "/assets/internet/images/_combo-internet-sky-vvip-lite_media_card_desktop-eedbfe.webp",
+        "cardMobile": "/assets/internet/images/4_combo-internet-sky-vvip-lite_media_card_mobile-bd4e79.webp",
+        "heroDesktop": "/assets/internet/images/17508318_tron-mua-ngoai-hang-combo-vvip-1920x560-b5cfbe.webp",
+        "heroMobile": "/assets/internet/images/1b34efbaa_tron-mua-ngoai-hang-combo-vvip-375x236-ba0334.webp"
+      },
+      "detailRoute": "/internet/combo-internet-sky-vvip-lite"
+    },
+    {
+      "id": "combo-internet-meta-vvip-lite",
+      "slug": "combo-internet-meta-vvip-lite",
+      "name": "Combo Meta - V.VIP",
+      "category": "combo-vvip",
+      "price": 339000,
+      "priceUnit": "tháng",
+      "priceNote": "Mức giá trên đã bao gồm VAT và có thể được thay đổi theo khu vực và thời điểm.",
+      "downloadSpeed": "1 Gbps",
+      "uploadSpeed": "1 Gbps",
+      "connectedDevices": "25",
+      "badges": [
+        {
+          "code": "nhan-camera-ai-cloud-12-thang-mien-phi",
+          "name": "FTEL30 - Nhận 30K FGold + Camera AI",
+          "backgroundColor": "#FFFFFF",
+          "textColor": "#F97216"
+        }
+      ],
+      "features": [
+        "Modem Wi-Fi 6, tốc độ đến 1Gbps",
+        "Xem Ngoại hạng Anh 2026/27",
+        "Nhận Camera - Cloud miễn phí 12 tháng",
+        "Giảm 50.000VND khi thanh toán trả sau",
+        "Xem AFF ASEAN Hyundai Cup 2026 qua FPT Play",
+        "Internet kết nối cùng lúc đến 25 thiết bị",
+        "Gần 120 kênh giải trí, thể thao",
+        "Theo dõi AFF ASEAN Hyundai Cup 2026, The Emirates FA Cup 2026/27, LPBank V.League 1 2026/27 và nhiều nội dung thể thao khác"
+      ],
+      "detailBullets": [
+        "Mừng sinh nhật 30 năm, FPT khao lớn Ưu đãi 30% gói cước trong 3 tháng đầu HOẶC nhận 30K FGOLD",
+        "Nhận thêm Camera FPT kèm Cloud miễn phí 12 tháng",
+        "Giảm voucher giảm 50.000 VND khi thanh toán trả sau (không áp dùng đồng thời ưu đãi nhận camera)",
+        "Trang bị Modem Wi-Fi 6 băng tần kép tốc độ Download/Upload 1 Gbps/300 Mbps, phù hợp xem phim 4K, chơi game, livestream, họp video và truyền tệp dung lượng lớn.",
+        "Thưởng thức gần 120 kênh truyền hình, giải trí và thể thao; theo dõi AFF ASEAN Hyundai Cup 2026, The Emirates FA Cup 2026/27, LPBank V.League 1 2026/27 và các nội dung nổi bật khác.",
+        "Xem trọn vẹn Ngoại Hạng Anh 2026–27 chất lượng 4K trên 2 thiết bị qua FPT Play App, phù hợp theo dõi các trận đấu tại nhà hoặc khi di chuyển.",
+        "Phù hợp nhu cầu: gia đình vừa cần Internet ổn định cho học tập, làm việc, chơi game và stream 4K, vừa muốn xem truyền hình thể thao, giải trí",
+        "Kết nối thiết bị: Hỗ trợ đồng thời đến 25 thiết bị; số lượng và chất lượng kết nối thực tế phụ thuộc thiết bị đầu cuối, vị trí lắp đặt và môi trường sử dụng.",
+        "Hỗ trợ kỹ thuật: 24/7; thiết bị, nội dung, giá cước và ưu đãi có thể thay đổi theo khu vực."
+      ],
+      "includedItems": [
+        {
+          "title": "Dịch vụ FPT Play V.VIP",
+          "image": "/assets/internet/details/0476d91c-c5cb-4c2e-a16e-53e73d31fe9a_artboard-8-1-fpt-play-vvip.jpg"
+        },
+        {
+          "title": "Xem trọn 380 trận Ngoại hạng Anh",
+          "image": "/assets/internet/details/745d3853f0f_goi-the-thao-ngoai-hang-anh-c745fc3f-dd3ab0.png"
+        },
+        {
+          "title": "Modem Wi-Fi 6",
+          "image": "/assets/internet/details/68a3d4b7577c6ax3000cv2.png"
+        }
+      ],
+      "privileges": [],
+      "promotionNote": "Nhận Camera AI + Cloud 12 tháng miễn phí (trả trước 3 tháng, 6 tháng, 12 tháng)",
+      "faqs": [],
+      "images": {
+        "cardDesktop": "/assets/internet/images/bc63b3d5-42c7-4108-85cc-aa3ea2f5ba1f_q5_card_d.webp",
+        "cardMobile": "/assets/internet/images/b12444e9-fd9b-49e3-9ffa-d10ed98aa27e_q5_card_m.webp",
+        "heroDesktop": "/assets/internet/images/063f4ea9_tron-mua-ngoai-hang-combo-vvip-1920x560-7d3a5d.webp",
+        "heroMobile": "/assets/internet/images/f8894dd9e_tron-mua-ngoai-hang-combo-vvip-375x236-24305a.webp"
+      },
+      "detailRoute": "/internet/combo-internet-meta-vvip-lite"
+    },
+    {
+      "id": "combo-internet-speedx1-vvip-lite",
+      "slug": "combo-internet-speedx1-vvip-lite",
+      "name": "Combo Speedx1 - V.VIP",
+      "category": "combo-vvip",
+      "price": 369000,
+      "priceUnit": "tháng",
+      "priceNote": "Mức giá trên đã bao gồm VAT và có thể được thay đổi theo khu vực và thời điểm.",
+      "downloadSpeed": "1 Gbps",
+      "uploadSpeed": "1 Gbps",
+      "connectedDevices": "",
+      "badges": [
+        {
+          "code": "wi-fi-7-sieu-toc-do",
+          "name": "Gói nổi bật - Tặng 30K FGold",
+          "backgroundColor": "#7C3AED",
+          "textColor": "#FFFFFF"
+        }
+      ],
+      "features": [
+        "Modem Wi-Fi 7 tăng khả năng tải gấp 4 lần",
+        "Công nghệ XGS-PON tốc độ 1 Gbps",
+        "Xem Ngoại Hạng Anh & FA Cup trên 2 thiết bị (Nội dung khác 5 thiết bị)",
+        "FPT Play với gần 120 kênh truyền hình giải trí đa dạng",
+        "Kết nối đến 100 thiết bị",
+        "Phủ sóng xuyên mọi vật cản"
+      ],
+      "detailBullets": [
+        "Trang bị Modem Wi-Fi 7 và hạ tầng XGS-PON cung cấp tốc độ Download/Upload 1 Gbps/1 Gbps, duy trì băng thông lớn và độ trễ thấp khi nhiều thiết bị cùng truy cập.",
+        "Xem Ngoại Hạng Anh & FA Cup trên 2 thiết bị (Nội dung khác 5 thiết bị)",
+        "FPT Play với gần 120 kênh truyền hình giải trí đa dạng",
+        "Đáp ứng các tác vụ nặng như stream 8K, chơi game online, livestream, truyền tệp lớn, vận hành Smart Home và trải nghiệm VR/AR.",
+        "Phù hợp nhu cầu: gia đình lớn, game thủ, nhà sáng tạo nội dung hoặc văn phòng nhỏ cần vùng phủ rộng và kết nối ổn định cho nhiều thiết bị.",
+        "Kết nối thiết bị: Hỗ trợ đồng thời đến 100 thiết bị; số lượng và chất lượng kết nối thực tế phụ thuộc thiết bị đầu cuối, vị trí lắp đặt và môi trường sử dụng.",
+        "Hỗ trợ kỹ thuật: 24/7. Thiết bị, giá cước, nội dung và khả năng cung cấp thực tế có thể thay đổi theo địa chỉ lắp đặt."
+      ],
+      "includedItems": [
+        {
+          "title": "Xem trọn 380 trận Ngoại hạng Anh",
+          "image": "/assets/internet/details/goi-the-thao-ngoai-hang-anh.png"
+        },
+        {
+          "title": "Modem Wi-Fi 7",
+          "image": "/assets/internet/details/a3f80-ap-wifi-7.png"
+        },
+        {
+          "title": "Dịch vụ FPT Play V.VIP",
+          "image": "/assets/internet/details/artboard-8-1.jpg"
+        }
+      ],
+      "privileges": [
+        {
+          "title": "Đón đầu chuẩn công nghệ mới nhất",
+          "description": "Trải nghiệm Internet tốc độ cao trên hạ tầng XGS-PON cùng modem Wi-Fi 7 tiên tiến nhất thế giới.",
+          "icon": "/assets/internet/details/trang-bi-thiet-bi-hien-ai-1.png"
+        },
+        {
+          "title": "Ưu tiên hỗ trợ sớm nhất",
+          "description": "Lắp đặt ngay trong vòng 60 phút kể từ khi phát sinh yêu cầu và hỗ trợ kỹ thuật 24/7.",
+          "icon": "/assets/internet/details/bao-hanh-tron-oi-ho-tro-tan-noi-1.png"
+        },
+        {
+          "title": "Quản lý tiện ích thông minh với app Hi FPT",
+          "description": "Theo dõi hợp đồng, gia hạn dịch vụ, tích điểm và yêu cầu hỗ trợ ngay trên app Hi FPT.",
+          "icon": "/assets/internet/details/quan-ly-moi-tien-ich-voi-hi-fpt-1.png"
+        },
+        {
+          "title": "Dịch vụ chăm sóc tận tâm",
+          "description": "Đội ngũ kỹ thuật hỗ trợ nhanh chóng trong suốt quá trình sử dụng dịch vụ của khách hàng.",
+          "icon": "/assets/internet/details/5dc65-uu-ai-cham-soc-tan-tam.png"
+        }
+      ],
+      "promotionNote": "",
+      "faqs": [
+        {
+          "question": "Combo SpeedX1 – V.VIP phù hợp với gia đình có những nhu cầu nào?",
+          "answer": "Quý khách có thể nhấn 'Đăng ký ngay' hoặc để lại số điện thoại tại mục tư vấn để được kỹ thuật viên FPT Telecom kiểm tra hạ tầng và áp dụng đầy đủ khuyến mãi tại khu vực."
+        },
+        {
+          "question": "Combo Internet truyền hình SpeedX1 V.VIP được trang bị thiết bị gì?",
+          "answer": "Quý khách có thể nhấn 'Đăng ký ngay' hoặc để lại số điện thoại tại mục tư vấn để được kỹ thuật viên FPT Telecom kiểm tra hạ tầng và áp dụng đầy đủ khuyến mãi tại khu vực."
+        },
+        {
+          "question": "Gia đình có nhiều Smart TV nên sử dụng Combo truyền hình Internet SpeedX1 V.VIP như thế nào?",
+          "answer": "Quý khách có thể nhấn 'Đăng ký ngay' hoặc để lại số điện thoại tại mục tư vấn để được kỹ thuật viên FPT Telecom kiểm tra hạ tầng và áp dụng đầy đủ khuyến mãi tại khu vực."
+        },
+        {
+          "question": "Combo SpeedX1 – V.VIP có phù hợp với game thủ yêu bóng đá không?",
+          "answer": "Quý khách có thể nhấn 'Đăng ký ngay' hoặc để lại số điện thoại tại mục tư vấn để được kỹ thuật viên FPT Telecom kiểm tra hạ tầng và áp dụng đầy đủ khuyến mãi tại khu vực."
+        },
+        {
+          "question": "Nhà nhiều tầng có nên chọn Combo SpeedX1 – V.VIP không?",
+          "answer": "Quý khách có thể nhấn 'Đăng ký ngay' hoặc để lại số điện thoại tại mục tư vấn để được kỹ thuật viên FPT Telecom kiểm tra hạ tầng và áp dụng đầy đủ khuyến mãi tại khu vực."
+        }
+      ],
+      "images": {
+        "cardDesktop": "/assets/internet/images/combo-internet-speedx1-vvip-lite_thumb-wifi7-200-16e8e1.webp",
+        "cardMobile": "/assets/internet/images/combo-internet-speedx1-vvip-lite_thumb-wifi7-150-25da2e.webp",
+        "heroDesktop": "/assets/internet/images/1e75dff8-6e74-4a36-aec9-921e99686bc0_hero_d.png",
+        "heroMobile": "/assets/internet/images/2691358d-31a0-41be-93fe-2ec9aeedb355_hero_m.webp"
+      },
+      "detailRoute": "/internet/combo-internet-speedx1-vvip-lite"
+    },
+    {
+      "id": "goi-giga-eyes3-iq4s",
+      "slug": "goi-giga-eyes3-iq4s",
+      "name": "Giga An Tâm 7 - IQ4S (từ 2 cam)",
+      "category": "combo-camera",
+      "price": 220000,
+      "priceUnit": "tháng",
+      "priceNote": "Mức giá trên đã bao gồm VAT và có thể được thay đổi theo khu vực và thời điểm.",
+      "downloadSpeed": "300 Mbps",
+      "uploadSpeed": "300 Mbps",
+      "connectedDevices": "",
+      "badges": [],
+      "features": [
+        "Modem Wi-Fi 6 & Camera ngoài trời IQ4S",
+        "Tốc độ Download 300 Mbps",
+        "Gói lưu trữ Cloud An Tâm 7 ngày",
+        "Cloud chỉ 50k/tháng không giới hạn camera"
+      ],
+      "detailBullets": [
+        "Trang bị Modem Wi-Fi 6: Cung cấp kết nối Internet tốc độ cao, ổn định cho cả gia đình. Tốc độ phù hợp cho làm việc, học tập, xem phim và điều khiển camera từ xa. Giữ vững hiệu suất ổn định ngay cả khi nhiều thiết bị cùng truy cập mạng.",
+        "Camera IQ4S giám sát ngoài trời bền bỉ và thông minh: Camera ngoài trời đạt chuẩn kháng nước, kháng bụi IP66, hoạt động ổn định dưới mọi điều kiện thời tiết. Hình ảnh Full HD sắc nét ngày và đêm, tầm nhìn hồng ngoại xa tới 20m. Tích hợp AI phát hiện chuyển động thông minh, tự động cảnh báo khi có xâm nhập hoặc di chuyển bất thường.",
+        "Cloud An Tâm thông minh: Ghi hình theo sự kiện chuyển động, xem lại nhanh các khoảnh khắc quan trọng và bảo mật dữ liệu theo tiêu chuẩn quốc gia.",
+        "Bảo hành 1 đổi 1 trọn đời: Áp dụng khi duy trì gói Cloud An Tâm, phù hợp cho gia đình, hộ kinh doanh sử dụng lâu dài."
+      ],
+      "includedItems": [
+        {
+          "title": "Modem Wi-Fi 6",
+          "image": "/assets/internet/details/68a3dc7fc0d22ax3000cv2.png"
+        },
+        {
+          "title": "Camera giám sát ngoài trời IQ4S",
+          "image": "/assets/internet/details/8864045f-907a-45e7-9488-0425cec4351d_camera-iq4s-2b6d8bbb.png"
+        },
+        {
+          "title": "Lưu trữ Cloud An Tâm 7 ngày",
+          "image": "/assets/internet/details/6a75c7c4ed546artboard-5.jpg"
+        }
+      ],
+      "privileges": [
+        {
+          "title": "Kết nối ổn định, giám sát mượt mà",
+          "description": "Internet tốc độ cao cùng camera rõ nét đảm bảo truy cập và theo dõi liên tục 24/7.",
+          "icon": "/assets/internet/details/69c0b683aaeecket-noi-on-inh-giam-sat-muot-ma.png"
+        },
+        {
+          "title": "Bảo hành 1 đổi 1 trọn đời",
+          "description": "Đặc quyền dành cho khách hàng duy trì gói Cloud An Tâm, giúp tiết kiệm chi phí và an tâm trong suốt quá trình sử dụng.",
+          "icon": "/assets/internet/details/69c0b68628ddebao-hanh-tron-oi-ho-tro-tan-noi.png"
+        },
+        {
+          "title": "Quản lý tiện lợi tất cả trong một ứng dụng",
+          "description": "Dễ dàng quản lý camera, kiểm tra tốc độ mạng, gia hạn dịch vụ hoặc yêu cầu hỗ trợ ngay trên ứng dụng FPT.",
+          "icon": "/assets/internet/details/quan-ly-moi-tien-ich-voi-hi-fpt.png"
+        },
+        {
+          "title": "Ưu đãi hấp dẫn hơn gói lẻ",
+          "description": "Tận hưởng trọn vẹn lợi ích kết hợp giữa Internet tốc độ cao và camera thông minh với chi phí tối ưu nhất.",
+          "icon": "/assets/internet/details/163bb27f63_goi-giga-eyes3-iq4s_media_priv_icon_3-2dc8f2.png"
+        }
+      ],
+      "promotionNote": "Đề xuất (trả trước 12 tháng)",
+      "faqs": [],
+      "images": {
+        "cardDesktop": "/assets/camera/images/fb2602ca3_goi-giga-eyes3-iq4s_media_card_desktop-358dcd.jpg",
+        "cardMobile": "/assets/camera/images/e7461ea8e9_goi-giga-eyes3-iq4s_media_card_mobile-c7ba9f.jpg",
+        "heroDesktop": "/assets/camera/images/dd3add3d3_goi-giga-eyes3-iq4s_media_hero_desktop-6e5805.webp",
+        "heroMobile": "/assets/camera/images/1a1fe8c5a4_goi-giga-eyes3-iq4s_media_hero_mobile-4505bd.webp"
+      },
+      "detailRoute": "/internet/goi-giga-eyes3-iq4s"
+    },
+    {
+      "id": "goi-giga-eyes3-play4",
+      "slug": "goi-giga-eyes3-play4",
+      "name": "Giga An Tâm 7 - PLay 4 (từ 2 cam)",
+      "category": "combo-camera",
+      "price": 220000,
+      "priceUnit": "tháng",
+      "priceNote": "Mức giá trên đã bao gồm VAT và có thể được thay đổi theo khu vực và thời điểm.",
+      "downloadSpeed": "300 Mbps",
+      "uploadSpeed": "300 Mbps",
+      "connectedDevices": "",
+      "badges": [],
+      "features": [
+        "Modem Wi-Fi 6 & Camera trong nhà Play 4",
+        "Tốc độ Download 300 Mbps",
+        "Gói lưu trữ Cloud An Tâm 7 ngày",
+        "Cloud chỉ 50k/tháng không giới hạn camera"
+      ],
+      "detailBullets": [
+        "Trang bị Modem Wi-Fi 6: Cung cấp kết nối Internet ổn định, tốc độ cao cùng hệ thống giám sát thông minh. Đáp ứng tốt nhu cầu làm việc, học tập và giải trí trực tuyến. Duy trì hiệu suất ổn định ngay cả khi nhiều thiết bị cùng truy cập mạng.",
+        "Camera Play 4 giám sát an ninh và lưu trữ Cloud an toàn: Camera Play 4 trong nhà hình ảnh Full HD sắc nét ngày đêm. Tự động cảnh báo chuyển động bất thường, hỗ trợ lưu trữ đám mây 7 ngày, dễ dàng xem lại video mọi lúc, mọi nơi qua ứng dụng FPT Camera.",
+        "Cloud An Tâm thông minh: Ghi hình theo sự kiện chuyển động, xem lại nhanh các khoảnh khắc quan trọng và bảo mật dữ liệu theo tiêu chuẩn quốc gia.",
+        "Bảo hành 1 đổi 1 trọn đời: Áp dụng khi duy trì gói Cloud An Tâm, phù hợp cho gia đình, hộ kinh doanh sử dụng lâu dài."
+      ],
+      "includedItems": [
+        {
+          "title": "Modem Wi-Fi 6",
+          "image": "/assets/internet/details/68a3dc7fc0d22ax3000cv2.png"
+        },
+        {
+          "title": "Camera giám sát trong nhà Play 4",
+          "image": "/assets/internet/details/68a3dc857995dcamera-play4.png"
+        },
+        {
+          "title": "Lưu trữ Coud An Tâm 7 ngày",
+          "image": "/assets/internet/details/6a75c7c4ed546artboard-5.jpg"
+        }
+      ],
+      "privileges": [
+        {
+          "title": "Kết nối ổn định, giám sát mượt mà",
+          "description": "Internet tốc độ cao cùng camera rõ nét đảm bảo truy cập và theo dõi liên tục 24/7.",
+          "icon": "/assets/internet/details/69c0b683aaeecket-noi-on-inh-giam-sat-muot-ma.png"
+        },
+        {
+          "title": "Bảo hành 1 đổi 1 trọn đời",
+          "description": "Đặc quyền dành cho khách hàng duy trì gói Cloud An Tâm, giúp tiết kiệm chi phí và an tâm trong suốt quá trình sử dụng.",
+          "icon": "/assets/internet/details/69c0b68628ddebao-hanh-tron-oi-ho-tro-tan-noi.png"
+        },
+        {
+          "title": "Quản lý tiện lợi tất cả trong một ứng dụng",
+          "description": "Dễ dàng quản lý camera, kiểm tra tốc độ mạng, gia hạn dịch vụ hoặc yêu cầu hỗ trợ ngay trên ứng dụng FPT.",
+          "icon": "/assets/internet/details/quan-ly-moi-tien-ich-voi-hi-fpt.png"
+        },
+        {
+          "title": "Ưu đãi hấp dẫn hơn gói lẻ",
+          "description": "Tận hưởng trọn vẹn lợi ích kết hợp giữa Internet tốc độ cao và camera thông minh với chi phí tối ưu nhất.",
+          "icon": "/assets/internet/details/d285ca97a_goi-giga-eyes3-play4_media_priv_icon_3-0b310a.png"
+        }
+      ],
+      "promotionNote": "",
+      "faqs": [],
+      "images": {
+        "cardDesktop": "/assets/camera/images/274a35c3_goi-giga-eyes3-play4_media_card_desktop-4708c5.webp",
+        "cardMobile": "/assets/camera/images/2223a14c7_goi-giga-eyes3-play4_media_card_mobile-4b363c.webp",
+        "heroDesktop": "/assets/camera/images/8ffcce45_goi-giga-eyes3-play4_media_hero_desktop-a78dfd.webp",
+        "heroMobile": "/assets/camera/images/c6ed49771_goi-giga-eyes3-play4_media_hero_mobile-664068.webp"
+      },
+      "detailRoute": "/internet/goi-giga-eyes3-play4"
+    },
+    {
+      "id": "goi-sky-eyes3-iq4s",
+      "slug": "goi-sky-eyes3-iq4s",
+      "name": "Sky An Tâm 7 - IQ4S (từ 2 cam)",
+      "category": "combo-camera",
+      "price": 245000,
+      "priceUnit": "tháng",
+      "priceNote": "Mức giá trên đã bao gồm VAT và có thể được thay đổi theo khu vực và thời điểm.",
+      "downloadSpeed": "1 Gbps",
+      "uploadSpeed": "300 Mbps",
+      "connectedDevices": "",
+      "badges": [],
+      "features": [
+        "Modem Wi-Fi 6 & Camera ngoài trời IQ4S",
+        "Tốc độ Download lên đến 1 Gbps",
+        "Gói lưu trữ Cloud An Tâm 7 ngày",
+        "Cloud chỉ 50k/tháng không giới hạn camera"
+      ],
+      "detailBullets": [
+        "Trang bị Modem Wi-Fi 6 băng tần kép: Cung cấp tốc độ Internet lên đến 1 Gbps, đảm bảo đường truyền mạnh mẽ và ổn định cho các nhu cầu truy cập dữ liệu, học tập, làm việc và giám sát camera cùng lúc. Wi-Fi 6 phủ sóng rộng hơn, giảm nhiễu, hỗ trợ nhiều thiết bị hoạt động mượt mà.",
+        "Phù hợp với nhà nhiều tầng, nhà đông người: Duy trì tốc độ cao, ổn định ngay cả khi truyền hình ảnh giám sát trực tiếp 24/7 cho gia đình có nhiều thiết bị sử dụng song song hay có nhiều khu vực cần giám sát.",
+        "Camera IQ4S giám sát ngoài trời chuyên nghiệp: Camera chuẩn kháng nước, kháng bụi IP66, hoạt động bền bỉ dưới mọi điều kiện thời tiết. Hình ảnh Full HD sắc nét ngày đêm, hỗ trợ hồng ngoại tầm xa và AI nhận diện chuyển động thông minh. Tự động gửi cảnh báo về điện thoại khi phát hiện bất thường.",
+        "Cloud An Tâm thông minh: Ghi hình theo sự kiện chuyển động, xem lại nhanh các khoảnh khắc quan trọng và bảo mật dữ liệu theo tiêu chuẩn quốc gia.",
+        "Bảo hành 1 đổi 1 trọn đời: Áp dụng khi duy trì gói Cloud An Tâm, phù hợp cho gia đình, hộ kinh doanh sử dụng lâu dài."
+      ],
+      "includedItems": [
+        {
+          "title": "Modem Wi-Fi 6",
+          "image": "/assets/internet/details/1734947657ax3000cv2.png"
+        },
+        {
+          "title": "Camera giám sát ngoài trời IQ4S",
+          "image": "/assets/internet/details/7b4610f6-d295-44a5-938c-9f01e1199fda_camera-iq4s-2b6d8bbb.png"
+        },
+        {
+          "title": "Lưu trữ Coud An Tâm 7 ngày",
+          "image": "/assets/internet/details/sky-an-tam-7-iq4s-cloud-an-tam.jpg"
+        }
+      ],
+      "privileges": [
+        {
+          "title": "Kết nối ổn định, giám sát mượt mà",
+          "description": "Internet tốc độ cao cùng camera rõ nét đảm bảo truy cập và theo dõi liên tục 24/7.",
+          "icon": "/assets/internet/details/284b49857b7_goi-sky-eyes3-iq4s_media_priv_icon_0-38af78.png"
+        },
+        {
+          "title": "Bảo hành 1 đổi 1 trọn đời",
+          "description": "Đặc quyền dành cho khách hàng duy trì gói Cloud An Tâm, giúp tiết kiệm chi phí và an tâm trong suốt quá trình sử dụng.",
+          "icon": "/assets/internet/details/10eaa01223f_goi-sky-eyes3-iq4s_media_priv_icon_1-7b0523.png"
+        },
+        {
+          "title": "Quản lý tiện lợi tất cả trong một ứng dụng",
+          "description": "Dễ dàng quản lý camera, kiểm tra tốc độ mạng, gia hạn dịch vụ hoặc yêu cầu hỗ trợ ngay trên ứng dụng FPT.",
+          "icon": "/assets/internet/details/f1140348dab_goi-sky-eyes3-iq4s_media_priv_icon_2-1dd221.png"
+        },
+        {
+          "title": "Ưu đãi hấp dẫn hơn gói lẻ",
+          "description": "Tận hưởng trọn vẹn lợi ích kết hợp giữa Internet tốc độ cao và camera thông minh với chi phí tối ưu nhất.",
+          "icon": "/assets/internet/details/25e7e5d341e_goi-sky-eyes3-iq4s_media_priv_icon_3-8fe552.png"
+        }
+      ],
+      "promotionNote": "Đề xuất (trả trước 12 tháng)",
+      "faqs": [],
+      "images": {
+        "cardDesktop": "/assets/camera/images/b540b39732_goi-sky-eyes3-iq4s_media_card_desktop-961699.jpg",
+        "cardMobile": "/assets/camera/images/df91733b446_goi-sky-eyes3-iq4s_media_card_mobile-acbbf8.jpg",
+        "heroDesktop": "/assets/camera/images/0faf50ce98_goi-sky-eyes3-iq4s_media_hero_desktop-30a767.webp",
+        "heroMobile": "/assets/camera/images/9cea52c87e8_goi-sky-eyes3-iq4s_media_hero_mobile-37489a.webp"
+      },
+      "detailRoute": "/internet/goi-sky-eyes3-iq4s"
+    },
+    {
+      "id": "goi-sky-eyes3-play4",
+      "slug": "goi-sky-eyes3-play4",
+      "name": "Sky An Tâm 7 - Play4 (từ 2 cam)",
+      "category": "combo-camera",
+      "price": 245000,
+      "priceUnit": "tháng",
+      "priceNote": "Mức giá trên đã bao gồm VAT và có thể được thay đổi theo khu vực và thời điểm.",
+      "downloadSpeed": "1 Gbps",
+      "uploadSpeed": "300 Mbps",
+      "connectedDevices": "",
+      "badges": [],
+      "features": [
+        "Modem Wi-Fi 6 & Camera trong nhà Play4",
+        "Tốc độ Download lên đến 1 Gbps",
+        "Gói lưu trữ Cloud An Tâm 7 ngày",
+        "Cloud chỉ 50k/tháng không giới hạn camera"
+      ],
+      "detailBullets": [
+        "Trang bị Modem Wi-Fi 6 băng tần kép: Cung cấp kết nối Internet tốc độ cao lên đến 1 Gbps, đảm bảo băng thông ổn định cho mọi hoạt động học tập, làm việc, giải trí và giám sát cùng lúc. Phủ sóng toàn diện, hỗ trợ nhiều thiết bị truy cập đồng thời mà vẫn duy trì hiệu suất mạnh mẽ.",
+        "Kết nối mạnh mẽ cho nhà đông người, không gian rộng: Phù hợp với gia đình nhiều thành viên, nhà nhiều tầng hoặc không gian rộng. Đáp ứng tốt các nhu cầu xem phim 4K, họp trực tuyến, lưu trữ dữ liệu cloud và giám sát camera 24/7 mà không lo nghẽn mạng.",
+        "Camera Play 4 giám sát thông minh, đàm thoại hai chiều tiện lợi: Camera trong nhà độ phân giải 3MP, cho hình ảnh sắc nét và rõ ràng từng chi tiết. Tích hợp AI nhận diện người và chuyển động, cảnh báo chính xác, tránh báo giả. Hỗ trợ đàm thoại hai chiều, tích hợp loa và micro, giúp giao tiếp dễ dàng từ xa.",
+        "Cloud An Tâm thông minh: Ghi hình theo sự kiện chuyển động, xem lại nhanh các khoảnh khắc quan trọng và bảo mật dữ liệu theo tiêu chuẩn quốc gia.",
+        "Bảo hành 1 đổi 1 trọn đời: Áp dụng khi duy trì gói Cloud An Tâm, phù hợp cho gia đình, hộ kinh doanh sử dụng lâu dài."
+      ],
+      "includedItems": [
+        {
+          "title": "Modem Wi-Fi 6",
+          "image": "/assets/internet/details/68a3dc7fc0d22ax3000cv2.png"
+        },
+        {
+          "title": "Camera giám sát trong nhà Play 4",
+          "image": "/assets/internet/details/68a3dc857995dcamera-play4.png"
+        },
+        {
+          "title": "Lưu trữ Cloud An Tâm 7 ngày",
+          "image": "/assets/internet/details/6a75c7c4ed546artboard-5.jpg"
+        }
+      ],
+      "privileges": [
+        {
+          "title": "Kết nối ổn định, giám sát mượt mà",
+          "description": "Internet tốc độ cao cùng camera rõ nét đảm bảo truy cập và theo dõi liên tục 24/7.",
+          "icon": "/assets/internet/details/69c0b683aaeecket-noi-on-inh-giam-sat-muot-ma.png"
+        },
+        {
+          "title": "Bảo hành 1 đổi 1 trọn đời",
+          "description": "Đặc quyền dành cho khách hàng duy trì gói Cloud An Tâm, giúp tiết kiệm chi phí và an tâm trong suốt quá trình sử dụng.",
+          "icon": "/assets/internet/details/69c0b68628ddebao-hanh-tron-oi-ho-tro-tan-noi.png"
+        },
+        {
+          "title": "Quản lý tiện lợi tất cả trong một ứng dụng",
+          "description": "Dễ dàng quản lý camera, kiểm tra tốc độ mạng, gia hạn dịch vụ hoặc yêu cầu hỗ trợ ngay trên ứng dụng FPT.",
+          "icon": "/assets/internet/details/quan-ly-moi-tien-ich-voi-hi-fpt.png"
+        },
+        {
+          "title": "Ưu đãi hấp dẫn hơn gói lẻ",
+          "description": "Tận hưởng trọn vẹn lợi ích kết hợp giữa Internet tốc độ cao và camera thông minh với chi phí tối ưu nhất.",
+          "icon": "/assets/internet/details/e52a63e84a_goi-sky-eyes3-play4_media_priv_icon_3-523efc.png"
+        }
+      ],
+      "promotionNote": "",
+      "faqs": [],
+      "images": {
+        "cardDesktop": "/assets/camera/images/08b7e0aac_goi-sky-eyes3-play4_media_card_desktop-25518d.webp",
+        "cardMobile": "/assets/camera/images/1591ae8f81_goi-sky-eyes3-play4_media_card_mobile-c22d7d.webp",
+        "heroDesktop": "/assets/camera/images/f0a9aa61f_goi-sky-eyes3-play4_media_hero_desktop-1f01cf.webp",
+        "heroMobile": "/assets/camera/images/f52110f4ec_goi-sky-eyes3-play4_media_hero_mobile-3c4aa8.webp"
+      },
+      "detailRoute": "/internet/goi-sky-eyes3-play4"
+    },
+    {
+      "id": "goi-sky-iq4s-an-tam-7",
+      "slug": "goi-sky-iq4s-an-tam-7",
+      "name": "Sky An Tâm 7 - IQ4S (1 cam)",
+      "category": "combo-camera",
+      "price": 235000,
+      "priceUnit": "tháng",
+      "priceNote": "Mức giá trên đã bao gồm VAT và có thể được thay đổi theo khu vực và thời điểm.",
+      "downloadSpeed": "1 Gbps",
+      "uploadSpeed": "300 Mbps",
+      "connectedDevices": "",
+      "badges": [],
+      "features": [
+        "Modem Wi-Fi 6 & Camera ngoài trời IQ4S",
+        "Tốc độ Download lên đến 1 Gbps",
+        "Gói lưu trữ Cloud An Tâm 7 ngày"
+      ],
+      "detailBullets": [
+        "Modem Wi-Fi 6 & Camera ngoài trời IQ4S",
+        "Tốc độ Download lên đến 1 Gbps",
+        "Gói lưu trữ Cloud An Tâm 7 ngày",
+        "Hỗ trợ kỹ thuật 24/7, đảm bảo kết nối ổn định và an toàn trong suốt quá trình sử dụng. Thiết bị thực tế có thể thay đổi theo khu vực."
+      ],
+      "includedItems": [
+        {
+          "title": "Lưu trữ Cloud An Tâm 7 ngày",
+          "image": "/assets/internet/details/f8402e63-373a-4467-9fdd-db74a28ec180_artboard-5-cloud-an-tam.jpg"
+        },
+        {
+          "title": "Camera giám sát ngoài trời IQ4S",
+          "image": "/assets/internet/details/09c213e6-9150-43f1-8521-395b5bc435b5_camera-iq4s-2b6d8bbb.png"
+        },
+        {
+          "title": "Modem Wi-Fi 6",
+          "image": "/assets/internet/details/30-1cbfafdc182e_68a3dc18dae5c-ax3000cv2-0123a890-ff570e.png"
+        }
+      ],
+      "privileges": [
+        {
+          "title": "Kết nối ổn định, giám sát mượt mà",
+          "description": "Internet tốc độ cao cùng camera rõ nét đảm bảo truy cập và theo dõi liên tục 24/7.",
+          "icon": "/assets/internet/details/94f9405_goi-sky-eyes3-iq4s-iq3_media_priv_icon_0-7b678e.png"
+        },
+        {
+          "title": "Bảo hành 1 đổi 1 trọn đời",
+          "description": "Đặc quyền dành cho khách hàng duy trì gói Cloud An Tâm, giúp tiết kiệm chi phí và an tâm trong suốt quá trình sử dụng.",
+          "icon": "/assets/internet/details/2a26e31_goi-sky-eyes3-iq4s-iq3_media_priv_icon_1-105163.png"
+        },
+        {
+          "title": "Quản lý tiện lợi tất cả trong một ứng dụng",
+          "description": "Dễ dàng quản lý camera, kiểm tra tốc độ mạng, gia hạn dịch vụ hoặc yêu cầu hỗ trợ ngay trên ứng dụng FPT.",
+          "icon": "/assets/internet/details/585c121_goi-sky-eyes3-iq4s-iq3_media_priv_icon_2-ebda86.png"
+        },
+        {
+          "title": "Ưu đãi hấp dẫn hơn gói lẻ",
+          "description": "Tận hưởng trọn vẹn lợi ích kết hợp giữa Internet tốc độ cao và camera thông minh với chi phí tối ưu nhất.",
+          "icon": "/assets/internet/details/3b21481_goi-sky-eyes3-iq4s-iq3_media_priv_icon_3-989080.png"
+        }
+      ],
+      "promotionNote": "",
+      "faqs": [],
+      "images": {
+        "cardDesktop": "/assets/camera/images/09afd3_goi-sky-eyes3-iq4s-iq3_media_card_desktop-162bd2.webp",
+        "cardMobile": "/assets/camera/images/b932492_goi-sky-eyes3-iq4s-iq3_media_card_mobile-17a8bf.webp",
+        "heroDesktop": "/assets/camera/images/173d09_goi-sky-eyes3-iq4s-iq3_media_hero_desktop-399a92.webp",
+        "heroMobile": "/assets/camera/images/a04673b_goi-sky-eyes3-iq4s-iq3_media_hero_mobile-0ff449.webp"
+      },
+      "detailRoute": "/internet/goi-sky-iq4s-an-tam-7"
+    },
+    {
+      "id": "goi-sky-play4-an-tam-7-vip",
+      "slug": "goi-sky-play4-an-tam-7-vip",
+      "name": "Sky An Tâm 7 - Play4 (1 cam)",
+      "category": "combo-camera",
+      "price": 235000,
+      "priceUnit": "tháng",
+      "priceNote": "Mức giá trên đã bao gồm VAT và có thể được thay đổi theo khu vực và thời điểm.",
+      "downloadSpeed": "1 Gbps",
+      "uploadSpeed": "300 Mbps",
+      "connectedDevices": "",
+      "badges": [],
+      "features": [
+        "Modem Wi-Fi 6 & Camera trong nhà Play4",
+        "Tốc độ Download lên đến 1 Gbps",
+        "Gói lưu trữ Cloud An Tâm 7 ngày"
+      ],
+      "detailBullets": [
+        "Modem Wi-Fi 6 & Camera trong nhà Play4",
+        "Tốc độ Download lên đến 1 Gbps",
+        "Gói lưu trữ Cloud An Tâm 7 ngày",
+        "Hỗ trợ kỹ thuật 24/7, đảm bảo kết nối ổn định và an toàn trong suốt quá trình sử dụng. Thiết bị thực tế có thể thay đổi theo khu vực."
+      ],
+      "includedItems": [
+        {
+          "title": "Lưu trữ Coud An Tâm 7 ngày",
+          "image": "/assets/internet/details/6e8ddbb7-e21e-4b8a-a34b-3d8abf827571_artboard-5-cloud-an-tam.jpg"
+        },
+        {
+          "title": "Camera giám sát trong nhà Play 4",
+          "image": "/assets/internet/details/c7b295050daf_68a3dc857995d-camera-play4-12cfad1c-b734da.png"
+        },
+        {
+          "title": "Modem Wi-Fi 6",
+          "image": "/assets/internet/details/11-69f0fd90b167_68a3dc18dae5c-ax3000cv2-0123a890-a6b44a.png"
+        }
+      ],
+      "privileges": [
+        {
+          "title": "Kết nối ổn định, giám sát mượt mà",
+          "description": "Internet tốc độ cao cùng camera rõ nét đảm bảo truy cập và theo dõi liên tục 24/7.",
+          "icon": "/assets/internet/details/f5fb86_goi-sky-eyes3-play4-iq3_media_priv_icon_0-0810f7.png"
+        },
+        {
+          "title": "Bảo hành 1 đổi 1 trọn đời",
+          "description": "Đặc quyền dành cho khách hàng duy trì gói Cloud An Tâm, giúp tiết kiệm chi phí và an tâm trong suốt quá trình sử dụng.",
+          "icon": "/assets/internet/details/41a60d_goi-sky-eyes3-play4-iq3_media_priv_icon_1-ce3ceb.png"
+        },
+        {
+          "title": "Quản lý tiện lợi tất cả trong một ứng dụng",
+          "description": "Dễ dàng quản lý camera, kiểm tra tốc độ mạng, gia hạn dịch vụ hoặc yêu cầu hỗ trợ ngay trên ứng dụng FPT.",
+          "icon": "/assets/internet/details/5a6501_goi-sky-eyes3-play4-iq3_media_priv_icon_2-07c708.png"
+        },
+        {
+          "title": "Ưu đãi hấp dẫn hơn gói lẻ",
+          "description": "Tận hưởng trọn vẹn lợi ích kết hợp giữa Internet tốc độ cao và camera thông minh với chi phí tối ưu nhất.",
+          "icon": "/assets/internet/details/780a14_goi-sky-eyes3-play4-iq3_media_priv_icon_3-40460a.png"
+        }
+      ],
+      "promotionNote": "",
+      "faqs": [
+        {
+          "question": "Khi đăng ký mạng FPT, bạn sẽ nhận được những thiết bị gì?",
+          "answer": "Quý khách có thể nhấn 'Đăng ký ngay' hoặc để lại số điện thoại tại mục tư vấn để được kỹ thuật viên FPT Telecom kiểm tra hạ tầng và áp dụng đầy đủ khuyến mãi tại khu vực."
+        },
+        {
+          "question": "Lắp mạng Wifi FPT mất bao lâu thì tôi có thể sử dụng?",
+          "answer": "Quý khách có thể nhấn 'Đăng ký ngay' hoặc để lại số điện thoại tại mục tư vấn để được kỹ thuật viên FPT Telecom kiểm tra hạ tầng và áp dụng đầy đủ khuyến mãi tại khu vực."
+        },
+        {
+          "question": "Mạng Wifi FPT có nhanh và ổn định không?",
+          "answer": "Quý khách có thể nhấn 'Đăng ký ngay' hoặc để lại số điện thoại tại mục tư vấn để được kỹ thuật viên FPT Telecom kiểm tra hạ tầng và áp dụng đầy đủ khuyến mãi tại khu vực."
+        },
+        {
+          "question": "Có những hình thức thanh toán cước Internet FPT nào?",
+          "answer": "Quý khách có thể nhấn 'Đăng ký ngay' hoặc để lại số điện thoại tại mục tư vấn để được kỹ thuật viên FPT Telecom kiểm tra hạ tầng và áp dụng đầy đủ khuyến mãi tại khu vực."
+        },
+        {
+          "question": "Tổng đài lắp mạng FPT số bao nhiêu, mạng FPT có lắp tận nhà hay phải ra quầy đăng ký?",
+          "answer": "Quý khách có thể nhấn 'Đăng ký ngay' hoặc để lại số điện thoại tại mục tư vấn để được kỹ thuật viên FPT Telecom kiểm tra hạ tầng và áp dụng đầy đủ khuyến mãi tại khu vực."
+        },
+        {
+          "question": "Vì sao bạn nên lắp mạng Internet FPT?",
+          "answer": "Quý khách có thể nhấn 'Đăng ký ngay' hoặc để lại số điện thoại tại mục tư vấn để được kỹ thuật viên FPT Telecom kiểm tra hạ tầng và áp dụng đầy đủ khuyến mãi tại khu vực."
+        },
+        {
+          "question": "Các gói cước Internet cá nhân FPT phù hợp với ai?",
+          "answer": "Quý khách có thể nhấn 'Đăng ký ngay' hoặc để lại số điện thoại tại mục tư vấn để được kỹ thuật viên FPT Telecom kiểm tra hạ tầng và áp dụng đầy đủ khuyến mãi tại khu vực."
+        },
+        {
+          "question": "Đăng ký Internet cá nhân có được tặng Camera không?",
+          "answer": "Quý khách có thể nhấn 'Đăng ký ngay' hoặc để lại số điện thoại tại mục tư vấn để được kỹ thuật viên FPT Telecom kiểm tra hạ tầng và áp dụng đầy đủ khuyến mãi tại khu vực."
+        },
+        {
+          "question": "Có các khuyến mãi nào cho gói cước cá nhân Internet FPT?",
+          "answer": "Quý khách có thể nhấn 'Đăng ký ngay' hoặc để lại số điện thoại tại mục tư vấn để được kỹ thuật viên FPT Telecom kiểm tra hạ tầng và áp dụng đầy đủ khuyến mãi tại khu vực."
+        }
+      ],
+      "images": {
+        "cardDesktop": "/assets/camera/images/729fe_goi-sky-eyes3-play4-iq3_media_card_desktop-8c10ac.webp",
+        "cardMobile": "/assets/camera/images/02b25c_goi-sky-eyes3-play4-iq3_media_card_mobile-9d2cd9.webp",
+        "heroDesktop": "/assets/camera/images/a1fe4_goi-sky-eyes3-play4-iq3_media_hero_desktop-912d6f.webp",
+        "heroMobile": "/assets/camera/images/7c7e0e_goi-sky-eyes3-play4-iq3_media_hero_mobile-4a6a47.webp"
+      },
+      "detailRoute": "/internet/goi-sky-play4-an-tam-7-vip"
+    }
+  ]
+}

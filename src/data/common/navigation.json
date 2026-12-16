@@ -1,0 +1,179 @@
+{
+  "brand": {
+    "name": "FPT Telecom",
+    "logo": "/assets/common/icons/logo-ftel.06605224.svg",
+    "footerLogo": "/assets/common/icons/fpt-telecom-logo-footer.svg",
+    "bctBadge": "/assets/common/icons/logo-bct.9a0769ba.webp",
+    "hotline": "1900 6600",
+    "email": "hotrokhachhang@fpt.com",
+    "phone": "024 7300 2222"
+  },
+  "promoMarquee": "Ưu đãi FTEL30 đăng ký combo Internet nhận ngay 30% cước 3 tháng đầu & Camera AI kèm Cloud 12 tháng",
+  "navItems": [
+    {
+      "id": "internet",
+      "label": "Internet gia đình",
+      "path": "/internet/gia-dinh",
+      "description": "Wi-Fi 6 tốc độ đến 1 Gbps, Wi-Fi Mesh phủ sóng toàn nhà",
+      "anchors": [
+        {
+          "label": "Gói Combo V.VIP",
+          "hash": "#combo-vvip"
+        },
+        {
+          "label": "Gói Internet gia đình",
+          "hash": "#goi-internet"
+        },
+        {
+          "label": "Bảng so sánh gói cước",
+          "hash": "#bang-gia"
+        },
+        {
+          "label": "Ưu đãi & Tư vấn",
+          "hash": "#tu-van"
+        },
+        {
+          "label": "Câu hỏi thường gặp",
+          "hash": "#faq"
+        }
+      ]
+    },
+    {
+      "id": "premier-league",
+      "label": "Ngoại hạng Anh",
+      "path": "/ngoai-hang-anh",
+      "description": "Xem trọn vẹn 380 trận mùa giải 2026-27 chất lượng 4K trên FPT Play",
+      "anchors": [
+        {
+          "label": "Bảng giá Combo V.VIP",
+          "hash": "#bang-so-sanh"
+        },
+        {
+          "label": "Lịch thi đấu / BXH",
+          "hash": "#sportzone"
+        },
+        {
+          "label": "Gói V.VIP FPT Play",
+          "hash": "#goi-vvip"
+        },
+        {
+          "label": "Ưu đãi mùa giải",
+          "hash": "#uu-dai"
+        },
+        {
+          "label": "Câu hỏi thường gặp",
+          "hash": "#faq-nha"
+        }
+      ]
+    },
+    {
+      "id": "camera",
+      "label": "FPT Camera",
+      "path": "/camera",
+      "description": "Camera AI thông minh, lưu trữ Cloud bảo mật tại Việt Nam",
+      "anchors": [
+        {
+          "label": "Thiết bị bán chạy",
+          "hash": "#ban-chay"
+        },
+        {
+          "label": "Sản phẩm Camera AI",
+          "hash": "#san-pham"
+        },
+        {
+          "label": "Combo Internet + Camera",
+          "hash": "#combo-camera"
+        },
+        {
+          "label": "Công nghệ nổi bật",
+          "hash": "#cong-nghe"
+        },
+        {
+          "label": "Giải thưởng",
+          "hash": "#giai-thuong"
+        }
+      ]
+    }
+  ],
+  "icons": {
+    "location": "/assets/common/icons/ic-location.png",
+    "speedGauge": "/assets/common/icons/gause-speed.8ff510c1.png",
+    "devices": "/assets/common/icons/devices.39afd031.svg",
+    "wifiSquare": "/assets/internet/images/347ad8b9-015a-4bc1-bb6e-b1a2065f90d9_wifi-square.png",
+    "playCircle": "/assets/internet/images/1cd69674-20ac-413b-89e2-2d0e617e614f_play-circle.png",
+    "hotline": "/assets/common/icons/hotline-icon.svg",
+    "facebook": "/assets/common/icons/logo-fb.8bcd4b96.svg",
+    "youtube": "/assets/common/icons/logo-yt.c441a679.svg",
+    "zalo": "/assets/common/icons/logo-zalo.4d5b0b92.svg",
+    "instagram": "/assets/common/icons/logo-insta.030c3161.svg",
+    "hiFpt": "/assets/common/icons/logo-hi.fc28af65.svg"
+  },
+  "footer": {
+    "companyName": "Công ty Cổ phần Viễn thông FPT",
+    "representative": "Người đại diện: Ông Hoàng Việt Anh",
+    "address": "Tầng 9, Block A, tòa nhà FPT Cầu Giấy, số 10 Phạm Văn Bạch, quận Cầu Giấy, TP. Hà Nội",
+    "businessLicense": "Giấy chứng nhận ĐKDN số 0101778163 do Sở Kế hoạch và Đầu tư Thành phố Hà Nội cấp ngày 28/07/2005",
+    "telecomLicense": "Giấy phép cung cấp dịch vụ viễn thông số 255/GP-CVT do Cục Viễn Thông cấp ngày 07/11/2022",
+    "columns": [
+      {
+        "title": "Dịch vụ FPT",
+        "links": [
+          {
+            "label": "Internet gia đình",
+            "path": "/internet/gia-dinh"
+          },
+          {
+            "label": "Xem Ngoại Hạng Anh 2026-27",
+            "path": "/ngoai-hang-anh"
+          },
+          {
+            "label": "FPT Camera AI",
+            "path": "/camera"
+          },
+          {
+            "label": "Combo Internet - Truyền hình V.VIP",
+            "path": "/internet/combo-internet-sky-vvip-lite"
+          },
+          {
+            "label": "Combo Internet - Camera An Tâm 7",
+            "path": "/internet/goi-giga-eyes3-play4"
+          }
+        ]
+      },
+      {
+        "title": "Gói cước & Sản phẩm tiêu biểu",
+        "links": [
+          {
+            "label": "Internet Giga F1",
+            "path": "/internet/goi-giga-f1"
+          },
+          {
+            "label": "Internet Sky F1",
+            "path": "/internet/goi-sky-f1"
+          },
+          {
+            "label": "Camera Play 4",
+            "path": "/camera/camera-play-4-cloud"
+          },
+          {
+            "label": "Camera IQ4S",
+            "path": "/camera/camera-iq4s-cloud"
+          },
+          {
+            "label": "Gói V.VIP 1 & V.VIP 2",
+            "path": "/truyen-hinh-fpt-play/goi-vvip1"
+          }
+        ]
+      },
+      {
+        "title": "Thông tin liên hệ",
+        "items": [
+          "Tổng đài tư vấn & CSKH: 1900 6600",
+          "Email: hotrokhachhang@fpt.com",
+          "Điện thoại: 024 7300 2222",
+          "Thời gian triển khai lắp đặt: 24 – 48 giờ"
+        ]
+      }
+    ]
+  }
+}

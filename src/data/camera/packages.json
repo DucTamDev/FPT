@@ -1,0 +1,461 @@
+{
+  "packages": [
+    {
+      "id": "goi-giga-eyes3-iq4s",
+      "slug": "goi-giga-eyes3-iq4s",
+      "name": "Giga An Tâm 7 - IQ4S (từ 2 cam)",
+      "category": "combo-camera",
+      "price": 220000,
+      "priceUnit": "tháng",
+      "priceNote": "Mức giá trên đã bao gồm VAT và có thể được thay đổi theo khu vực và thời điểm.",
+      "downloadSpeed": "300 Mbps",
+      "uploadSpeed": "300 Mbps",
+      "connectedDevices": "",
+      "badges": [],
+      "features": [
+        "Modem Wi-Fi 6 & Camera ngoài trời IQ4S",
+        "Tốc độ Download 300 Mbps",
+        "Gói lưu trữ Cloud An Tâm 7 ngày",
+        "Cloud chỉ 50k/tháng không giới hạn camera"
+      ],
+      "detailBullets": [
+        "Trang bị Modem Wi-Fi 6: Cung cấp kết nối Internet tốc độ cao, ổn định cho cả gia đình. Tốc độ phù hợp cho làm việc, học tập, xem phim và điều khiển camera từ xa. Giữ vững hiệu suất ổn định ngay cả khi nhiều thiết bị cùng truy cập mạng.",
+        "Camera IQ4S giám sát ngoài trời bền bỉ và thông minh: Camera ngoài trời đạt chuẩn kháng nước, kháng bụi IP66, hoạt động ổn định dưới mọi điều kiện thời tiết. Hình ảnh Full HD sắc nét ngày và đêm, tầm nhìn hồng ngoại xa tới 20m. Tích hợp AI phát hiện chuyển động thông minh, tự động cảnh báo khi có xâm nhập hoặc di chuyển bất thường.",
+        "Cloud An Tâm thông minh: Ghi hình theo sự kiện chuyển động, xem lại nhanh các khoảnh khắc quan trọng và bảo mật dữ liệu theo tiêu chuẩn quốc gia.",
+        "Bảo hành 1 đổi 1 trọn đời: Áp dụng khi duy trì gói Cloud An Tâm, phù hợp cho gia đình, hộ kinh doanh sử dụng lâu dài."
+      ],
+      "includedItems": [
+        {
+          "title": "Modem Wi-Fi 6",
+          "image": "/assets/internet/details/68a3dc7fc0d22ax3000cv2.png"
+        },
+        {
+          "title": "Camera giám sát ngoài trời IQ4S",
+          "image": "/assets/internet/details/8864045f-907a-45e7-9488-0425cec4351d_camera-iq4s-2b6d8bbb.png"
+        },
+        {
+          "title": "Lưu trữ Cloud An Tâm 7 ngày",
+          "image": "/assets/internet/details/6a75c7c4ed546artboard-5.jpg"
+        }
+      ],
+      "privileges": [
+        {
+          "title": "Kết nối ổn định, giám sát mượt mà",
+          "description": "Internet tốc độ cao cùng camera rõ nét đảm bảo truy cập và theo dõi liên tục 24/7.",
+          "icon": "/assets/internet/details/69c0b683aaeecket-noi-on-inh-giam-sat-muot-ma.png"
+        },
+        {
+          "title": "Bảo hành 1 đổi 1 trọn đời",
+          "description": "Đặc quyền dành cho khách hàng duy trì gói Cloud An Tâm, giúp tiết kiệm chi phí và an tâm trong suốt quá trình sử dụng.",
+          "icon": "/assets/internet/details/69c0b68628ddebao-hanh-tron-oi-ho-tro-tan-noi.png"
+        },
+        {
+          "title": "Quản lý tiện lợi tất cả trong một ứng dụng",
+          "description": "Dễ dàng quản lý camera, kiểm tra tốc độ mạng, gia hạn dịch vụ hoặc yêu cầu hỗ trợ ngay trên ứng dụng FPT.",
+          "icon": "/assets/internet/details/quan-ly-moi-tien-ich-voi-hi-fpt.png"
+        },
+        {
+          "title": "Ưu đãi hấp dẫn hơn gói lẻ",
+          "description": "Tận hưởng trọn vẹn lợi ích kết hợp giữa Internet tốc độ cao và camera thông minh với chi phí tối ưu nhất.",
+          "icon": "/assets/internet/details/163bb27f63_goi-giga-eyes3-iq4s_media_priv_icon_3-2dc8f2.png"
+        }
+      ],
+      "promotionNote": "Đề xuất (trả trước 12 tháng)",
+      "faqs": [],
+      "images": {
+        "cardDesktop": "/assets/camera/images/fb2602ca3_goi-giga-eyes3-iq4s_media_card_desktop-358dcd.jpg",
+        "cardMobile": "/assets/camera/images/e7461ea8e9_goi-giga-eyes3-iq4s_media_card_mobile-c7ba9f.jpg",
+        "heroDesktop": "/assets/camera/images/dd3add3d3_goi-giga-eyes3-iq4s_media_hero_desktop-6e5805.webp",
+        "heroMobile": "/assets/camera/images/1a1fe8c5a4_goi-giga-eyes3-iq4s_media_hero_mobile-4505bd.webp"
+      },
+      "detailRoute": "/internet/goi-giga-eyes3-iq4s"
+    },
+    {
+      "id": "goi-giga-eyes3-play4",
+      "slug": "goi-giga-eyes3-play4",
+      "name": "Giga An Tâm 7 - PLay 4 (từ 2 cam)",
+      "category": "combo-camera",
+      "price": 220000,
+      "priceUnit": "tháng",
+      "priceNote": "Mức giá trên đã bao gồm VAT và có thể được thay đổi theo khu vực và thời điểm.",
+      "downloadSpeed": "300 Mbps",
+      "uploadSpeed": "300 Mbps",
+      "connectedDevices": "",
+      "badges": [],
+      "features": [
+        "Modem Wi-Fi 6 & Camera trong nhà Play 4",
+        "Tốc độ Download 300 Mbps",
+        "Gói lưu trữ Cloud An Tâm 7 ngày",
+        "Cloud chỉ 50k/tháng không giới hạn camera"
+      ],
+      "detailBullets": [
+        "Trang bị Modem Wi-Fi 6: Cung cấp kết nối Internet ổn định, tốc độ cao cùng hệ thống giám sát thông minh. Đáp ứng tốt nhu cầu làm việc, học tập và giải trí trực tuyến. Duy trì hiệu suất ổn định ngay cả khi nhiều thiết bị cùng truy cập mạng.",
+        "Camera Play 4 giám sát an ninh và lưu trữ Cloud an toàn: Camera Play 4 trong nhà hình ảnh Full HD sắc nét ngày đêm. Tự động cảnh báo chuyển động bất thường, hỗ trợ lưu trữ đám mây 7 ngày, dễ dàng xem lại video mọi lúc, mọi nơi qua ứng dụng FPT Camera.",
+        "Cloud An Tâm thông minh: Ghi hình theo sự kiện chuyển động, xem lại nhanh các khoảnh khắc quan trọng và bảo mật dữ liệu theo tiêu chuẩn quốc gia.",
+        "Bảo hành 1 đổi 1 trọn đời: Áp dụng khi duy trì gói Cloud An Tâm, phù hợp cho gia đình, hộ kinh doanh sử dụng lâu dài."
+      ],
+      "includedItems": [
+        {
+          "title": "Modem Wi-Fi 6",
+          "image": "/assets/internet/details/68a3dc7fc0d22ax3000cv2.png"
+        },
+        {
+          "title": "Camera giám sát trong nhà Play 4",
+          "image": "/assets/internet/details/68a3dc857995dcamera-play4.png"
+        },
+        {
+          "title": "Lưu trữ Coud An Tâm 7 ngày",
+          "image": "/assets/internet/details/6a75c7c4ed546artboard-5.jpg"
+        }
+      ],
+      "privileges": [
+        {
+          "title": "Kết nối ổn định, giám sát mượt mà",
+          "description": "Internet tốc độ cao cùng camera rõ nét đảm bảo truy cập và theo dõi liên tục 24/7.",
+          "icon": "/assets/internet/details/69c0b683aaeecket-noi-on-inh-giam-sat-muot-ma.png"
+        },
+        {
+          "title": "Bảo hành 1 đổi 1 trọn đời",
+          "description": "Đặc quyền dành cho khách hàng duy trì gói Cloud An Tâm, giúp tiết kiệm chi phí và an tâm trong suốt quá trình sử dụng.",
+          "icon": "/assets/internet/details/69c0b68628ddebao-hanh-tron-oi-ho-tro-tan-noi.png"
+        },
+        {
+          "title": "Quản lý tiện lợi tất cả trong một ứng dụng",
+          "description": "Dễ dàng quản lý camera, kiểm tra tốc độ mạng, gia hạn dịch vụ hoặc yêu cầu hỗ trợ ngay trên ứng dụng FPT.",
+          "icon": "/assets/internet/details/quan-ly-moi-tien-ich-voi-hi-fpt.png"
+        },
+        {
+          "title": "Ưu đãi hấp dẫn hơn gói lẻ",
+          "description": "Tận hưởng trọn vẹn lợi ích kết hợp giữa Internet tốc độ cao và camera thông minh với chi phí tối ưu nhất.",
+          "icon": "/assets/internet/details/d285ca97a_goi-giga-eyes3-play4_media_priv_icon_3-0b310a.png"
+        }
+      ],
+      "promotionNote": "",
+      "faqs": [],
+      "images": {
+        "cardDesktop": "/assets/camera/images/274a35c3_goi-giga-eyes3-play4_media_card_desktop-4708c5.webp",
+        "cardMobile": "/assets/camera/images/2223a14c7_goi-giga-eyes3-play4_media_card_mobile-4b363c.webp",
+        "heroDesktop": "/assets/camera/images/8ffcce45_goi-giga-eyes3-play4_media_hero_desktop-a78dfd.webp",
+        "heroMobile": "/assets/camera/images/c6ed49771_goi-giga-eyes3-play4_media_hero_mobile-664068.webp"
+      },
+      "detailRoute": "/internet/goi-giga-eyes3-play4"
+    },
+    {
+      "id": "goi-sky-eyes3-iq4s",
+      "slug": "goi-sky-eyes3-iq4s",
+      "name": "Sky An Tâm 7 - IQ4S (từ 2 cam)",
+      "category": "combo-camera",
+      "price": 245000,
+      "priceUnit": "tháng",
+      "priceNote": "Mức giá trên đã bao gồm VAT và có thể được thay đổi theo khu vực và thời điểm.",
+      "downloadSpeed": "1 Gbps",
+      "uploadSpeed": "300 Mbps",
+      "connectedDevices": "",
+      "badges": [],
+      "features": [
+        "Modem Wi-Fi 6 & Camera ngoài trời IQ4S",
+        "Tốc độ Download lên đến 1 Gbps",
+        "Gói lưu trữ Cloud An Tâm 7 ngày",
+        "Cloud chỉ 50k/tháng không giới hạn camera"
+      ],
+      "detailBullets": [
+        "Trang bị Modem Wi-Fi 6 băng tần kép: Cung cấp tốc độ Internet lên đến 1 Gbps, đảm bảo đường truyền mạnh mẽ và ổn định cho các nhu cầu truy cập dữ liệu, học tập, làm việc và giám sát camera cùng lúc. Wi-Fi 6 phủ sóng rộng hơn, giảm nhiễu, hỗ trợ nhiều thiết bị hoạt động mượt mà.",
+        "Phù hợp với nhà nhiều tầng, nhà đông người: Duy trì tốc độ cao, ổn định ngay cả khi truyền hình ảnh giám sát trực tiếp 24/7 cho gia đình có nhiều thiết bị sử dụng song song hay có nhiều khu vực cần giám sát.",
+        "Camera IQ4S giám sát ngoài trời chuyên nghiệp: Camera chuẩn kháng nước, kháng bụi IP66, hoạt động bền bỉ dưới mọi điều kiện thời tiết. Hình ảnh Full HD sắc nét ngày đêm, hỗ trợ hồng ngoại tầm xa và AI nhận diện chuyển động thông minh. Tự động gửi cảnh báo về điện thoại khi phát hiện bất thường.",
+        "Cloud An Tâm thông minh: Ghi hình theo sự kiện chuyển động, xem lại nhanh các khoảnh khắc quan trọng và bảo mật dữ liệu theo tiêu chuẩn quốc gia.",
+        "Bảo hành 1 đổi 1 trọn đời: Áp dụng khi duy trì gói Cloud An Tâm, phù hợp cho gia đình, hộ kinh doanh sử dụng lâu dài."
+      ],
+      "includedItems": [
+        {
+          "title": "Modem Wi-Fi 6",
+          "image": "/assets/internet/details/1734947657ax3000cv2.png"
+        },
+        {
+          "title": "Camera giám sát ngoài trời IQ4S",
+          "image": "/assets/internet/details/7b4610f6-d295-44a5-938c-9f01e1199fda_camera-iq4s-2b6d8bbb.png"
+        },
+        {
+          "title": "Lưu trữ Coud An Tâm 7 ngày",
+          "image": "/assets/internet/details/sky-an-tam-7-iq4s-cloud-an-tam.jpg"
+        }
+      ],
+      "privileges": [
+        {
+          "title": "Kết nối ổn định, giám sát mượt mà",
+          "description": "Internet tốc độ cao cùng camera rõ nét đảm bảo truy cập và theo dõi liên tục 24/7.",
+          "icon": "/assets/internet/details/284b49857b7_goi-sky-eyes3-iq4s_media_priv_icon_0-38af78.png"
+        },
+        {
+          "title": "Bảo hành 1 đổi 1 trọn đời",
+          "description": "Đặc quyền dành cho khách hàng duy trì gói Cloud An Tâm, giúp tiết kiệm chi phí và an tâm trong suốt quá trình sử dụng.",
+          "icon": "/assets/internet/details/10eaa01223f_goi-sky-eyes3-iq4s_media_priv_icon_1-7b0523.png"
+        },
+        {
+          "title": "Quản lý tiện lợi tất cả trong một ứng dụng",
+          "description": "Dễ dàng quản lý camera, kiểm tra tốc độ mạng, gia hạn dịch vụ hoặc yêu cầu hỗ trợ ngay trên ứng dụng FPT.",
+          "icon": "/assets/internet/details/f1140348dab_goi-sky-eyes3-iq4s_media_priv_icon_2-1dd221.png"
+        },
+        {
+          "title": "Ưu đãi hấp dẫn hơn gói lẻ",
+          "description": "Tận hưởng trọn vẹn lợi ích kết hợp giữa Internet tốc độ cao và camera thông minh với chi phí tối ưu nhất.",
+          "icon": "/assets/internet/details/25e7e5d341e_goi-sky-eyes3-iq4s_media_priv_icon_3-8fe552.png"
+        }
+      ],
+      "promotionNote": "Đề xuất (trả trước 12 tháng)",
+      "faqs": [],
+      "images": {
+        "cardDesktop": "/assets/camera/images/b540b39732_goi-sky-eyes3-iq4s_media_card_desktop-961699.jpg",
+        "cardMobile": "/assets/camera/images/df91733b446_goi-sky-eyes3-iq4s_media_card_mobile-acbbf8.jpg",
+        "heroDesktop": "/assets/camera/images/0faf50ce98_goi-sky-eyes3-iq4s_media_hero_desktop-30a767.webp",
+        "heroMobile": "/assets/camera/images/9cea52c87e8_goi-sky-eyes3-iq4s_media_hero_mobile-37489a.webp"
+      },
+      "detailRoute": "/internet/goi-sky-eyes3-iq4s"
+    },
+    {
+      "id": "goi-sky-eyes3-play4",
+      "slug": "goi-sky-eyes3-play4",
+      "name": "Sky An Tâm 7 - Play4 (từ 2 cam)",
+      "category": "combo-camera",
+      "price": 245000,
+      "priceUnit": "tháng",
+      "priceNote": "Mức giá trên đã bao gồm VAT và có thể được thay đổi theo khu vực và thời điểm.",
+      "downloadSpeed": "1 Gbps",
+      "uploadSpeed": "300 Mbps",
+      "connectedDevices": "",
+      "badges": [],
+      "features": [
+        "Modem Wi-Fi 6 & Camera trong nhà Play4",
+        "Tốc độ Download lên đến 1 Gbps",
+        "Gói lưu trữ Cloud An Tâm 7 ngày",
+        "Cloud chỉ 50k/tháng không giới hạn camera"
+      ],
+      "detailBullets": [
+        "Trang bị Modem Wi-Fi 6 băng tần kép: Cung cấp kết nối Internet tốc độ cao lên đến 1 Gbps, đảm bảo băng thông ổn định cho mọi hoạt động học tập, làm việc, giải trí và giám sát cùng lúc. Phủ sóng toàn diện, hỗ trợ nhiều thiết bị truy cập đồng thời mà vẫn duy trì hiệu suất mạnh mẽ.",
+        "Kết nối mạnh mẽ cho nhà đông người, không gian rộng: Phù hợp với gia đình nhiều thành viên, nhà nhiều tầng hoặc không gian rộng. Đáp ứng tốt các nhu cầu xem phim 4K, họp trực tuyến, lưu trữ dữ liệu cloud và giám sát camera 24/7 mà không lo nghẽn mạng.",
+        "Camera Play 4 giám sát thông minh, đàm thoại hai chiều tiện lợi: Camera trong nhà độ phân giải 3MP, cho hình ảnh sắc nét và rõ ràng từng chi tiết. Tích hợp AI nhận diện người và chuyển động, cảnh báo chính xác, tránh báo giả. Hỗ trợ đàm thoại hai chiều, tích hợp loa và micro, giúp giao tiếp dễ dàng từ xa.",
+        "Cloud An Tâm thông minh: Ghi hình theo sự kiện chuyển động, xem lại nhanh các khoảnh khắc quan trọng và bảo mật dữ liệu theo tiêu chuẩn quốc gia.",
+        "Bảo hành 1 đổi 1 trọn đời: Áp dụng khi duy trì gói Cloud An Tâm, phù hợp cho gia đình, hộ kinh doanh sử dụng lâu dài."
+      ],
+      "includedItems": [
+        {
+          "title": "Modem Wi-Fi 6",
+          "image": "/assets/internet/details/68a3dc7fc0d22ax3000cv2.png"
+        },
+        {
+          "title": "Camera giám sát trong nhà Play 4",
+          "image": "/assets/internet/details/68a3dc857995dcamera-play4.png"
+        },
+        {
+          "title": "Lưu trữ Cloud An Tâm 7 ngày",
+          "image": "/assets/internet/details/6a75c7c4ed546artboard-5.jpg"
+        }
+      ],
+      "privileges": [
+        {
+          "title": "Kết nối ổn định, giám sát mượt mà",
+          "description": "Internet tốc độ cao cùng camera rõ nét đảm bảo truy cập và theo dõi liên tục 24/7.",
+          "icon": "/assets/internet/details/69c0b683aaeecket-noi-on-inh-giam-sat-muot-ma.png"
+        },
+        {
+          "title": "Bảo hành 1 đổi 1 trọn đời",
+          "description": "Đặc quyền dành cho khách hàng duy trì gói Cloud An Tâm, giúp tiết kiệm chi phí và an tâm trong suốt quá trình sử dụng.",
+          "icon": "/assets/internet/details/69c0b68628ddebao-hanh-tron-oi-ho-tro-tan-noi.png"
+        },
+        {
+          "title": "Quản lý tiện lợi tất cả trong một ứng dụng",
+          "description": "Dễ dàng quản lý camera, kiểm tra tốc độ mạng, gia hạn dịch vụ hoặc yêu cầu hỗ trợ ngay trên ứng dụng FPT.",
+          "icon": "/assets/internet/details/quan-ly-moi-tien-ich-voi-hi-fpt.png"
+        },
+        {
+          "title": "Ưu đãi hấp dẫn hơn gói lẻ",
+          "description": "Tận hưởng trọn vẹn lợi ích kết hợp giữa Internet tốc độ cao và camera thông minh với chi phí tối ưu nhất.",
+          "icon": "/assets/internet/details/e52a63e84a_goi-sky-eyes3-play4_media_priv_icon_3-523efc.png"
+        }
+      ],
+      "promotionNote": "",
+      "faqs": [],
+      "images": {
+        "cardDesktop": "/assets/camera/images/08b7e0aac_goi-sky-eyes3-play4_media_card_desktop-25518d.webp",
+        "cardMobile": "/assets/camera/images/1591ae8f81_goi-sky-eyes3-play4_media_card_mobile-c22d7d.webp",
+        "heroDesktop": "/assets/camera/images/f0a9aa61f_goi-sky-eyes3-play4_media_hero_desktop-1f01cf.webp",
+        "heroMobile": "/assets/camera/images/f52110f4ec_goi-sky-eyes3-play4_media_hero_mobile-3c4aa8.webp"
+      },
+      "detailRoute": "/internet/goi-sky-eyes3-play4"
+    },
+    {
+      "id": "goi-sky-iq4s-an-tam-7",
+      "slug": "goi-sky-iq4s-an-tam-7",
+      "name": "Sky An Tâm 7 - IQ4S (1 cam)",
+      "category": "combo-camera",
+      "price": 235000,
+      "priceUnit": "tháng",
+      "priceNote": "Mức giá trên đã bao gồm VAT và có thể được thay đổi theo khu vực và thời điểm.",
+      "downloadSpeed": "1 Gbps",
+      "uploadSpeed": "300 Mbps",
+      "connectedDevices": "",
+      "badges": [],
+      "features": [
+        "Modem Wi-Fi 6 & Camera ngoài trời IQ4S",
+        "Tốc độ Download lên đến 1 Gbps",
+        "Gói lưu trữ Cloud An Tâm 7 ngày"
+      ],
+      "detailBullets": [
+        "Modem Wi-Fi 6 & Camera ngoài trời IQ4S",
+        "Tốc độ Download lên đến 1 Gbps",
+        "Gói lưu trữ Cloud An Tâm 7 ngày",
+        "Hỗ trợ kỹ thuật 24/7, đảm bảo kết nối ổn định và an toàn trong suốt quá trình sử dụng. Thiết bị thực tế có thể thay đổi theo khu vực."
+      ],
+      "includedItems": [
+        {
+          "title": "Lưu trữ Cloud An Tâm 7 ngày",
+          "image": "/assets/internet/details/f8402e63-373a-4467-9fdd-db74a28ec180_artboard-5-cloud-an-tam.jpg"
+        },
+        {
+          "title": "Camera giám sát ngoài trời IQ4S",
+          "image": "/assets/internet/details/09c213e6-9150-43f1-8521-395b5bc435b5_camera-iq4s-2b6d8bbb.png"
+        },
+        {
+          "title": "Modem Wi-Fi 6",
+          "image": "/assets/internet/details/30-1cbfafdc182e_68a3dc18dae5c-ax3000cv2-0123a890-ff570e.png"
+        }
+      ],
+      "privileges": [
+        {
+          "title": "Kết nối ổn định, giám sát mượt mà",
+          "description": "Internet tốc độ cao cùng camera rõ nét đảm bảo truy cập và theo dõi liên tục 24/7.",
+          "icon": "/assets/internet/details/94f9405_goi-sky-eyes3-iq4s-iq3_media_priv_icon_0-7b678e.png"
+        },
+        {
+          "title": "Bảo hành 1 đổi 1 trọn đời",
+          "description": "Đặc quyền dành cho khách hàng duy trì gói Cloud An Tâm, giúp tiết kiệm chi phí và an tâm trong suốt quá trình sử dụng.",
+          "icon": "/assets/internet/details/2a26e31_goi-sky-eyes3-iq4s-iq3_media_priv_icon_1-105163.png"
+        },
+        {
+          "title": "Quản lý tiện lợi tất cả trong một ứng dụng",
+          "description": "Dễ dàng quản lý camera, kiểm tra tốc độ mạng, gia hạn dịch vụ hoặc yêu cầu hỗ trợ ngay trên ứng dụng FPT.",
+          "icon": "/assets/internet/details/585c121_goi-sky-eyes3-iq4s-iq3_media_priv_icon_2-ebda86.png"
+        },
+        {
+          "title": "Ưu đãi hấp dẫn hơn gói lẻ",
+          "description": "Tận hưởng trọn vẹn lợi ích kết hợp giữa Internet tốc độ cao và camera thông minh với chi phí tối ưu nhất.",
+          "icon": "/assets/internet/details/3b21481_goi-sky-eyes3-iq4s-iq3_media_priv_icon_3-989080.png"
+        }
+      ],
+      "promotionNote": "",
+      "faqs": [],
+      "images": {
+        "cardDesktop": "/assets/camera/images/09afd3_goi-sky-eyes3-iq4s-iq3_media_card_desktop-162bd2.webp",
+        "cardMobile": "/assets/camera/images/b932492_goi-sky-eyes3-iq4s-iq3_media_card_mobile-17a8bf.webp",
+        "heroDesktop": "/assets/camera/images/173d09_goi-sky-eyes3-iq4s-iq3_media_hero_desktop-399a92.webp",
+        "heroMobile": "/assets/camera/images/a04673b_goi-sky-eyes3-iq4s-iq3_media_hero_mobile-0ff449.webp"
+      },
+      "detailRoute": "/internet/goi-sky-iq4s-an-tam-7"
+    },
+    {
+      "id": "goi-sky-play4-an-tam-7-vip",
+      "slug": "goi-sky-play4-an-tam-7-vip",
+      "name": "Sky An Tâm 7 - Play4 (1 cam)",
+      "category": "combo-camera",
+      "price": 235000,
+      "priceUnit": "tháng",
+      "priceNote": "Mức giá trên đã bao gồm VAT và có thể được thay đổi theo khu vực và thời điểm.",
+      "downloadSpeed": "1 Gbps",
+      "uploadSpeed": "300 Mbps",
+      "connectedDevices": "",
+      "badges": [],
+      "features": [
+        "Modem Wi-Fi 6 & Camera trong nhà Play4",
+        "Tốc độ Download lên đến 1 Gbps",
+        "Gói lưu trữ Cloud An Tâm 7 ngày"
+      ],
+      "detailBullets": [
+        "Modem Wi-Fi 6 & Camera trong nhà Play4",
+        "Tốc độ Download lên đến 1 Gbps",
+        "Gói lưu trữ Cloud An Tâm 7 ngày",
+        "Hỗ trợ kỹ thuật 24/7, đảm bảo kết nối ổn định và an toàn trong suốt quá trình sử dụng. Thiết bị thực tế có thể thay đổi theo khu vực."
+      ],
+      "includedItems": [
+        {
+          "title": "Lưu trữ Coud An Tâm 7 ngày",
+          "image": "/assets/internet/details/6e8ddbb7-e21e-4b8a-a34b-3d8abf827571_artboard-5-cloud-an-tam.jpg"
+        },
+        {
+          "title": "Camera giám sát trong nhà Play 4",
+          "image": "/assets/internet/details/c7b295050daf_68a3dc857995d-camera-play4-12cfad1c-b734da.png"
+        },
+        {
+          "title": "Modem Wi-Fi 6",
+          "image": "/assets/internet/details/11-69f0fd90b167_68a3dc18dae5c-ax3000cv2-0123a890-a6b44a.png"
+        }
+      ],
+      "privileges": [
+        {
+          "title": "Kết nối ổn định, giám sát mượt mà",
+          "description": "Internet tốc độ cao cùng camera rõ nét đảm bảo truy cập và theo dõi liên tục 24/7.",
+          "icon": "/assets/internet/details/f5fb86_goi-sky-eyes3-play4-iq3_media_priv_icon_0-0810f7.png"
+        },
+        {
+          "title": "Bảo hành 1 đổi 1 trọn đời",
+          "description": "Đặc quyền dành cho khách hàng duy trì gói Cloud An Tâm, giúp tiết kiệm chi phí và an tâm trong suốt quá trình sử dụng.",
+          "icon": "/assets/internet/details/41a60d_goi-sky-eyes3-play4-iq3_media_priv_icon_1-ce3ceb.png"
+        },
+        {
+          "title": "Quản lý tiện lợi tất cả trong một ứng dụng",
+          "description": "Dễ dàng quản lý camera, kiểm tra tốc độ mạng, gia hạn dịch vụ hoặc yêu cầu hỗ trợ ngay trên ứng dụng FPT.",
+          "icon": "/assets/internet/details/5a6501_goi-sky-eyes3-play4-iq3_media_priv_icon_2-07c708.png"
+        },
+        {
+          "title": "Ưu đãi hấp dẫn hơn gói lẻ",
+          "description": "Tận hưởng trọn vẹn lợi ích kết hợp giữa Internet tốc độ cao và camera thông minh với chi phí tối ưu nhất.",
+          "icon": "/assets/internet/details/780a14_goi-sky-eyes3-play4-iq3_media_priv_icon_3-40460a.png"
+        }
+      ],
+      "promotionNote": "",
+      "faqs": [
+        {
+          "question": "Khi đăng ký mạng FPT, bạn sẽ nhận được những thiết bị gì?",
+          "answer": "Quý khách có thể nhấn 'Đăng ký ngay' hoặc để lại số điện thoại tại mục tư vấn để được kỹ thuật viên FPT Telecom kiểm tra hạ tầng và áp dụng đầy đủ khuyến mãi tại khu vực."
+        },
+        {
+          "question": "Lắp mạng Wifi FPT mất bao lâu thì tôi có thể sử dụng?",
+          "answer": "Quý khách có thể nhấn 'Đăng ký ngay' hoặc để lại số điện thoại tại mục tư vấn để được kỹ thuật viên FPT Telecom kiểm tra hạ tầng và áp dụng đầy đủ khuyến mãi tại khu vực."
+        },
+        {
+          "question": "Mạng Wifi FPT có nhanh và ổn định không?",
+          "answer": "Quý khách có thể nhấn 'Đăng ký ngay' hoặc để lại số điện thoại tại mục tư vấn để được kỹ thuật viên FPT Telecom kiểm tra hạ tầng và áp dụng đầy đủ khuyến mãi tại khu vực."
+        },
+        {
+          "question": "Có những hình thức thanh toán cước Internet FPT nào?",
+          "answer": "Quý khách có thể nhấn 'Đăng ký ngay' hoặc để lại số điện thoại tại mục tư vấn để được kỹ thuật viên FPT Telecom kiểm tra hạ tầng và áp dụng đầy đủ khuyến mãi tại khu vực."
+        },
+        {
+          "question": "Tổng đài lắp mạng FPT số bao nhiêu, mạng FPT có lắp tận nhà hay phải ra quầy đăng ký?",
+          "answer": "Quý khách có thể nhấn 'Đăng ký ngay' hoặc để lại số điện thoại tại mục tư vấn để được kỹ thuật viên FPT Telecom kiểm tra hạ tầng và áp dụng đầy đủ khuyến mãi tại khu vực."
+        },
+        {
+          "question": "Vì sao bạn nên lắp mạng Internet FPT?",
+          "answer": "Quý khách có thể nhấn 'Đăng ký ngay' hoặc để lại số điện thoại tại mục tư vấn để được kỹ thuật viên FPT Telecom kiểm tra hạ tầng và áp dụng đầy đủ khuyến mãi tại khu vực."
+        },
+        {
+          "question": "Các gói cước Internet cá nhân FPT phù hợp với ai?",
+          "answer": "Quý khách có thể nhấn 'Đăng ký ngay' hoặc để lại số điện thoại tại mục tư vấn để được kỹ thuật viên FPT Telecom kiểm tra hạ tầng và áp dụng đầy đủ khuyến mãi tại khu vực."
+        },
+        {
+          "question": "Đăng ký Internet cá nhân có được tặng Camera không?",
+          "answer": "Quý khách có thể nhấn 'Đăng ký ngay' hoặc để lại số điện thoại tại mục tư vấn để được kỹ thuật viên FPT Telecom kiểm tra hạ tầng và áp dụng đầy đủ khuyến mãi tại khu vực."
+        },
+        {
+          "question": "Có các khuyến mãi nào cho gói cước cá nhân Internet FPT?",
+          "answer": "Quý khách có thể nhấn 'Đăng ký ngay' hoặc để lại số điện thoại tại mục tư vấn để được kỹ thuật viên FPT Telecom kiểm tra hạ tầng và áp dụng đầy đủ khuyến mãi tại khu vực."
+        }
+      ],
+      "images": {
+        "cardDesktop": "/assets/camera/images/729fe_goi-sky-eyes3-play4-iq3_media_card_desktop-8c10ac.webp",
+        "cardMobile": "/assets/camera/images/02b25c_goi-sky-eyes3-play4-iq3_media_card_mobile-9d2cd9.webp",
+        "heroDesktop": "/assets/camera/images/a1fe4_goi-sky-eyes3-play4-iq3_media_hero_desktop-912d6f.webp",
+        "heroMobile": "/assets/camera/images/7c7e0e_goi-sky-eyes3-play4-iq3_media_hero_mobile-4a6a47.webp"
+      },
+      "detailRoute": "/internet/goi-sky-play4-an-tam-7-vip"
+    }
+  ]
+}

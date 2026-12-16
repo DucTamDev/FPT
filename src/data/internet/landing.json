@@ -1,0 +1,213 @@
+{
+  "meta": {
+    "title": "Gói cước Internet cho hộ gia đình | Giảm 30% cước, nhận camera AI",
+    "description": "Bảng giá đăng ký lắp đặt Internet FPT gia đình. Wi-Fi 6 2 băng tần hiện đại. Nhận thêm ưu đãi HOT camera AI kèm Cloud miễn phí."
+  },
+  "hero": {
+    "title": "Internet gia đình FPT",
+    "subtitle": "Wi-Fi 6 tốc độ cao đến 1 Gbps — Kết nối mượt mà cho mọi thế hệ",
+    "desktopImage": "/assets/internet/images/1e75dff8-6e74-4a36-aec9-921e99686bc0_hero_d.png",
+    "mobileImage": "/assets/internet/images/2691358d-31a0-41be-93fe-2ec9aeedb355_hero_m.webp",
+    "bgFallback": "/assets/common/icons/category-banner-bg.816254df.png",
+    "ctaLabel": "Đăng ký ngay"
+  },
+  "comboSection": {
+    "title": "Đăng ký Internet truyền hình với Combo VVIP - Trọn vẹn giải trí cùng gia đình",
+    "description": "Kết hợp Internet tốc độ cao Wi-Fi 6/7 và bản quyền Ngoại Hạng Anh 2026-27 trên FPT Play",
+    "packageSlugs": [
+      "combo-internet-giga-vvip-lite",
+      "combo-internet-sky-vvip-lite",
+      "combo-internet-meta-vvip-lite",
+      "combo-internet-speedx1-vvip-lite"
+    ]
+  },
+  "familySection": {
+    "titleTemplate": "Đăng ký lắp wifi Internet gia đình FPT tại {location}. Nhận thêm camera kèm Cloud miễn phí",
+    "description": "Các gói cước Internet gia đình FPT đảm bảo tốc độ cao, kết nối ổn định cho các hoạt động học tập, làm việc và giải trí.",
+    "packageSlugs": [
+      "goi-giga-f1",
+      "goi-sky-f1",
+      "goi-sky-f2",
+      "goi-meta",
+      "goi-meta-f1"
+    ]
+  },
+  "promotions": {
+    "heading": "Khuyến mãi lắp mạng FPT tháng 12",
+    "items": [
+      {
+        "title": "Giảm 30% cước 3 tháng đầu",
+        "description": "Ưu đãi sinh nhật 30 năm dành cho khách hàng đăng ký lắp mạng với combo internet.",
+        "icon": "/assets/internet/images/1762859244_experience-icon-1.png"
+      },
+      {
+        "title": "Nhận ngay 30.000 điểm FGold",
+        "description": "Quà tặng thêm cho khách hàng đăng ký gói cước FPT, quy đổi ra các voucher và phần quà hấp dẫn.",
+        "icon": "/assets/internet/images/1772436761_experience-icon-home.png"
+      },
+      {
+        "title": "Tặng camera AI kèm cloud",
+        "description": "Nhận thêm camera AI kèm lưu trữ cloud đến 12 tháng khi trả trước từ 3 tháng cước, an tâm hơn cho cả gia đình.",
+        "icon": "/assets/internet/images/1762859284_experience-icon-3.png"
+      },
+      {
+        "title": "Tốc độ đến 1Gbps, kết nối ổn định",
+        "description": "Gói cước FPT phủ sóng tốt, ổn định cho học tập, làm việc và giải trí, dễ chọn theo nhu cầu và ngân sách gia đình.",
+        "icon": "/assets/internet/images/1762859299_experience-icon-4.png"
+      }
+    ]
+  },
+  "consultationForm": {
+    "heading": "Bạn cần hỗ trợ tư vấn sản phẩm dịch vụ",
+    "notice": "Bằng việc ấn vào Nhận tư vấn bạn đã đồng ý để FPT Telecom liên hệ tư vấn sản phẩm dịch vụ phù hợp với nhu cầu (bản demo giao diện, không gửi dữ liệu ra máy chủ ngoài).",
+    "submitLabel": "Nhận tư vấn"
+  },
+  "article": {
+    "title": "Đăng ký lắp mạng Internet gia đình FPT | Lắp WiFi nhanh, ổn định",
+    "intro": "Từ những giờ học trực tuyến bổ ích của con trẻ, những phút giây thư giãn xem phim cùng cả nhà, đến việc ông bà kết nối với con cháu phương xa, một đường truyền internet tốc độ cao, ổn định và phủ sóng rộng khắp là điều mà mọi gia đình đều mong muốn. FPT mang đến các gói cước internet gia đình tốc độ vượt trội cho gia đình đông người, nhà nhiều tầng hoặc có không gian rộng; và các gói combo internet - truyền hình giúp cả nhà giải trí thả ga mà vẫn tiết kiệm chi phí.",
+    "whyTitle": "Vì sao FPT nên là sự lựa chọn dịch vụ internet cho gia đình bạn?",
+    "whySubtitle": "Chọn FPT, chọn trải nghiệm Internet ưu việt cho cả gia đình.",
+    "whyParagraphs": [
+      "FPT tự hào sở hữu hạ tầng cáp quang hiện đại, phủ sóng rộng khắp, đảm bảo tốc độ đường truyền luôn ổn định và nhanh chóng, ngay cả trong giờ cao điểm. Điều này cực kỳ quan trọng đối với các gia đình có nhiều thành viên cùng sử dụng internet cho học tập, làm việc trực tuyến, xem video chất lượng cao hay chơi game online.",
+      "FPT liên tục cập nhật và ứng dụng những công nghệ mới nhất, điển hình là Modem Wi-Fi 6, mang đến khả năng kết nối vượt trội, vùng phủ sóng rộng hơn và giảm thiểu độ trễ. Các giải pháp mở rộng sóng như Access Point và Wi-Fi Mesh giúp tín hiệu mạnh mẽ đến từng ngóc ngách trong nhà nhiều tầng.",
+      "Dịch vụ chăm sóc khách hàng 24/7 với đội ngũ kỹ thuật viên chuyên nghiệp, hỗ trợ triển khai lắp đặt nhanh trong khoảng 24 - 48 giờ cùng nhiều chương trình ưu đãi linh hoạt."
+    ],
+    "closingTitle": "Đăng ký ngay các gói mạng Wi-Fi 6 FPT - Cho giây phút bên gia đình luôn trọn vẹn nhất",
+    "closingBody": "Với công nghệ Wi-Fi 6 tiên tiến, các gói cước Internet FPT cung cấp băng thông rộng hơn, cho phép nhiều thiết bị cùng lúc truy cập mạng mà không làm giảm hiệu suất, đồng thời tối ưu hóa năng lượng cho các thiết bị di động của cả gia đình.",
+    "images": [
+      "/assets/internet/images/1751298846_internet-gia-dinh.jpeg",
+      "/assets/internet/images/1751298818_internet-gia-dinh-1.jpg",
+      "/assets/internet/images/1751298777_internet-gia-dinh-2.jpg"
+    ]
+  },
+  "comparisonTables": {
+    "heading": "Bảng giá gói cước Internet gia đình theo nhu cầu tại FPT",
+    "internetOnly": {
+      "title": "Gói cước Internet cho gia đình sử dụng nhiều thiết bị, smart home, stream 4K",
+      "rows": [
+        {
+          "name": "Internet Giga F1",
+          "speed": "300 Mbps / 300 Mbps",
+          "equipment": "Modem Wi-Fi 6 + 1 Access Point",
+          "suitable": "Gia đình nhà nhiều tầng, smart home",
+          "price": "205.000đ",
+          "slug": "goi-giga-f1",
+          "detailRoute": "/internet/goi-giga-f1"
+        },
+        {
+          "name": "Internet Sky F1",
+          "speed": "1 Gbps / 300 Mbps",
+          "equipment": "Modem Wi-Fi 6 + 1 Access Point",
+          "suitable": "Kết nối 8+ thiết bị, stream 4K, tác vụ nặng",
+          "price": "210.000đ",
+          "slug": "goi-sky-f1",
+          "detailRoute": "/internet/goi-sky-f1"
+        },
+        {
+          "name": "Internet Giga F2",
+          "speed": "300 Mbps / 300 Mbps",
+          "equipment": "Modem Wi-Fi 6 + 2 Access Point",
+          "suitable": "Gia đình có nhiều thiết bị, môi trường nhiều vách",
+          "price": "225.000đ",
+          "slug": "goi-giga-f2",
+          "detailRoute": ""
+        },
+        {
+          "name": "Internet Sky F2",
+          "speed": "1 Gbps / 300 Mbps",
+          "equipment": "Modem Wi-Fi 6 + 2 Access Point",
+          "suitable": "Gia đình lớn, smart home, nhu cầu tối đa",
+          "price": "230.000đ",
+          "slug": "goi-sky-f2",
+          "detailRoute": "/internet/goi-sky-f2"
+        },
+        {
+          "name": "Internet Giga F3",
+          "speed": "300 Mbps / 300 Mbps",
+          "equipment": "Modem Wi-Fi 6 + 3 Access Point",
+          "suitable": "Stream mượt, phủ khắp nhà, Wi-Fi ổn định",
+          "price": "245.000đ",
+          "slug": "goi-giga-f3",
+          "detailRoute": ""
+        },
+        {
+          "name": "Internet Sky F3",
+          "speed": "1 Gbps / 300 Mbps",
+          "equipment": "Modem Wi-Fi 6 + 3 Access Point",
+          "suitable": "Gia đình lớn, kết nối cao, smart home",
+          "price": "255.000đ",
+          "slug": "goi-sky-f3",
+          "detailRoute": ""
+        }
+      ]
+    },
+    "combo": {
+      "title": "Gói cước Internet + truyền hình & Camera cho gia đình",
+      "rows": [
+        {
+          "name": "Combo Giga - V.VIP",
+          "speed": "300 Mbps / 300 Mbps",
+          "equipment": "Modem Wi-Fi 6; kết nối đến 15 thiết bị",
+          "suitable": "Xem Ngoại Hạng Anh 2026–27, gần 120 kênh giải trí, thể thao",
+          "price": "220.000đ/tháng",
+          "slug": "combo-internet-giga-vvip-lite",
+          "detailRoute": "/internet/combo-internet-giga-vvip-lite"
+        },
+        {
+          "name": "Combo Sky - V.VIP",
+          "speed": "1 Gbps / 300 Mbps",
+          "equipment": "Modem Wi-Fi 6; kết nối đến 25 thiết bị",
+          "suitable": "Tải dữ liệu nhiều + xem Ngoại Hạng Anh 2026–27, gần 120 kênh giải trí",
+          "price": "239.000đ/tháng",
+          "slug": "combo-internet-sky-vvip-lite",
+          "detailRoute": "/internet/combo-internet-sky-vvip-lite"
+        },
+        {
+          "name": "Combo Meta - V.VIP",
+          "speed": "1 Gbps / 1 Gbps",
+          "equipment": "Modem Wi-Fi 6; kết nối đến 25 thiết bị",
+          "suitable": "Upload/Download tối đa + xem Ngoại Hạng Anh 2026–27, gần 120 kênh",
+          "price": "339.000đ/tháng",
+          "slug": "combo-internet-meta-vvip-lite",
+          "detailRoute": "/internet/combo-internet-meta-vvip-lite"
+        },
+        {
+          "name": "Giga An Tâm 7 - Play 4 (từ 2 camera)",
+          "speed": "300 Mbps / 300 Mbps",
+          "equipment": "Modem Wi-Fi 6 và Camera trong nhà Play 4",
+          "suitable": "Cloud An Tâm 7 ngày, 50.000đ/tháng không giới hạn camera (từ 2 cam)",
+          "price": "220.000đ/tháng",
+          "slug": "goi-giga-eyes3-play4",
+          "detailRoute": "/internet/goi-giga-eyes3-play4"
+        },
+        {
+          "name": "Sky An Tâm 7 - IQ4S (từ 2 camera)",
+          "speed": "1 Gbps / 300 Mbps",
+          "equipment": "Modem Wi-Fi 6 và Camera ngoài trời IQ4S",
+          "suitable": "Cloud An Tâm 7 ngày, 50.000đ/tháng không giới hạn camera (từ 2 cam)",
+          "price": "245.000đ/tháng",
+          "slug": "goi-sky-eyes3-iq4s",
+          "detailRoute": "/internet/goi-sky-eyes3-iq4s"
+        }
+      ]
+    }
+  },
+  "faqs": [
+    {
+      "question": "Tốc độ bao nhiêu là đủ cho gia đình tôi?",
+      "answer": "Tốc độ cần thiết phụ thuộc vào số lượng người dùng và thói quen sử dụng. Gia đình nhỏ (2-4 người) sử dụng cơ bản (lướt web, xem phim HD) có thể chọn gói 300 Mbps như GIGA, GIGA F1. Gia đình đông người hơn, thường xuyên streaming 4K, chơi game, làm việc online nên cân nhắc các gói từ 300 Mbps đến 1 Gbps để đảm bảo trải nghiệm mượt mà."
+    },
+    {
+      "question": "Nhà tôi rộng/nhiều tầng thì nên chọn gói nào để Wi-Fi phủ sóng tốt?",
+      "answer": "Với nhà rộng hoặc nhiều tầng, bạn nên ưu tiên các gói cước có tặng kèm thiết bị mở rộng sóng như Access Point. Các gói Internet GIGA F2, SKY F2 hoặc GIGA F3 của FPT là những lựa chọn tốt, giúp tín hiệu Wi-Fi mạnh mẽ khắp nhà."
+    },
+    {
+      "question": "Gói combo Internet - Truyền hình FPT có thực sự tiết kiệm cho gia đình?",
+      "answer": "Gói combo giúp gia đình tiết kiệm chi phí đáng kể so với việc đăng ký riêng lẻ hai dịch vụ. Đồng thời, bạn sẽ được tận hưởng cả đường truyền internet tốc độ cao và kho nội dung giải trí đa dạng từ FPT Play trên cùng một hóa đơn, rất tiện lợi."
+    },
+    {
+      "question": "Thủ tục đăng ký lắp đặt gói cước internet gia đình tại FPT có phức tạp không?",
+      "answer": "FPT Telecom có quy trình đăng ký và lắp đặt rất nhanh chóng, đơn giản. Bạn chỉ cần đăng ký trực tuyến hoặc liên hệ hotline 1900 6600, nhân viên FPT sẽ tư vấn và hỗ trợ hoàn tất thủ tục, triển khai lắp đặt trong khoảng 24 - 48 giờ."
+    }
+  ]
+}

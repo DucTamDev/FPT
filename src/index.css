@@ -1,0 +1,101 @@
+@import "tailwindcss";
+
+@font-face {
+  font-family: "sfProDisplay";
+  src: url("/assets/common/fonts/81a52ad630e6c25a-s.p.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "sfProDisplay";
+  src: url("/assets/common/fonts/80670efd1209f218-s.p.woff2") format("woff2");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "sfProDisplay";
+  src: url("/assets/common/fonts/b4346ccc5b715ef5-s.p.woff2") format("woff2");
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "sfProDisplay";
+  src: url("/assets/common/fonts/109d4ee9fd9b6af9-s.p.woff2") format("woff2");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "beVietnam";
+  src: url("/assets/common/fonts/ba12e7577fcb8b07-s.p.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "beVietnam";
+  src: url("/assets/common/fonts/bcf1ce0ecbf8801e-s.p.woff2") format("woff2");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "beVietnam";
+  src: url("/assets/common/fonts/b14a27ac2d2bf551-s.p.woff2") format("woff2");
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "beVietnam";
+  src: url("/assets/common/fonts/e524c8730334c3af-s.p.woff2") format("woff2");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "beVietnam";
+  src: url("/assets/common/fonts/c6dd0f58d10c3e3c-s.p.woff2") format("woff2");
+  font-weight: 800;
+  font-style: normal;
+  font-display: swap;
+}
+
+@layer base {
+  html {
+    font-family: "sfProDisplay", "beVietnam", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    scroll-behavior: smooth;
+  }
+}
+
+@keyframes marquee {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+
+.animate-marquee {
+  display: flex;
+  width: max-content;
+  animation: marquee 32s linear infinite;
+}
+
+.animate-marquee:hover {
+  animation-play-state: paused;
+}
+
+/* Custom thin scrollbar matching FPT package feature lists */
+.fpt-scroll::-webkit-scrollbar {
+  width: 4px;
+  height: 4px;
+}
+.fpt-scroll::-webkit-scrollbar-thumb {
+  background: rgba(136, 136, 136, 0.45);
+  border-radius: 9999px;
+}
+.fpt-scroll::-webkit-scrollbar-track {
+  background: transparent;
+}

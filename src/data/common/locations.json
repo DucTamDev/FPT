@@ -1,0 +1,65 @@
+{
+  "defaultCity": "Hồ Chí Minh",
+  "cities": [
+    {
+      "id": "hcm",
+      "name": "Hồ Chí Minh",
+      "zone": "inner",
+      "zoneLabel": "Nội thành HN/HCM"
+    },
+    {
+      "id": "hn",
+      "name": "Hà Nội",
+      "zone": "inner",
+      "zoneLabel": "Nội thành HN/HCM"
+    },
+    {
+      "id": "dn",
+      "name": "Đà Nẵng",
+      "zone": "province",
+      "zoneLabel": "Tỉnh & Ngoại thành HN/HCM"
+    },
+    {
+      "id": "hp",
+      "name": "Hải Phòng",
+      "zone": "province",
+      "zoneLabel": "Tỉnh & Ngoại thành HN/HCM"
+    },
+    {
+      "id": "ct",
+      "name": "Cần Thơ",
+      "zone": "province",
+      "zoneLabel": "Tỉnh & Ngoại thành HN/HCM"
+    },
+    {
+      "id": "bd",
+      "name": "Bình Dương",
+      "zone": "province",
+      "zoneLabel": "Tỉnh & Ngoại thành HN/HCM"
+    },
+    {
+      "id": "dna",
+      "name": "Đồng Nai",
+      "zone": "province",
+      "zoneLabel": "Tỉnh & Ngoại thành HN/HCM"
+    },
+    {
+      "id": "nt",
+      "name": "Khánh Hòa",
+      "zone": "province",
+      "zoneLabel": "Tỉnh & Ngoại thành HN/HCM"
+    },
+    {
+      "id": "qn",
+      "name": "Quảng Ninh",
+      "zone": "province",
+      "zoneLabel": "Tỉnh & Ngoại thành HN/HCM"
+    },
+    {
+      "id": "other",
+      "name": "Tỉnh / Thành khác",
+      "zone": "province",
+      "zoneLabel": "Tỉnh & Ngoại thành HN/HCM"
+    }
+  ]
+}

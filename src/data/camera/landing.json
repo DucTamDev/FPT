@@ -1,0 +1,166 @@
+{
+  "meta": {
+    "title": "FPT Camera - Camera AI thông minh cho gia đình",
+    "description": "Camera AI chính hãng FPT giám sát an ninh toàn diện cho gia đình, lưu trữ Cloud chuẩn Data Center Tier III tại Việt Nam."
+  },
+  "heroBanners": [
+    {
+      "title": "Camera Cloud An Tâm",
+      "desktopImage": "/assets/camera/images/a8eefe0d3ba_camera-cloud-an-tam-desktop-1920x560-0dfa35.jpg",
+      "mobileImage": "/assets/camera/images/-03d012bcc6b7_camera-cloud-an-tam-mobile-750x471-b2e84e.jpg",
+      "targetRoute": "/camera/camera-play-4-cloud"
+    },
+    {
+      "title": "Mua cùng Internet chỉ 1 TRIỆU 3 CAM",
+      "desktopImage": "/assets/camera/images/b6ff27a_camera-1-trieu-3-cam-desktop-1920x560-v2-62b647.jpg",
+      "mobileImage": "/assets/camera/images/e5b8637075dc_camera-1-trieu-3-cam-mobile-750x471-0065da.jpg",
+      "targetRoute": "/internet/goi-giga-eyes3-play4"
+    },
+    {
+      "title": "Nâng cấp Camera AI FPT",
+      "desktopImage": "/assets/camera/images/e35937d44c_camera-nang-cap-200k-desktop-1920x560-417d71.jpg",
+      "mobileImage": "/assets/camera/images/2a901e27b26e_camera-nang-cap-200k-mobile-750x471-4c981f.jpg",
+      "targetRoute": "/camera/camera-iq4s-cloud"
+    }
+  ],
+  "bestsellersSection": {
+    "title": "Thiết bị tiện ích bán chạy nhất",
+    "banner": "",
+    "productSlugs": [
+      "camera-play-4-cloud",
+      "camera-iq4s-cloud"
+    ]
+  },
+  "productsSection": {
+    "title": "Sản phẩm Camera AI thông minh",
+    "description": "Luôn để mắt đến ngôi nhà của bạn với FPT Camera",
+    "productSlugs": [
+      "camera-play-4-cloud",
+      "camera-iq4s-cloud",
+      "combo-3-camera-cloud"
+    ]
+  },
+  "comboSection": {
+    "title": "Mua cùng Internet chỉ 1 TRIỆU 3 CAM",
+    "description": "Combo Internet tốc độ cao Wi-Fi 6 kết hợp FPT Camera AI và gói Cloud An Tâm 7 ngày",
+    "packageSlugs": [
+      "goi-giga-eyes3-iq4s",
+      "goi-giga-eyes3-play4",
+      "goi-sky-eyes3-iq4s",
+      "goi-sky-eyes3-play4",
+      "goi-sky-iq4s-an-tam-7",
+      "goi-sky-play4-an-tam-7-vip"
+    ]
+  },
+  "whyChoose": {
+    "title": "Vì sao nên chọn FPT Camera",
+    "videoBannerTitle": "Camera AI thông minh, kháng nước, kháng bụi, chịu nhiệt, sắc nét",
+    "videoImage": "/assets/camera/images/1753081880_fpt-camera-make-in-vietnam.jpg",
+    "videoUrl": "https://www.youtube.com/watch?v=kqlB9X20ClU",
+    "cards": [
+      {
+        "title": "Giải pháp Camera AI - Made in Vietnam",
+        "description": "FPT Telecom tự hào tiên phong phát triển các dòng camera AI với giải pháp an ninh toàn diện. Nhờ hệ thống Server đặt trực tiếp tại Việt Nam, luồng dữ liệu hình ảnh được truyền tải với độ trễ gần như bằng 0, đảm bảo tính bảo mật tuyệt đối."
+      },
+      {
+        "title": "Camera AI thông minh - Cảnh báo chuẩn xác",
+        "description": "Sở hữu khả năng nhận diện khuôn mặt và phát hiện chuyển động chuẩn xác. Dữ liệu được lưu trữ an toàn trên hệ thống Cloud Server chuẩn Data Center Tier III, loại bỏ hoàn toàn rủi ro mất mát dữ liệu."
+      },
+      {
+        "title": "FPT Camera Agent",
+        "description": "FPT Camera Agent (FCA) là giải pháp phần mềm độc quyền giúp nâng cấp các dòng camera cơ bản thành hệ thống Camera an ninh AI."
+      },
+      {
+        "title": "Lắp đặt Camera AI",
+        "description": "An tâm tuyệt đối với đội ngũ hỗ trợ kỹ thuật 24/7, miễn phí bảo trì hệ thống trọn đời và chính sách đặc quyền: Bảo hành đổi mới thiết bị trong vòng 24 tháng."
+      }
+    ]
+  },
+  "appFeatures": {
+    "title": "Theo dõi dễ dàng - không độ trễ ngay trên ứng dụng FPT Camera",
+    "image": "/assets/camera/images/1753081880_fpt-camera-make-in-vietnam.jpg",
+    "bullets": [
+      "Giao diện tiếng Việt thân thiện",
+      "Xem trực tiếp & xem lại khoảnh khắc mọi lúc, mọi nơi",
+      "Thông báo cảnh báo tức thì qua điện thoại",
+      "Đàm thoại 2 chiều & thay đổi góc quan sát ngay trên ứng dụng",
+      "Tùy chỉnh vùng cảnh báo, phát hiện chuyển động AI",
+      "Quản lý nhiều camera cùng lúc",
+      "Lưu trữ đám mây bảo mật – truy xuất nhanh"
+    ]
+  },
+  "highlightTech": {
+    "title": "Công nghệ nổi bật",
+    "subtitle": "Luôn để mắt đến ngôi nhà của bạn với FPT Camera",
+    "cards": [
+      {
+        "title": "AI đa nhiệm - Giám sát thông minh",
+        "points": [
+          "Nhận diện con người, phát hiện tiếng khóc trẻ em",
+          "Theo dõi chuyển động của người và vật",
+          "Hàng rào ảo cảnh báo xâm nhập"
+        ]
+      },
+      {
+        "title": "Giao tiếp 2 chiều – Cảnh báo chủ động",
+        "points": [
+          "Nút bấm đa năng, trò chuyện trực tiếp 2 chiều",
+          "Đèn rọi, loa cảnh báo xâm nhập kích hoạt tự động"
+        ]
+      },
+      {
+        "title": "Hình ảnh sắc nét - Quan sát toàn cảnh 360",
+        "points": [
+          "Độ phân giải 3MP sắc nét, ống kính 4.0mm",
+          "Xoay linh hoạt: 315° ngang – 35° dọc",
+          "Chế độ ban đêm hồng ngoại, LED không màu, không chói mắt"
+        ]
+      },
+      {
+        "title": "Lưu trữ kép – An tâm 24/7, xem mọi lúc, mọi nơi",
+        "points": [
+          "Lưu trữ Cloud hoặc bộ nhớ trong 24/7 an toàn, bảo mật",
+          "Xem trực tiếp mọi lúc, mọi nơi, đa thiết bị"
+        ]
+      }
+    ]
+  },
+  "awards": {
+    "title": "Vinh danh Chất lượng và Công nghệ",
+    "subtitle": "Dịch vụ chuyên nghiệp hàng đầu từ FPT Telecom",
+    "items": [
+      {
+        "title": "ASIAN TECHNOLOGY EXCELLENCE AWARDS 2024",
+        "subtitle": "Sản phẩm an ninh, an toàn ứng dụng AI xuất sắc"
+      },
+      {
+        "title": "GIẢI THƯỞNG SAO KHUÊ 2025",
+        "subtitle": "FPT Camera Agent (FCA) – Top 10 giải thưởng Sao Khuê 2025"
+      },
+      {
+        "title": "CHẤT LƯỢNG DỊCH VỤ ĐƯỢC KHÁCH HÀNG HÀI LÒNG NHẤT",
+        "subtitle": "Giải thưởng quốc tế lần thứ 4 liên tiếp"
+      },
+      {
+        "title": "GIẢI THƯỞNG SAO KHUÊ 2024",
+        "subtitle": "Giải pháp FPT Camera AI Retail"
+      },
+      {
+        "title": "ĐẠT CHUẨN QUỐC TẾ TIER 3 UPTIME INSTITUTE",
+        "subtitle": "Data Center vận hành bởi FPT Telecom"
+      },
+      {
+        "title": "THÀNH PHỐ THÔNG MINH SMART CITY AWARD 2021",
+        "subtitle": "Giải thưởng 5 sao - Thành phố thông minh"
+      },
+      {
+        "title": "TECH AWARDS 2023",
+        "subtitle": "Cloud Camera ứng dụng AI tốt nhất 2023"
+      },
+      {
+        "title": "GIẢI THƯỞNG SAO KHUÊ 2024",
+        "subtitle": "Giải pháp FPT Cloud Camera AI"
+      }
+    ]
+  }
+}
